@@ -1,0 +1,56 @@
+site_author: 'MetaSolutions AB'
+site_url: 'https://registrera.dataportal.se/docs'
+
+extra:
+  social:
+    - type: 'globe'
+      link: 'https://entryscape.com'
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+
+theme:
+  name: null
+  custom_dir: 'material'
+  palette:
+    primary: white
+    accent: 'indigo'
+  font:
+    text: 'Roboto'
+    code: 'Roboto Mono'
+  logo: 'img/logo_square.svg'
+#    icon: "\uE80C"
+  feature:
+    tabs: true
+  favicon: assets/images/favicon.ico
+  language: 'sv'
+
+site_name: Dokumentation - Sveriges Dataportal
+
+copyright: 'Copyright &copy; 2020 MetaSolutions AB'
+
+extra:
+  search:
+    language: 'sv'
+
+nav:
+  - 'Översikt': index.md
+  - 'Specifikationer':
+      - 'Översikt': specifications/index.md
+      - 'Komma igång': specifications/start.md
+      - 'Redigera specifikationer': specifications/edit.md
+      - 'Versionshantering': specifications/versions.md
+      - 'Fördelar specfikationer': specifications/benefits.md
+  - 'Begrepp':
+      - 'Översikt': concepts/index.md
+      - 'Komma igång': concepts/start.md
+      - 'Redigera begrepp': concepts/edit.md
+      - 'Samarbeta med andra': concepts/collab.md
+      - 'Publicera': concepts/publish.md
+      - 'Skörda terminologier': concepts/harvest.md
+      - 'Återanvända begrepp': concepts/reuse.md
+      - 'Sammanlänka begrepp': concepts/linking.md
+      - 'Bakgrund': concepts/background.md
+
