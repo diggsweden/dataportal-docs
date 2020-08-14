@@ -23,6 +23,12 @@ Det vanliga scenariot är att en organisation har flera system som innehåller �
 När kommunikation behöver etableras mellan organisationer, må det vara systemintegrationer eller människor som ska förstå varandras domäner, behövs tydliga begreppsdefinitioner. Kunskap som finns implicit i hur system är byggda / konfigurerade eller vad som tas för givet i vardaglig kommunikation inom en organisation görs med fördel explicit i form av begrepp.
 
 ## Behov av begrepp för publicering av data
+En enhetlig hantering för begreppsförvaltning i samband med publicering av data leder till flera positiva effekter:
+1. Tydlighet och enkelhet för den som ska vidareutnyttja data.
+2. Tydlighet för den som ska jobba med att publicera data.
+3. Ökad återanvändning av samma begrepp mellan olika datamängder leder till ökad interoperabilitet, dvs möjlighet att kombinera datamängder ökar.
+4. Förbättrad stöd för olika sektorer och bättre sök och navigeringsmöjligheter.
+
 Det finns två huvudsakliga användningsområden för begrepp vid publicering av data:
 1. Uttrycka data
 2. Beskriva en datamängd
@@ -34,10 +40,3 @@ De flesta datamängder uttrycks med hjälp av datastrukturer som innehåller fö
 Beskrivningar av datamängder sker idag med hjälp av DCAT-AP som innehåller ett 70 tal egenskaper på olika nivåer. En av dessa egenskaper motsvarar “tema” där man ska använda ett eller flera av 13 begrepp definierade av EU. Dessa kategorier är grova och infördes för att täcka ett behov från olika dataportaler för att ge en översiktlig ingång till datamängder. DCAT-AP föreskriver också att man kan använda begrepp från EuroVoc för mer detaljerad kategorisering. Utöver tema finns ett tiotal ytterligare terminologier som är rekommenderade i DCAT-AP, t.ex. uppdateringsfrekvens och organisationstyp.
 
 Central terminologihantering på Sveriges dataportal öppnar upp för ett mer komplett sök och navigeringsstöd för datamängder. T.ex. finna datamängder som är kategoriserade med “sötvatten” från EuroVoc istället för den grova kategorin “Miljö” som används idag. Det är också sannolikt att det finns sektorsspecifika behov, t.ex. när sjukvårdssektorn med den etablerade terminologin SNOMED-CT.
-
-En enhetlig hantering för begreppsförvaltning i samband med publicering av data leder till flera positiva effekter:
-1. Tydlighet och enkelhet för den som ska vidareutnyttja data.
-2. Tydlighet för den som ska jobba med att publicera data.
-3. Ökad återanvändning av samma begrepp mellan olika datamängder leder till ökad interoperabilitet, dvs möjlighet att kombinera datamängder ökar.
-4. Förbättrad stöd för olika sektorer och bättre sök och navigeringsmöjligheter.
-
