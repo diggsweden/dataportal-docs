@@ -29,7 +29,7 @@ En enhetlig hantering för begreppsförvaltning i samband med publicering av dat
 3. Ökad återanvändning av samma begrepp mellan olika datamängder leder till ökad interoperabilitet, dvs möjlighet att kombinera datamängder ökar.
 4. Förbättrad stöd för olika sektorer och bättre sök och navigeringsmöjligheter.
 
-## Huvudsakliga användningsområden för begrepp vid publicering av data
+## Huvudsakliga användningsområden vid publicering av data
 Det finns två huvudsakliga användningsområden för begrepp vid publicering av data:
 1. Uttrycka data
 2. Beskriva en datamängd
