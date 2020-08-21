@@ -1,5 +1,7 @@
 # Skörda terminologier
 
+OBS! Den här tjänsten kommer snart - dokumentationen är under bearbetning
+
 Det finns två alternativ för att få terminologier och begrepp synliga på dataportal.se:
 
 1. Genom att de skapas, hanteras och sedemera publiceras på editera.datportal.se.
