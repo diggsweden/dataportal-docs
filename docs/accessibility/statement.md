@@ -4,15 +4,7 @@
 
 ##Hur tillgänglig är webbplatsen?
 
-Vi är medvetna om att delar av webbplatsen inte är helt tillgängliga.
-
-Länkarna nedan leder till detaljerad information om vilka tillgänglighetsproblem du kan möta i olika användningssituationer.
-
-* [Användning med nedsatt synförmåga](#problem-vid-anvandning-med-nedsatt-synformaga)
-* [Användning med nedsatt färgseende](#problem-vid-anvandning-med-nedsatt-fargseende)
-* [Användning med nedsatt finmotorik eller styrka](#problem-vid-anvandning-med-nedsatt-finmotorik-eller-styrka)
-* [Användning med nedsatt rörlighet](#problem-vid-anvandning-med-nedsatt-rorlighet)
-
+Vi har inga kända brister i tillgängligheten för den här webbplatsen.
 
 ##Vad kan du göra om du inte kan använda delar av webbplatsen?
 
@@ -33,25 +25,7 @@ Myndigheten för digital förvaltning har ansvaret för tillsyn för *lagen om t
 
 ##Teknisk information om webbplatsens tillgänglighet
 
-Den här webbplatsen är inte förenlig med *lagen om tillgänglighet till digital offentlig service*. Otillgängliga delar beskrivs nedan.
-
-##Innehåll som inte är tillgängligt
-
-Det innehåll som beskrivs nedan är på ett eller annat sätt inte helt tillgängligt.
-
-##Bristande förenlighet med lagkraven
-###Problem vid användning med nedsatt synförmåga
-* För låg kontrast i viss text i sidfoten
-
-###Problem vid användning med nedsatt färgseende
-* För låg kontrast i viss text i sidfoten
-* Kontrasten i länkarnas färg är inte tillräcklig
-
-###Problem vid användning med nedsatt finmotorik eller styrka
-* Länktexten är inte tillräckligt tydlig
-
-###Problem vid användning med nedsatt rörlighet
-* Länktexten är inte tillräckligt tydlig
+Den här webbplatsen är helt förenlig med *lagen om tillgänglighet till digital offentlig service*.
 
 ##Hur vi testat webbplatsen
 
@@ -59,4 +33,4 @@ Prograde.se har gjort en oberoende granskning av Dokumentation av Sveriges datap
 
 Senaste bedömningen gjordes den 19 augusti 2020.
 
-Redogörelsen uppdaterades senast den 20 augusti 2020.
+Redogörelsen uppdaterades senast den 21 augusti 2020.
