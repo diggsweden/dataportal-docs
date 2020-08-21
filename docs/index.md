@@ -17,7 +17,9 @@ På Sveriges dataportal kan du söka efter datamängder, specifikationer och beg
 
 Notera att registrera.oppnadata.se snart kommer flytta till registrera.dataportal.se.
 
-## Editera.dataportal.se - Kommer snart
+## Editera.dataportal.se
+OBS! Den här tjänsten kommer snart - dokumentationen är under bearbetning
+
 Editera är en tjänst som erbjuder en central lösning för att hantera specifikationer och begrepp. Begrepp hanteras alltid tillsammans i terminologier som kan innehålla allt från ett fåtal till tusentals begrepp, ibland organiserade i djupa hierarkier. Terminologier 
  kan också skördas in från andra källor än Editera ifall de registreras som datamängder enligt metadataspecifikationen [DCAT-AP-SE](spec). Specifikationer och begrepp som hanteras på editera skördas automatiskt in till registrera tillsammans med datamängder och övriga terminologier nattligen.
 
