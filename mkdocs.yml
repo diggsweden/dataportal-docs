@@ -37,22 +37,22 @@ extra:
 
 nav:
   - 'Översikt': index.md
-  - 'Specifikationer':
-      - 'Översikt': specifications/index.md
-      - 'Komma igång': specifications/start.md
-      - 'Redigera specifikationer': specifications/edit.md
-      - 'Versionshantering': specifications/versions.md
-      - 'Fördelar specfikationer': specifications/benefits.md
-  - 'Begrepp':
-      - 'Översikt': concepts/index.md
-      - 'Komma igång': concepts/start.md
-      - 'Redigera begrepp': concepts/edit.md
-      - 'Samarbeta med andra': concepts/collab.md
-      - 'Publicera': concepts/publish.md
-      - 'Skörda terminologier': concepts/harvest.md
-      - 'Återanvända begrepp': concepts/reuse.md
-      - 'Sammanlänka begrepp': concepts/linking.md
-      - 'Bakgrund': concepts/background.md
+#  - 'Specifikationer':
+#      - 'Översikt': specifications/index.md
+#      - 'Komma igång': specifications/start.md
+#      - 'Redigera specifikationer': specifications/edit.md
+#      - 'Versionshantering': specifications/versions.md
+#      - 'Fördelar specfikationer': specifications/benefits.md
+#  - 'Begrepp':
+#      - 'Översikt': concepts/index.md
+#      - 'Komma igång': concepts/start.md
+#      - 'Redigera begrepp': concepts/edit.md
+#      - 'Samarbeta med andra': concepts/collab.md
+#      - 'Publicera': concepts/publish.md
+#      - 'Skörda terminologier': concepts/harvest.md
+#      - 'Återanvända begrepp': concepts/reuse.md
+#      - 'Sammanlänka begrepp': concepts/linking.md
+#      - 'Bakgrund': concepts/background.md
   - 'DCAT-AP-SE':
       - 'Översikt': spec/index.md
       - 'Introduktion': spec/docs/introduction.md

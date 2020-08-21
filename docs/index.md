@@ -1,6 +1,6 @@
 # Välkommen till dokumentation för Sveriges Dataportal
 
-!!! info "Denna dokumentation är främst avsedd som vägledning för slutanvändare."
+Denna dokumentation är fokuserar på Sveriges Dataportal och de tjänster som stödjer den.
 
 ## Dataportal.se
 
@@ -9,7 +9,7 @@ På Sveriges dataportal kan du se datamängder, specifikationer och begrepp. Inf
 Läs mer om hur dataportalen fungerar.
 
 ## Registrera.oppnadata.se
-Registrera riktar sig till de som levererar information till dataportal.se. På registrera kan man ställa in vad som ska skördas, se skördningsstatus för sin egen organisation samt också se mer övergripande statistik. Skördningen sker i enlighet med metadata specifikationen DCAT-AP-SE.
+Registrera riktar sig till de som levererar information till dataportal.se. På registrera kan man ställa in vad som ska skördas, se skördningsstatus för sin egen organisation samt också se mer övergripande statistik. Skördningen sker i enlighet med metadata specifikationen [DCAT-AP-SE](spec).
 
 Läs mer om:
 
@@ -31,3 +31,6 @@ Läs mer om hur editera fungerar för:
 För dataägare som ska leverera information till dataportal.se kan det vara nyttigt att först kunna testa sina skördningar innan man skördar på riktigt. För det syftet kan man lägga till sin datakatalog på registrera.sandbox.dataportal.se och se resultatet på sandbox.dataportal.se.
 
 Läs mer om hur du jobbar med sandbox.
+
+## Tillgänglighetsredogörelse för denna webbplats
+Denna webbplats har granskats och har en [tillgänglighetsredogörelse](accessibility/statement).
