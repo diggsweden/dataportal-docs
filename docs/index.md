@@ -1,7 +1,7 @@
 # Välkommen till dokumentation för Sveriges Dataportal
 
 Den här dokumentationen ger vägledning för de tjänster som stödjer Sveriges Dataportal.
-Dokumentationen är under utveckling och uppdateras löpande.
+Tjänsterna och tillhörande dokumentation är under utveckling och uppdateras löpande.
 
 ## Dataportal.se
 
