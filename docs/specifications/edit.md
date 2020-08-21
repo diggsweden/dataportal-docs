@@ -1,6 +1,6 @@
 # Redigera en specifikation
 
-På editera uttrycks information om specifikationer med hjälp av egenskaper/fält i huvudsak från [profiles vocabulary](https://www.w3.org/TR/dx-prof/) och [ADMS](https://www.w3.org/TR/vocab-adms/). 
+På Editera uttrycks information om specifikationer med hjälp av egenskaper/fält i huvudsak från [profiles vocabulary](https://www.w3.org/TR/dx-prof/) och [ADMS](https://www.w3.org/TR/vocab-adms/). 
 
 Den listar vi de olika inmatningsfälten en efter en med kommentarer om hur man ska fylla i dem.
 
