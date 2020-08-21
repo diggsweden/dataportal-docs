@@ -1,6 +1,6 @@
 # Tillgänglighet för Dokumentation av Sveriges dataportal
 
-**Myndigheten för digital förvaltning står bakom den här webbplatsen. Vi vill att så många som möjligt ska kunna använda webbplatsen. Det här dokumentet beskriver hur Sveriges dataportal uppfyller lagen om ***tillgänglighet till digital offentlig service***, eventuella kända tillgänglighetsproblem och hur du kan rapportera brister till oss så att vi kan åtgärda dem.***
+**Myndigheten för digital förvaltning står bakom den här webbplatsen. Vi vill att så många som möjligt ska kunna använda webbplatsen. Det här dokumentet beskriver hur docs.dataportal.se uppfyller lagen om ***tillgänglighet till digital offentlig service***, eventuella kända tillgänglighetsproblem och hur du kan rapportera brister till oss så att vi kan åtgärda dem.***
 
 ##Hur tillgänglig är webbplatsen?
 
