@@ -1,14 +1,14 @@
 # Välkommen till dokumentation för Sveriges Dataportal
 
-Denna dokumentation är fokuserar på Sveriges Dataportal och de tjänster som stödjer den.
-Dokumentationen är under utveckling och uppdateras löpande.
+Den här dokumentationen ger vägledning för de tjänster som stödjer Sveriges Dataportal.
+Tjänsterna och tillhörande dokumentation är under utveckling och uppdateras löpande.
 
 ## Dataportal.se
 
-På Sveriges dataportal kan du söka efter datamängder, specifikationer och begrepp. Informationen på dataportalen uppdateras nattligen genom att information skördas (samlas in) från olika källor. Läs mer om hur insamlingen går till under [metadata](dcat/main.md)
+På Sveriges dataportal kan du söka efter datamängder, specifikationer och begrepp. Informationen på dataportalen uppdateras nattligen genom att information skördas (samlas in) från olika källor. Läs mer om hur insamlingen går till under [metadata](dcat/main.md).
 
 ## Registrera.oppnadata.se
-Registrera riktar sig till de som levererar information till dataportal.se. På registrera kan man ställa in vad som ska skördas, se skördningsstatus för sin egen organisation samt också se mer övergripande statistik. Skördningen sker i enlighet med metadata specifikationen [DCAT-AP-SE](spec).
+"Registrera" är en tjänst som riktar sig till de som levererar information till dataportal.se. På Registrera kan man logga in för sin organisation, ställa in vad som ska skördas, se skördningsstatus för sin metadata och övergripande statistik. Skördningen sker i enlighet med metadataspecifikationen [DCAT-AP-SE](spec).
 
 <!---Läs mer om:
 
@@ -17,17 +17,19 @@ Registrera riktar sig till de som levererar information till dataportal.se. På 
 
 Notera att registrera.oppnadata.se snart kommer flytta till registrera.dataportal.se.
 
-## Editera.dataportal.se - Kommer snart
-Editera erbjuder en central lösning för att hantera specifikationer och begrepp. Begrepp hanteras alltid tillsammans i terminologier som kan innehålla allt från ett fåtal till tusentals begrepp, ibland organiserade i djupa hierarkier. Terminologier 
- kan också skördas in från andra källor än editera ifall de registreras som datamängder. Specifikationer och begrepp som hanteras på editera skördas in till registrera tillsammans med datamängder och övriga terminologier nattligen.
+## Editera.dataportal.se
+OBS! Den här tjänsten kommer snart - dokumentationen är under bearbetning
 
-Läs mer om hur editera fungerar för:
+Editera är en tjänst som erbjuder en central lösning för att hantera specifikationer och begrepp. Begrepp hanteras alltid tillsammans i terminologier som kan innehålla allt från ett fåtal till tusentals begrepp, ibland organiserade i djupa hierarkier. Terminologier 
+ kan också skördas in från andra källor än Editera ifall de registreras som datamängder enligt metadataspecifikationen [DCAT-AP-SE](spec). Specifikationer och begrepp som hanteras på editera skördas automatiskt in till registrera tillsammans med datamängder och övriga terminologier nattligen.
+
+Läs mer om hur Editera fungerar för:
 
 1. [hantering av specifikationer](specifications/index.md)
 2. [hantering av begrepp](concepts/index.md)
 
 ## Sandbox.dataportal.se och registrera.sandbox.dataportal.se
-För dataägare som ska leverera information till dataportal.se kan det vara nyttigt att först kunna testa sina skördningar innan man skördar på riktigt. För det syftet kan man lägga till sin datakatalog på registrera.sandbox.dataportal.se och se resultatet på sandbox.dataportal.se.
+För dataägare som ska leverera information till dataportal.se kan det vara nyttigt att först testa sina skördningar innan man skördar på riktigt. För det syftet kan man lägga till sin datakatalog på registrera.sandbox.dataportal.se och se resultatet på sandbox.dataportal.se. 
 
 ## Tillgänglighetsredogörelse för denna webbplats
 Denna webbplats har granskats och har en [tillgänglighetsredogörelse](accessibility/statement).

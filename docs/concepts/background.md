@@ -1,5 +1,6 @@
 # Bakgrund
 
+- Den här dokumentationen är under bearbetning. 
 
 I denna dokumentation använder vi oss av följande definitioner för begrepp och terminologi:
 

@@ -1,5 +1,7 @@
 # Publicera till dataportalen
 
+OBS! Den här tjänsten kommer snart - dokumentationen är under bearbetning
+
 Att publicera till dataportalen är enkelt. Gå till terminologilistan och klicka på knappen till vänster om terminologin så den växlar från röd till grön. Från det ögonblicket (*) är terminologin och alla dess begrepp synliga på dataportal.se. Notera att det är enbart de som är 'gruppansvariga' för terminologin som har rätt att publicera den.
 
 ![Skärmdump av hur man publicerar en terminologi](img/publicera_terminologi.png)
