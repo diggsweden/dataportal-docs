@@ -1,6 +1,6 @@
 # Fördelar med att använda / ta fram specifikationer
 
-Den här dokumentationen är under utveckling
+Den här dokumentationen är under bearbetning
 
 ## Fördelar av specifikationer för användning och publicering av data
 Det finns flera orsaker till varför specifikationer är viktiga för publicering och användning av data:
