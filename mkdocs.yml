@@ -53,8 +53,8 @@ nav:
 #      - 'Återanvända begrepp': concepts/reuse.md
 #      - 'Sammanlänka begrepp': concepts/linking.md
 #      - 'Bakgrund': concepts/background.md
-  - 'DCAT-AP-SE':
-      - 'Översikt': dcat/index.md
+  - 'Metadata':
+      - 'Översikt': dcat/main.md
       - 'Introduktion': dcat/docs/introduction.md
       - 'Metadataspecifikation - svenska': dcat/sv
       - 'Metadataspecification - english': dcat/en
@@ -65,5 +65,3 @@ nav:
       - 'Interoperabilitet, standarder och profiler': dcat/docs/standards.md
       - 'Exempel': dcat/docs/examples.md
       - 'Avvikelser och ändringslogg': dcat/docs/changes.md
-
-
