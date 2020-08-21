@@ -1,6 +1,6 @@
 # Översikt specifikationer
 
-- Kommer snart - denna dokumentation är under bearbetning
+- Kommer snart - den här dokumentationen är under bearbetning
 
 Teknisk samverkan omfattar de applikationer och infrastrukturer som kopplar samman it-system och tjänster. Tekniska samverkansfrågor berör specifikation av gränssnitt, dataintegrationstjänster, presentation och utbyte av data, samt protokoll för säker kommunikation. I Svenskt ramverk för digital samverkan [rekommenderas därför offentliga organisationer att använda öppna specifikationer när offentliga tjänster etableras]( ).
 
