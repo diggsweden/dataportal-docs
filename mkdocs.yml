@@ -1,13 +1,14 @@
-site_author: 'MetaSolutions AB'
-site_url: 'https://registrera.dataportal.se/docs'
+site_author: 'DIGG – Myndigheten för digital förvaltning'
+site_url: 'https://docs.dataportal.se/'
 
 extra:
   social:
     - type: 'globe'
-      link: 'https://entryscape.com'
+      link: 'https://digg.se'
 
 markdown_extensions:
   - admonition
+  - attr_list
   - toc:
       permalink: true
 
@@ -27,7 +28,7 @@ theme:
   favicon: assets/images/favicon.ico
   language: 'sv'
 
-site_name: Dokumentation - Sveriges Dataportal
+site_name: Dokumentation - Sveriges dataportal
 
 copyright: 'Copyright &copy; 2020 DIGG – Myndigheten för digital förvaltning'
 
@@ -56,8 +57,8 @@ nav:
   - 'Metadata':
       - 'Översikt': dcat/main.md
       - 'Introduktion': dcat/docs/introduction.md
-      - 'Metadataspecifikation - svenska': dcat/sv
-      - 'Metadataspecification - english': dcat/en
+      - 'Metadataspecifikation - svenska': https://docs.dataportal.se/dcat/sv
+      - 'Metadataspecification - english': https://docs.dataportal.se/dcat/en
       - 'Rekommendationer': dcat/docs/recommendations.md
       - 'Vanliga frågor': dcat/docs/faq.md
       - 'Skördningsspecifikation': dcat/docs/harvesting.md
