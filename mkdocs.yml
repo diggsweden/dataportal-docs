@@ -55,14 +55,13 @@ nav:
 #      - 'Sammanlänka begrepp': concepts/linking.md
 #      - 'Bakgrund': concepts/background.md
   - 'Metadata':
-      - 'Översikt': dcat/main.md
-      - 'Introduktion': dcat/docs/introduction.md
+      - 'Introduktion': dcat/main.md
+      - 'Skördningsspecifikation': dcat/docs/harvesting.md
+      - 'Metadata på dataportalen': dcat/docs/dataportal.md
       - 'Metadataspecifikation - svenska': https://docs.dataportal.se/dcat/sv
       - 'Metadataspecification - english': https://docs.dataportal.se/dcat/en
       - 'Rekommendationer': dcat/docs/recommendations.md
-      - 'Vanliga frågor': dcat/docs/faq.md
-      - 'Skördningsspecifikation': dcat/docs/harvesting.md
-      - 'Metadata på dataportalen': dcat/docs/dataportal.md
-      - 'Interoperabilitet, standarder och profiler': dcat/docs/standards.md
       - 'Exempel': dcat/docs/examples.md
+      - 'Vanliga frågor': dcat/docs/faq.md
+      - 'Interoperabilitet, standarder och profiler': dcat/docs/standards.md
       - 'Avvikelser och ändringslogg': dcat/docs/changes.md
