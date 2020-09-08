@@ -29,7 +29,7 @@ Läs mer om hur Editera fungerar för:
 2. [hantering av begrepp](concepts/index.md)
 
 ## Sandbox.dataportal.se och registrera.sandbox.dataportal.se
-För dataägare som ska leverera information till dataportal.se kan det vara nyttigt att först testa sina skördningar innan man skördar på riktigt. För det syftet kan man lägga till sin datakatalog på registrera.sandbox.dataportal.se och se resultatet på sandbox.dataportal.se. 
+För dataägare som ska leverera information till dataportal.se kan det vara nyttigt att först kunna testa sina skördningar innan man skördar på riktigt. För det syftet kan man lägga till sin datakatalog på [registrera.sandbox.dataportal.se](https://registrera.sandbox.dataportal.se) och se resultatet på [www-sandbox.dataportal.se](https://www-sandbox.dataportal.se).
 
 ## Tillgänglighetsredogörelse för denna webbplats
 Denna webbplats har granskats och har en [tillgänglighetsredogörelse](accessibility/statement).
