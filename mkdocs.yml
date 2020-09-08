@@ -1,13 +1,14 @@
-site_author: 'MetaSolutions AB'
-site_url: 'https://registrera.dataportal.se/docs'
+site_author: 'DIGG – Myndigheten för digital förvaltning'
+site_url: 'https://docs.dataportal.se/'
 
 extra:
   social:
     - type: 'globe'
-      link: 'https://entryscape.com'
+      link: 'https://digg.se'
 
 markdown_extensions:
   - admonition
+  - attr_list
   - toc:
       permalink: true
 
@@ -27,9 +28,9 @@ theme:
   favicon: assets/images/favicon.ico
   language: 'sv'
 
-site_name: Dokumentation - Sveriges Dataportal
+site_name: Dokumentation - Sveriges dataportal
 
-copyright: 'Copyright &copy; 2020 MetaSolutions AB'
+copyright: 'Copyright &copy; 2020 DIGG – Myndigheten för digital förvaltning'
 
 extra:
   search:
@@ -37,33 +38,30 @@ extra:
 
 nav:
   - 'Översikt': index.md
-  - 'Specifikationer':
-      - 'Översikt': specifications/index.md
-      - 'Komma igång': specifications/start.md
-      - 'Redigera specifikationer': specifications/edit.md
-      - 'Versionshantering': specifications/versions.md
-      - 'Fördelar specfikationer': specifications/benefits.md
-  - 'Begrepp':
-      - 'Översikt': concepts/index.md
-      - 'Komma igång': concepts/start.md
-      - 'Redigera begrepp': concepts/edit.md
-      - 'Samarbeta med andra': concepts/collab.md
-      - 'Publicera': concepts/publish.md
-      - 'Skörda terminologier': concepts/harvest.md
-      - 'Återanvända begrepp': concepts/reuse.md
-      - 'Sammanlänka begrepp': concepts/linking.md
-      - 'Bakgrund': concepts/background.md
-  - 'DCAT-AP-SE':
-      - 'Översikt': spec/index.md
-      - 'Introduktion': spec/docs/introduction.md
-      - 'Metadataspecifikation - svenska': spec/sv
-      - 'Metadataspecification - english': spec/en
-      - 'Rekommendationer': spec/docs/recommendations.md
-      - 'Vanliga frågor': spec/docs/faq.md
-      - 'Skördningsspecifikation': spec/docs/harvesting.md
-      - 'Metadata på dataportalen': spec/docs/dataportal.md
-      - 'Interoperabilitet, standarder och profiler': spec/docs/standards.md
-      - 'Exempel': spec/docs/examples.md
-      - 'Avvikelser och ändringslogg': spec/docs/changes.md
-
-
+#  - 'Specifikationer':
+#      - 'Översikt': specifications/index.md
+#      - 'Komma igång': specifications/start.md
+#      - 'Redigera specifikationer': specifications/edit.md
+#      - 'Versionshantering': specifications/versions.md
+#      - 'Fördelar specfikationer': specifications/benefits.md
+#  - 'Begrepp':
+#      - 'Översikt': concepts/index.md
+#      - 'Komma igång': concepts/start.md
+#      - 'Redigera begrepp': concepts/edit.md
+#      - 'Samarbeta med andra': concepts/collab.md
+#      - 'Publicera': concepts/publish.md
+#      - 'Skörda terminologier': concepts/harvest.md
+#      - 'Återanvända begrepp': concepts/reuse.md
+#      - 'Sammanlänka begrepp': concepts/linking.md
+#      - 'Bakgrund': concepts/background.md
+  - 'Metadata':
+      - 'Introduktion': dcat/main.md
+      - 'Skördningsspecifikation': dcat/docs/harvesting.md
+      - 'Metadata på dataportalen': dcat/docs/dataportal.md
+      - 'Metadataspecifikation - svenska': https://docs.dataportal.se/dcat/sv
+      - 'Metadataspecification - english': https://docs.dataportal.se/dcat/en
+      - 'Rekommendationer': dcat/docs/recommendations.md
+      - 'Exempel': dcat/docs/examples.md
+      - 'Vanliga frågor': dcat/docs/faq.md
+      - 'Interoperabilitet, standarder och profiler': dcat/docs/standards.md
+      - 'Avvikelser och ändringslogg': dcat/docs/changes.md

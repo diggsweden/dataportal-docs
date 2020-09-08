@@ -1,5 +1,7 @@
 # Återanvända begrepp
 
+OBS! Den här tjänsten kommer snart - dokumentationen är under bearbetning
+
 Syftet med att publicera begrepp på dataportalen är förstås att de ska användas. Att återanvända ett enskilt begrepp görs genom att man använder dess webbadress i ett annat system. Om flera olika system använder samma begrepp och alla referrerar till det via dess webbadress så förenklas informationsutbyte och interoperabilitet då man vet att man refererrar till samma sak.
 
 ## Att använda andra identifierare än dess webbadress

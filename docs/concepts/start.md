@@ -1,5 +1,6 @@
 # Komma igång med begrepp
 
+OBS! Den här tjänsten kommer snart - dokumentationen är under bearbetning
 
 ## Stabila webbadresser
 En viktig princip är att det skapas stabila webbadresser (URL:er) till alla begrepp och även till varje terminologi som håller samman en mängd begrepp. Notera att varje begrepp bara får tillhöra en terminologi. En terminologi om fordon med ett begrepp för elbil kan ha adresserna:

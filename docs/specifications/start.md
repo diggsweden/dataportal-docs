@@ -57,4 +57,4 @@ Allt du skapar där kommer sen dyka upp i listan under `Resurs`.
 ## Ange en kontaktuppgift
 Till en specifikation vill man ofta ange en kontaktuppgift som ger en ingång för de som har frågor kring specifikationen. Det rekommenderas att ange en funktionsadress, men det är även tillåtet att ange en enskild person.
 
-En kontaktuppgift kan skapas och knytas an till en specifikation alternativt skapas direkt inline i specifikationens redigeringsformulär på samma sätt som beskrevs för resurs ovan.
+En kontaktuppgift kan skapas och knytas an till en specifikation alternativt skapas direkt i specifikationens redigeringsformulär på samma sätt som beskrevs för resurs ovan.

@@ -1,5 +1,7 @@
 # Samarbeta med andra aktörer
 
+OBS! Den här tjänsten kommer snart - dokumentationen är under bearbetning
+
 Att ta fram en terminologi innebär ofta en hel del arbete av en större grupp människor. Editera möjliggör att du delar en terminologi med andra personer oberoende av vilken organisation de tillhör.
 
 För att dela en terminologi med andra går du igenom följande steg:
