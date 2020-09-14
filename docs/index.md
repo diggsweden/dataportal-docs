@@ -5,10 +5,10 @@ Tjänsterna och tillhörande dokumentation är under utveckling och uppdateras l
 
 ## Dataportal.se
 
-På Sveriges dataportal kan du söka efter datamängder, specifikationer och begrepp. Informationen på dataportalen uppdateras nattligen genom att information skördas (samlas in) från olika källor. Läs mer om hur insamlingen går till under [metadata](dcat/main.md).
+På Sveriges dataportal kan du söka efter datamängder, specifikationer och begrepp. Informationen på dataportalen uppdateras nattligen genom att information skördas (samlas in) från olika källor. Läs mer om hur insamlingen går till under [metadata](dcat/index.md).
 
 ## Registrera.oppnadata.se
-"Registrera" är en tjänst som riktar sig till de som levererar information till dataportal.se. På Registrera kan man logga in för sin organisation, ställa in vad som ska skördas, se skördningsstatus för sin metadata och övergripande statistik. Skördningen sker i enlighet med metadataspecifikationen [DCAT-AP-SE](dcat/main.md).
+"Registrera" är en tjänst som riktar sig till de som levererar information till dataportal.se. På Registrera kan man logga in för sin organisation, ställa in vad som ska skördas, se skördningsstatus för sin metadata och övergripande statistik. Skördningen sker i enlighet med metadataspecifikationen [DCAT-AP-SE](dcat/index.md).
 
 <!---Läs mer om:
 

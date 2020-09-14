@@ -55,7 +55,7 @@ nav:
 #      - 'Sammanlänka begrepp': concepts/linking.md
 #      - 'Bakgrund': concepts/background.md
   - 'Metadata':
-      - 'Introduktion': dcat/main.md
+      - 'Introduktion': dcat/index.md
       - 'Skördningsspecifikation': dcat/docs/harvesting.md
       - 'Metadata på dataportalen': dcat/docs/dataportal.md
       - 'Metadataspecifikation - svenska': https://docs.dataportal.se/dcat/sv
