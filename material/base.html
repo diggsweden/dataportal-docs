@@ -79,6 +79,7 @@
       {% endif %}
     {% endblock %}
     {% block extrahead %}{% endblock %}
+    <link rel="stylesheet" href="metasolutions.css">
   </head>
   {% set direction = config.theme.direction or lang.t('direction') %}
   {% if palette.scheme or palette.primary or palette.accent %}
@@ -94,7 +95,9 @@
     {% endif %}
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__drawer">
+      <span class="hidden">Meny</span>
+    </label>
     <div data-md-component="skip">
       {% if page.toc | first is defined %}
         {% set skip = page.toc | first %}
