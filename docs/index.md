@@ -21,7 +21,7 @@ Notera att registrera.oppnadata.se snart kommer flytta till registrera.dataporta
 OBS! Den här tjänsten kommer snart - dokumentationen är under bearbetning
 
 Editera är en tjänst som erbjuder en central lösning för att hantera specifikationer och begrepp. Begrepp hanteras alltid tillsammans i terminologier som kan innehålla allt från ett fåtal till tusentals begrepp, ibland organiserade i djupa hierarkier. Terminologier 
- kan också skördas in från andra källor än Editera ifall de registreras som datamängder enligt metadataspecifikationen [DCAT-AP-SE](spec). Specifikationer och begrepp som hanteras på editera skördas automatiskt in till registrera tillsammans med datamängder och övriga terminologier nattligen.
+ kan också skördas in från andra källor än Editera ifall de registreras som datamängder enligt metadataspecifikationen [DCAT-AP-SE](dcat/index.md). Specifikationer och begrepp som hanteras på editera skördas automatiskt in till registrera tillsammans med datamängder och övriga terminologier nattligen.
 
 Läs mer om hur Editera fungerar för:
 
