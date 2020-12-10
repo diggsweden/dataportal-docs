@@ -5,20 +5,19 @@ Tjänsterna och tillhörande dokumentation är under utveckling och uppdateras l
 
 ## Dataportal.se
 
-På Sveriges dataportal kan du söka efter datamängder, specifikationer och begrepp. Informationen på dataportalen uppdateras nattligen genom att information skördas (samlas in) från olika källor. Läs mer om hur insamlingen går till under [metadata](dcat/index.md).
+På [Sveriges dataportal](https://dataportal.se) kan du söka efter datamängder, specifikationer och begrepp. Informationen på dataportalen uppdateras nattligen genom att information skördas (samlas in) från olika källor. Läs mer om hur insamlingen går till under [metadata](dcat/index.md).
 
 ## Registrera.oppnadata.se
 "Registrera" är en tjänst som riktar sig till de som levererar information till dataportal.se. På Registrera kan man logga in för sin organisation, ställa in vad som ska skördas, se skördningsstatus för sin metadata och övergripande statistik. Skördningen sker i enlighet med metadataspecifikationen [DCAT-AP-SE](dcat/index.md).
 
-<!---Läs mer om:
+Läs mer om:
 
-1. hur registrera fungerar.
-2. metadataspecifikationen DCAT-AP-SE. -->
+1. [hur registrera fungerar](registry)
+2. [metadataspecifikationen DCAT-AP-SE](dcat)
 
 Notera att registrera.oppnadata.se snart kommer flytta till registrera.dataportal.se.
 
 ## Editera.dataportal.se
-OBS! Den här tjänsten kommer snart - dokumentationen är under bearbetning
 
 Editera är en tjänst som erbjuder en central lösning för att hantera specifikationer och begrepp. Begrepp hanteras alltid tillsammans i terminologier som kan innehålla allt från ett fåtal till tusentals begrepp, ibland organiserade i djupa hierarkier. Terminologier 
  kan också skördas in från andra källor än Editera ifall de registreras som datamängder enligt metadataspecifikationen [DCAT-AP-SE](dcat/index.md). Specifikationer och begrepp som hanteras på editera skördas automatiskt in till registrera tillsammans med datamängder och övriga terminologier nattligen.
@@ -27,6 +26,8 @@ Läs mer om hur Editera fungerar för:
 
 1. [hantering av specifikationer](specifications/index.md)
 2. [hantering av begrepp](concepts/index.md)
+
+Läs mer om hur du får konto på editera.
 
 ## Sandbox.dataportal.se och registrera.sandbox.dataportal.se
 För dataägare som ska leverera information till dataportal.se kan det vara nyttigt att först kunna testa sina skördningar innan man skördar på riktigt. För det syftet kan man lägga till sin datakatalog på [registrera.sandbox.dataportal.se](https://registrera.sandbox.dataportal.se) och se resultatet på [www-sandbox.dataportal.se](https://www-sandbox.dataportal.se).

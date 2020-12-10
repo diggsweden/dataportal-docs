@@ -19,7 +19,7 @@ Klicka på knappen och ange projektets namn och även hur dess webbadress (URL) 
 
 ![Skärmdump av skapa projekt dialog](img/skapa-projekt-dialog.png)
 
-Resultatet är att du nu har en projekt i listan. Om du senare vill ändra projektets namn eller beskrivning klickar du på kugghjulet på terminologin och väljer redigera. Du kan också ändra dess webbadress eller ändra delningsinställningar för att bjuda in andra redaktörer att hjälpa till (mer om det senare). Notera att efter att man publicerat ett projekt med en eller flera specifikationer bör man undvika i görligaste mån att ändra webbadressen då det kan leda till brutna länkar.
+Resultatet är att du nu har en projekt i listan. Om du senare vill ändra projektets namn eller beskrivning klickar du på kugghjulet på projektet och väljer redigera. Du kan också ändra dess webbadress eller ändra delningsinställningar för att bjuda in andra redaktörer att hjälpa till (mer om det senare). Notera att efter att man publicerat ett projekt med en eller flera specifikationer bör man undvika i görligaste mån att ändra webbadressen då det kan leda till brutna länkar.
 
 ![Skärmdump av skapat projekt i listan](img/lista-projekt-meny.png)
 
@@ -46,11 +46,12 @@ När man skapat en resurs behöver man peka ut den från specifikationen, det g�
 
 ![Skärmdump av dialog för att skapa resurs inline](img/koppla-resurs-till-spec.png)
 
-Det är också möjligt att skapa en resurs direkt från redigeringsformuläret genom att klicka på sökikonen och växla över från fliken `Sök` till `Skapa`. 
+Notera att man förutom att söka direkt inmatningsfältet också kan få upp en dialog där man söka och välja bland alla tillgängliga resurser.
+Det är också möjligt att skapa nya resurser direkt från denna  dialog genom att klicka på knappen `Skapa` brevid sökfältet. 
 
-![Skärmdump av dialog för att skapa resurs inline](img/skapa-resurs-inline-dialog.png)
+![Skärmdump av dialog för att skapa resurs inline](img/valja-skapa-resurs-inline-dialog.png)
 
-Allt du skapar där kommer sen dyka upp i listan under `Resurs`.
+Allt du skapar där kommer sen också dyka upp i listan under `Resurs`.
 
 ![Skärmdump av lista på resurser](img/lista-resurser.png)
 

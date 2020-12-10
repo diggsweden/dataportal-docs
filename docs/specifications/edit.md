@@ -1,8 +1,8 @@
 # Redigera en specifikation
 
-På Editera uttrycks information om specifikationer med hjälp av egenskaper/fält i huvudsak från [profiles vocabulary](https://www.w3.org/TR/dx-prof/) och [ADMS](https://www.w3.org/TR/vocab-adms/). 
+På Editera uttrycks information om specifikationer med hjälp av egenskaper/fält i huvudsak från [profiles vocabulary](https://www.w3.org/TR/dx-prof/) med några extra egenskaper från [ADMS](https://www.w3.org/TR/vocab-adms/) och [DCAT](https://www.w3.org/TR/vocab-dcat-2/). 
 
-Den listar vi de olika inmatningsfälten en efter en med kommentarer om hur man ska fylla i dem.
+Nedan listar vi de olika inmatningsfälten med kommentarer om hur man ska fylla i dem.
 
 ## Specifikationstyp - obligatorisk
 
@@ -22,7 +22,7 @@ Man bör tillhandahålla specifikationens titel på både svenska och engelska. 
 
 ## Beskrivning
 
-Beskrivningen är en längre text som berättar om specifikationens syfte, vilken data som åsyftas osv. Precis som titeln är det bra att ange beskrivningen på både svenska och engelska. En beskrivning förväntas vara flerradig.
+Beskrivningen är en längre text som berättar om specifikationens syfte, vilken data som åsyftas osv. Precis som titeln är det bra att ange beskrivningen på både svenska och engelska. Till skillnad från titeln kan beskrivning vara flerradig.
 
 ## Identifierare
 
