@@ -1,0 +1,23 @@
+# Att beskriva data och API:er
+
+## Bra beskrivningar av data och API:er
+
+Att beskriva data och API:er med metadata är inte svårt med rätt teknisk stöd. Metadata som publiceras av tillhandahållande aktörer ligger till grund för sökmotor och innehållet på dataportal.sesidorna. Information som publiceras ska vara utförlig, begriplig och korrekt. Läs beskrivningar för olika fält i metadata och följ rekommendationer. 
+
+## Övergripande struktur för metadata enligt DCAT-AP-SE
+DCAT-AP-SE har beskrivningar i tre nivåer:
+
+1. Katalog 
+Detta är den översta nivån. Det är ofta organisationens namn. Denna nivå har ett antal fält som beskriver organisationen, t.ex. namn och kontaktinformation.
+2. Datamängd 
+Här finns den data och de tjänstAPI:er som ni delar. De kan också beskrivas med ett antal fält.
+3. Distribution 
+Detta är de sätt man kan komma åt data, API:er och tjänstAPI:er på. De flesta datamängder har en eller flera distributioner men ibland saknas de helt. Det kan vara genom nedladdning av filer eller genom API:er.
+
+Bild på de olika nivåerna inom DCAT-AP-SE.
+
+Detaljerad information om de olika fälten som finns för varje nivå finns i specifikationen för DCAT-AP-SE (länkat till specifikationen på svenska). Utförligare rekommendationer för vissa områden finns nedan.
+
+Varför skiljer vi på data och API:er?
+I de fallen finns det ett 1-1 relation mellan data och API:er, då man kan få tillgång till en viss datamängd genom ett API. I metadata beskrivs då API:et som en distribution (resurs) till datamängden.  Det är dock  inte alltid på det viset. API:er kan också göra annat än att tillhandahålla en datamängd. Ett API kan vara en ren tjänst, som till exempel konverterar mellan olika valutor eller automatiskt skickar in ansökningar till ett ärende i en verksamhet. I de fallen beskriver man i metadata API:et som en fristående tjänst istället.
+
