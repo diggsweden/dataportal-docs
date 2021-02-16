@@ -1,6 +1,6 @@
 # Sök bland datakataloger och datamängder
 
-Sökgränssnittet ger möjlighet att söka igenom all metadata som hanteras och skördas av den här Registry-instansen.
+Sökgränssnittet ger möjlighet att söka igenom all metadata som hanteras och skördas till Sveriges dataportal.
 
 I gränssnittets vänstra del listas alla organisationer (en katalog per organisation) som är sorterade fallande efter antalet framgångsrikt skördade datamängder. Den högra listan innehåller alla datamängder.
 
