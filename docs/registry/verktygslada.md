@@ -1,6 +1,6 @@
 # Använd verktygslådan
 
-EntryScape Registry Toolkit är framtagen för datakataloger som är beskrivna enligt DCAT-AP.
+Verktygslådan är framtagen för datakataloger som är beskrivna enligt DCAT-AP.
 
 !!! info "Verktygslådan arbetar med den för närvarande laddade datakatalogen och ingenting annat."
 
