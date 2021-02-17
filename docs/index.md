@@ -7,15 +7,13 @@ Tjänsterna och tillhörande dokumentation är under utveckling och uppdateras l
 
 På [Sveriges dataportal](https://dataportal.se) kan du söka efter datamängder, specifikationer och begrepp. Informationen på dataportalen uppdateras nattligen genom att information skördas (samlas in) från olika källor. Läs mer om hur insamlingen går till under [metadata](dcat/index.md).
 
-## Registrera.oppnadata.se
-"Registrera" är en tjänst som riktar sig till de som levererar information till dataportal.se. På Registrera kan man logga in för sin organisation, ställa in vad som ska skördas, se skördningsstatus för sin metadata och övergripande statistik. Skördningen sker i enlighet med metadataspecifikationen [DCAT-AP-SE](dcat/index.md).
+## Admin.dataportal.se
+Tjänst som riktar sig till de som levererar information till dataportal.se. Här kan man logga in för sin organisation, ställa in vad som ska skördas, se skördningsstatus för sin metadata och övergripande statistik. Skördningen sker i enlighet med metadataspecifikationen [DCAT-AP-SE](dcat/index.md).
 
 Läs mer om:
 
-1. [hur registrera fungerar](registry)
+1. [hur admin.dataportal.se fungerar](registry)
 2. [metadataspecifikationen DCAT-AP-SE](dcat)
-
-Notera att registrera.oppnadata.se snart kommer flytta till registrera.dataportal.se.
 
 ## Editera.dataportal.se
 
@@ -29,8 +27,8 @@ Läs mer om hur Editera fungerar för:
 
 Läs mer om hur du får konto på editera.
 
-## Sandbox.dataportal.se och registrera.sandbox.dataportal.se
-För dataägare som ska leverera information till dataportal.se kan det vara nyttigt att först kunna testa sina skördningar innan man skördar på riktigt. För det syftet kan man lägga till sin datakatalog på [registrera.sandbox.dataportal.se](https://registrera.sandbox.dataportal.se) och se resultatet på [www-sandbox.dataportal.se](https://www-sandbox.dataportal.se).
+## Sandbox.dataportal.se och sandbox.admin.dataportal.se
+För dataägare som ska leverera information till dataportal.se kan det vara nyttigt att först kunna testa sina skördningar innan man skördar på riktigt. För det syftet kan man lägga till sin datakatalog på [sandbox.admin.dataportal.se](https://sandbox.admin.dataportal.se) och se resultatet på [www-sandbox.dataportal.se](https://www-sandbox.dataportal.se).
 
 ## Tillgänglighetsredogörelse för denna webbplats
 Denna webbplats har granskats och har en [tillgänglighetsredogörelse](accessibility/statement).
