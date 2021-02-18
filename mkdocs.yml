@@ -37,8 +37,8 @@ extra:
     language: 'sv'
 
 nav:
-  - 'Översikt': index.md
-  - 'Användarkonto': accounts.md
+  - 'Start': index.md
+      - 'Användarkonto': accounts.md
   - 'Specifikationer':
       - 'Översikt': specifications/index.md
       - 'Komma igång': specifications/start.md
