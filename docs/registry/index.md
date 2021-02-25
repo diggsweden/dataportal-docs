@@ -19,3 +19,7 @@ Hanterar organisationer och deras skördningsinställningar.
 ### Verktygslåda
 
 En DCAT-AP-verktygslåda med innehållandes bl.a. en metadata validator.
+
+### Kom igång med att registrera data
+
+Använd vår guide för att [komma igång](start.md).
