@@ -68,6 +68,7 @@ nav:
       - 'Avvikelser och ändringslogg': dcat/docs/changes.md
   - 'Registrera':
       - 'Översikt': registry/index.md
+      - 'Komma igång': registry/start.md
       - 'Nyttja statusrapporten': registry/status.md
       - 'Söka igenom datakataloger': registry/sokning.md
       - 'Hantera organisationer och skördningskällor': registry/organisationer.md

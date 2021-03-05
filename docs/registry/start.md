@@ -1,6 +1,6 @@
 # Komma igång med Registrera
 
-### [Admin.dataportal.se](https://admin.dataportal.se) är en webbplats som kompletterar portalen [dataportal.se](https://dataportal.se). Här kan men se status över vilka organisationer som publicerar sina data redan idag samt få för hur man publicerar själv.
+[Admin.dataportal.se](https://admin.dataportal.se) är en webbplats som kompletterar portalen [dataportal.se](https://dataportal.se). Här kan men se status över vilka organisationer som publicerar sina data redan idag samt få för hur man publicerar själv.
 
 Här kan du:
 
@@ -41,7 +41,7 @@ Så här ändrar du skördningskällan för din organisation:
 Du kan registrera en datakatalog för din organisation genom att:
 
  * [Skapa ett konto](https://admin.dataportal.se/signup), svara på bekräftelsemailet och [logga in](https://admin.dataportal.se/signin).
- * Gå in under [Organisationer]((https://admin.dataportal.se/organization) och skapa en ny katalog där du anger titel, beskrivning samt en skördningskälla. (Observera att skördningskällan ska leda till en DCAT-AP fil som validerar.)
+ * Gå in under [Organisationer](https://admin.dataportal.se/organization) och skapa en ny katalog där du anger titel, beskrivning samt en skördningskälla. (Observera att skördningskällan ska leda till en DCAT-AP fil som validerar.)
  * När katalogen är redo att publiceras uppdaterar du status genom att ändra från opublicerat till publicerat läge (på/av knappen längst till vänster på raden.)
 
 ## C. Sök fram och utforska datamängder som skördats
