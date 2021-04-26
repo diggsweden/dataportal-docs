@@ -73,3 +73,4 @@ nav:
       - 'Söka igenom datakataloger': registry/sokning.md
       - 'Hantera organisationer och skördningskällor': registry/organisationer.md
       - 'Använda verktygslådan': registry/verktygslada.md
+      - 'API': registry/api.md
