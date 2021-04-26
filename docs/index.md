@@ -27,7 +27,7 @@ Läs mer om hur Editera fungerar för:
 
 Läs mer om hur du får konto på editera.
 
-## Sandbox.dataportal.se och sandbox.admin.dataportal.se
+## Sandbox
 För dataägare som ska leverera information till dataportal.se kan det vara nyttigt att först kunna testa sina skördningar innan man skördar på riktigt. För det syftet kan man lägga till sin datakatalog på [sandbox.admin.dataportal.se](https://sandbox.admin.dataportal.se) och se resultatet på [www-sandbox.dataportal.se](https://www-sandbox.dataportal.se).
 
 ## Tillgänglighetsredogörelse för denna webbplats
