@@ -1,3 +1,3 @@
 # Olika versioner av specifikationer
 
-TODO
+Denna dokumentation är under utveckling. 
