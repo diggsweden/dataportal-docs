@@ -1,7 +1,5 @@
 # Redigera ett begrepp
 
-OBS! Den här tjänsten kommer snart - dokumentationen är under bearbetning
-
 På editera uttrycks information om begrepp med hjälp av egenskaper/fält från metadatastandarden SKOS. För att ge bättre översikt har de olika fälten delas upp på editera i fyra sektioner termer, dokumentation, relationer och mappningar.
 
 ## Begreppets termer
