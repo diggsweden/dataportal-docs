@@ -4,8 +4,8 @@ All information om datamängder som syns på [dataportal.se](https://dataportal.
 
 Admin.dataportal.se använder sig av [EntryScape Registry](https://entryscape.com/sv/produkter/registry/) och lagringslösningen [EntryStore](https://entrystore.org/) för att hantera metadata. Generell dokumentation om det underliggande API:et finner du här:
 
-* Swagger för hela API:et https://entrystore.org/api/
-* Samt mer detaljerad information om hur sökning fungerar https://entrystore.org/kb/search/
+* Swagger för hela API:et [https://entrystore.org/api/](https://entrystore.org/api/)
+* Samt mer detaljerad information om hur sökning fungerar [https://entrystore.org/kb/search/](https://entrystore.org/kb/search/)
 
 Utöver denna generella dokumentation följer nedan mer specifik och förenklad dokumentation om hur API:et används på admin.dataportal.se. 
 
