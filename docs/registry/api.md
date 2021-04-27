@@ -79,3 +79,7 @@ I det sistnämnda anropet kan man ändra limit och se historiska data flera år 
 För att förstå resultatet bättre är det rekommenderat att man kombinerar med följande anrop som ger alla senaste skördningsrapporter per organisation. Utöver detaljerad skördningsstatus ser man nämligen också kopplingen mellan `contextId` och namn på organisationen (via propertyn `dcterms:title`):
 
 > [https://admin.dataportal.se/store/search?type=solr&query=tag.literal:latest+AND+metadata.predicate.literal.b1ddd1d5:true&limit=100](https://admin.dataportal.se/store/search?type=solr&query=tag.literal:latest+AND+metadata.predicate.literal.b1ddd1d5:true&limit=100)
+
+Om man bara vill få ut skördninstrapporter för offentliga organisationer kan man lägga till filtret `psi`:
+
+> [https://admin.dataportal.se/store/search?type=solr&query=(tag.literal:latest+AND+tag.literal:psi)+AND+metadata.predicate.literal.b1ddd1d5:true&limit=100](https://admin.dataportal.se/store/search?type=solr&query=(tag.literal:latest+AND+tag.literal:psi)+AND+metadata.predicate.literal.b1ddd1d5:true&limit=100)
