@@ -66,6 +66,13 @@ nav:
       - 'Vanliga frågor': dcat/docs/faq.md
       - 'Interoperabilitet, standarder och profiler': dcat/docs/standards.md
       - 'Avvikelser och ändringslogg': dcat/docs/changes.md
+      - 'Geodata':
+        - 'Översikt': dcat/docs/geodata/index.md
+        - 'Konventioner': dcat/docs/geodata/konventioner.md
+        - 'Generella principer': dcat/docs/geodata/principles.md
+        - 'Vanliga konstruktioner': dcat/docs/geodata/common.md
+        - 'Obligatoriska fält': dcat/docs/geodata/mandatory.md
+        - 'Rekommenderade fält': dcat/docs/geodata/recommended.md
   - 'Registrera':
       - 'Översikt': registry/index.md
       - 'Komma igång': registry/start.md
