@@ -1,0 +1,1017 @@
+
+
+
+<!doctype html>
+<html lang="sv" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <meta http-equiv="x-ua-compatible" content="ie=edge">
+      
+      
+        <link rel="canonical" href="https://docs.dataportal.se/registry/api/">
+      
+      
+        <meta name="author" content="DIGG – Myndigheten för digital förvaltning">
+      
+      
+        <meta name="lang:clipboard.copy" content="Kopiera till urklipp">
+      
+        <meta name="lang:clipboard.copied" content="Kopierat till urklipp">
+      
+        <meta name="lang:search.language" content="sv">
+      
+        <meta name="lang:search.pipeline.stopwords" content="True">
+      
+        <meta name="lang:search.pipeline.trimmer" content="True">
+      
+        <meta name="lang:search.result.none" content="Inga sökresultat">
+      
+        <meta name="lang:search.result.one" content="1 sökresultat">
+      
+        <meta name="lang:search.result.other" content="# sökresultat">
+      
+        <meta name="lang:search.tokenizer" content="[\s\-]+">
+      
+      <link rel="shortcut icon" href="../../assets/images/favicon.ico">
+      <meta name="generator" content="mkdocs-1.1.2, mkdocs-material-4.1.1">
+    
+    
+      
+        <title>API - Dokumentation - Sveriges dataportal</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/application.3020aac5.css">
+      
+        <link rel="stylesheet" href="../../assets/stylesheets/application-palette.224b79ff.css">
+      
+      
+        
+        
+        <meta name="theme-color" content="">
+      
+    
+    
+      <script src="../../assets/javascripts/modernizr.1f0bcf2b.js"></script>
+    
+    
+      
+        <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,400i,700|Roboto+Mono">
+        <style>body,input{font-family:"Roboto","Helvetica Neue",Helvetica,Arial,sans-serif}code,kbd,pre{font-family:"Roboto Mono","Courier New",Courier,monospace}</style>
+      
+    
+    <link rel="stylesheet" href="../../assets/fonts/material-icons.css">
+    
+    
+    
+      
+    
+    
+  </head>
+  
+    
+    
+    <body dir="ltr" data-md-color-primary="white" data-md-color-accent="indigo">
+  
+    <svg class="md-svg">
+      <defs>
+        
+        
+      </defs>
+    </svg>
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" data-md-component="overlay" for="__drawer"></label>
+    
+      <a href="#api-for-admindataportalse" tabindex="1" class="md-skip">
+        Gå till innehållet
+      </a>
+    
+    
+      <header class="md-header" data-md-component="header">
+  <nav class="md-header-nav md-grid">
+    <div class="md-flex">
+      <div class="md-flex__cell md-flex__cell--shrink">
+        <a href="https://docs.dataportal.se/" title="Dokumentation - Sveriges dataportal" class="md-header-nav__button md-logo">
+          
+            <img src="../../img/logo_square.svg" width="24" height="24">
+          
+        </a>
+      </div>
+      <div class="md-flex__cell md-flex__cell--shrink">
+        <label class="md-icon md-icon--menu md-header-nav__button" for="__drawer"></label>
+      </div>
+      <div class="md-flex__cell md-flex__cell--stretch">
+        <div class="md-flex__ellipsis md-header-nav__title" data-md-component="title">
+          
+            <span class="md-header-nav__topic">
+              Dokumentation - Sveriges dataportal
+            </span>
+            <span class="md-header-nav__topic">
+              API
+            </span>
+          
+        </div>
+      </div>
+      <div class="md-flex__cell md-flex__cell--shrink">
+        
+          <label class="md-icon md-icon--search md-header-nav__button" for="__search"></label>
+          
+<div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" placeholder="Sök" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="query" data-md-state="active">
+      <label class="md-icon md-search__icon" for="__search"></label>
+      <button type="reset" class="md-icon md-search__icon" data-md-component="reset" tabindex="-1">
+        &#xE5CD;
+      </button>
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="result">
+          <div class="md-search-result__meta">
+            Skriv sökord
+          </div>
+          <ol class="md-search-result__list"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+        
+      </div>
+      <div class="md-flex__cell md-flex__cell--shrink">
+        <div class="md-header-nav__source" style="width: unset;">
+          
+        </div>
+      </div>
+      
+    </div>
+  </nav>
+</header>
+    
+    <div class="md-container">
+      
+        
+      
+      
+        
+
+  
+
+<nav class="md-tabs md-tabs--active" data-md-component="tabs">
+  <div class="md-tabs__inner md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  <li class="md-tabs__item">
+    
+      <a href="../.." title="Översikt" class="md-tabs__link">
+        Översikt
+      </a>
+    
+  </li>
+
+      
+        
+      
+        
+  
+  
+    <li class="md-tabs__item">
+      
+        <a href="../../specifications/" title="Specifikationer" class="md-tabs__link">
+          Specifikationer
+        </a>
+      
+    </li>
+  
+
+      
+        
+  
+  
+    <li class="md-tabs__item">
+      
+        <a href="../../concepts/" title="Begrepp" class="md-tabs__link">
+          Begrepp
+        </a>
+      
+    </li>
+  
+
+      
+        
+  
+  
+    <li class="md-tabs__item">
+      
+        <a href="../../dcat/index.md" title="Metadata" class="md-tabs__link">
+          Metadata
+        </a>
+      
+    </li>
+  
+
+      
+        
+  
+  
+    <li class="md-tabs__item">
+      
+        <a href="../" title="Registrera" class="md-tabs__link md-tabs__link--active">
+          Registrera
+        </a>
+      
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+      
+      <main class="md-main">
+        <div class="md-main__inner md-grid" data-md-component="container">
+          
+            
+              <div class="md-sidebar md-sidebar--primary" data-md-component="navigation">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    <nav class="md-nav md-nav--primary" data-md-level="0">
+  <label class="md-nav__title md-nav__title--site" for="__drawer">
+    <a href="https://docs.dataportal.se/" title="Dokumentation - Sveriges dataportal" class="md-nav__button md-logo">
+      
+        <img src="../../img/logo_square.svg" width="48" height="48">
+      
+    </a>
+    Dokumentation - Sveriges dataportal
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+      
+
+
+  <li class="md-nav__item">
+    <a href="../.." title="Översikt" class="md-nav__link">
+      Översikt
+    </a>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item">
+    <a href="../../accounts/" title="Användarkonto" class="md-nav__link">
+      Användarkonto
+    </a>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+      <input class="md-toggle md-nav__toggle" data-md-toggle="nav-3" type="checkbox" id="nav-3">
+    
+    <label class="md-nav__link" for="nav-3">
+      Specifikationer
+    </label>
+    <nav class="md-nav" data-md-component="collapsible" data-md-level="1">
+      <label class="md-nav__title" for="nav-3">
+        Specifikationer
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../specifications/" title="Översikt" class="md-nav__link">
+      Översikt
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../specifications/start/" title="Komma igång" class="md-nav__link">
+      Komma igång
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../specifications/edit/" title="Redigera specifikationer" class="md-nav__link">
+      Redigera specifikationer
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../specifications/benefits/" title="Fördelar specfikationer" class="md-nav__link">
+      Fördelar specfikationer
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+      <input class="md-toggle md-nav__toggle" data-md-toggle="nav-4" type="checkbox" id="nav-4">
+    
+    <label class="md-nav__link" for="nav-4">
+      Begrepp
+    </label>
+    <nav class="md-nav" data-md-component="collapsible" data-md-level="1">
+      <label class="md-nav__title" for="nav-4">
+        Begrepp
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../concepts/" title="Översikt" class="md-nav__link">
+      Översikt
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../concepts/start/" title="Komma igång" class="md-nav__link">
+      Komma igång
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../concepts/edit/" title="Redigera begrepp" class="md-nav__link">
+      Redigera begrepp
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../concepts/collab/" title="Samarbeta med andra" class="md-nav__link">
+      Samarbeta med andra
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../concepts/publish/" title="Publicera" class="md-nav__link">
+      Publicera
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../concepts/harvest/" title="Skörda terminologier" class="md-nav__link">
+      Skörda terminologier
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../concepts/reuse/" title="Återanvända begrepp" class="md-nav__link">
+      Återanvända begrepp
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../concepts/linking/" title="Sammanlänka begrepp" class="md-nav__link">
+      Sammanlänka begrepp
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../concepts/background/" title="Bakgrund" class="md-nav__link">
+      Bakgrund
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+
+  <li class="md-nav__item md-nav__item--nested">
+    
+      <input class="md-toggle md-nav__toggle" data-md-toggle="nav-5" type="checkbox" id="nav-5">
+    
+    <label class="md-nav__link" for="nav-5">
+      Metadata
+    </label>
+    <nav class="md-nav" data-md-component="collapsible" data-md-level="1">
+      <label class="md-nav__title" for="nav-5">
+        Metadata
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../dcat/index.md" title="Introduktion" class="md-nav__link">
+      Introduktion
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../dcat/docs/harvesting.md" title="Skördningsspecifikation" class="md-nav__link">
+      Skördningsspecifikation
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../dcat/docs/dataportal.md" title="Metadata på dataportalen" class="md-nav__link">
+      Metadata på dataportalen
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="https://docs.dataportal.se/dcat/sv" title="Metadataspecifikation - svenska" class="md-nav__link">
+      Metadataspecifikation - svenska
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="https://docs.dataportal.se/dcat/en" title="Metadataspecification - english" class="md-nav__link">
+      Metadataspecification - english
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../dcat/docs/recommendations.md" title="Rekommendationer" class="md-nav__link">
+      Rekommendationer
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../dcat/docs/examples.md" title="Exempel" class="md-nav__link">
+      Exempel
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../dcat/docs/faq.md" title="Vanliga frågor" class="md-nav__link">
+      Vanliga frågor
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../dcat/docs/standards.md" title="Interoperabilitet, standarder och profiler" class="md-nav__link">
+      Interoperabilitet, standarder och profiler
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../../dcat/docs/changes.md" title="Avvikelser och ändringslogg" class="md-nav__link">
+      Avvikelser och ändringslogg
+    </a>
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+      
+      
+      
+
+  
+
+
+  <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+    
+      <input class="md-toggle md-nav__toggle" data-md-toggle="nav-6" type="checkbox" id="nav-6" checked>
+    
+    <label class="md-nav__link" for="nav-6">
+      Registrera
+    </label>
+    <nav class="md-nav" data-md-component="collapsible" data-md-level="1">
+      <label class="md-nav__title" for="nav-6">
+        Registrera
+      </label>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../" title="Översikt" class="md-nav__link">
+      Översikt
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../start/" title="Komma igång" class="md-nav__link">
+      Komma igång
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../status/" title="Nyttja statusrapporten" class="md-nav__link">
+      Nyttja statusrapporten
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../sokning/" title="Söka igenom datakataloger" class="md-nav__link">
+      Söka igenom datakataloger
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../organisationer/" title="Hantera organisationer och skördningskällor" class="md-nav__link">
+      Hantera organisationer och skördningskällor
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+
+  <li class="md-nav__item">
+    <a href="../verktygslada/" title="Använda verktygslådan" class="md-nav__link">
+      Använda verktygslådan
+    </a>
+  </li>
+
+        
+          
+          
+          
+
+  
+
+
+  <li class="md-nav__item md-nav__item--active">
+    
+    <input class="md-toggle md-nav__toggle" data-md-toggle="toc" type="checkbox" id="__toc">
+    
+      
+    
+    
+      <label class="md-nav__link md-nav__link--active" for="__toc">
+        API
+      </label>
+    
+    <a href="./" title="API" class="md-nav__link md-nav__link--active">
+      API
+    </a>
+    
+      
+<nav class="md-nav md-nav--secondary">
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">Innehållsförteckning</label>
+    <ul class="md-nav__list" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#uppdateringsfrekvens" title="Uppdateringsfrekvens" class="md-nav__link">
+    Uppdateringsfrekvens
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#nattlig-dump" title="Nattlig dump" class="md-nav__link">
+    Nattlig dump
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#datamangdssok" title="Datamängdssök" class="md-nav__link">
+    Datamängdssök
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#skordningsstatus" title="Skördningsstatus" class="md-nav__link">
+    Skördningsstatus
+  </a>
+  
+</li>
+      
+      
+      
+      
+      
+    </ul>
+  
+</nav>
+    
+  </li>
+
+        
+      </ul>
+    </nav>
+  </li>
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="toc">
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+<nav class="md-nav md-nav--secondary">
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">Innehållsförteckning</label>
+    <ul class="md-nav__list" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#uppdateringsfrekvens" title="Uppdateringsfrekvens" class="md-nav__link">
+    Uppdateringsfrekvens
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#nattlig-dump" title="Nattlig dump" class="md-nav__link">
+    Nattlig dump
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#datamangdssok" title="Datamängdssök" class="md-nav__link">
+    Datamängdssök
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#skordningsstatus" title="Skördningsstatus" class="md-nav__link">
+    Skördningsstatus
+  </a>
+  
+</li>
+      
+      
+      
+      
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          <div class="md-content">
+            <article class="md-content__inner md-typeset">
+              
+                
+                
+                <h1 id="api-for-admindataportalse">API för (admin.)dataportal.se<a class="headerlink" href="#api-for-admindataportalse" title="Permanent link">&para;</a></h1>
+<p>All information om datamängder som syns på <a href="https://dataportal.se">dataportal.se</a> finns tillgängliga via API:et på <a href="https://admin.dataportal.se">admin.dataportal.se</a>. Det innebär att om man har andra behov som inte täcks av vad som finns på dataportal.se eller api.dataportal.se så kan man ladda ner informationen och vidareutnyttja utifrån eget tycke.</p>
+<p>Admin.dataportal.se använder sig av <a href="https://entryscape.com/sv/produkter/registry/">EntryScape Registry</a> och lagringslösningen <a href="https://entrystore.org/">EntryStore</a> för att hantera metadata. Generell dokumentation om det underliggande API:et finner du här:</p>
+<ul>
+<li>Swagger för hela API:et <a href="https://entrystore.org/api/">https://entrystore.org/api/</a></li>
+<li>Samt mer detaljerad information om hur sökning fungerar <a href="https://entrystore.org/kb/search/">https://entrystore.org/kb/search/</a></li>
+</ul>
+<p>Utöver denna generella dokumentation följer nedan mer specifik och förenklad dokumentation om hur API:et används på admin.dataportal.se. </p>
+<h2 id="uppdateringsfrekvens">Uppdateringsfrekvens<a class="headerlink" href="#uppdateringsfrekvens" title="Permanent link">&para;</a></h2>
+<p>Varje natt försöker registrera uppdatera infomrationen om datamängderna genom att skörda om från alla registrerade organisationer. Det innebär att informationen kan som mest vara 24 timmar gammal förutsatt att skördningen från källan fungerar som den ska.</p>
+<h2 id="nattlig-dump">Nattlig dump<a class="headerlink" href="#nattlig-dump" title="Permanent link">&para;</a></h2>
+<p>Varje natt efter att informationen om datamängder uppdaterats skapas en dump där all information samlats i formatet <a href="https://www.w3.org/TR/rdf-syntax-grammar/">RDF/XML</a> enligt den svenska profilen DCAT-AP-SE2.0.0:</p>
+<blockquote>
+<p><a href="http://admin.dataportal.se/all.rdf">http://admin.dataportal.se/all.rdf</a></p>
+</blockquote>
+<h2 id="datamangdssok">Datamängdssök<a class="headerlink" href="#datamangdssok" title="Permanent link">&para;</a></h2>
+<p>Datamängderna beskrivs med hjälp av DCAT-AP-SE2.0.0 och formatet som används är RDF. API:et tillåter anrop för att få ut enskilda metadata om enskilda datamängder såväl som ett sökAPI där man kan filtrera fram vilka datamängder man vill ha i en lista. Man kan naturligtvis också välja att inte ha något filter och få en paginerad lista med alla datamängder, följande API anrop gör just det:</p>
+<blockquote>
+<p><a href="https://admin.dataportal.se/store/search?type=solr&amp;query=rdfType:http%5C%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23Dataset+AND+public:true&amp;limit=10&amp;offset=0&amp;sort=modified+desc">https://admin.dataportal.se/store/search?type=solr&amp;query=rdfType:http%5C%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23Dataset+AND+public:true&amp;limit=10&amp;offset=0&amp;sort=modified+desc</a></p>
+</blockquote>
+<p>Här används <code>offset</code> för paginering, parametern <code>limit</code> kan ökas till max 100 för att få fler svar i ett anrop. Parametern <code>rdfType</code> indikerar vilken typ av entiteter vi söker efter, i detta fall är det datamängder då typen är <code>http://www.w3.org/ns/dcat#Dataset</code>, observera att först har tecknet <code>:</code> escapats då det har en särskild betydelse i frågespråket som används (Solr) och därefter har uttrycket urlenkodats.</p>
+<p>Svaren man får tillbaka är en JSON struktur som ser ut som:</p>
+<pre><code>{
+   "offset": 0,
+   "limit": 10,
+   "results": 7038,
+   "resource" {
+      "children": [
+         {
+            "contextId": "574",
+            "entryId": "2700",
+            "metadata": {
+                // Dataset metadata 
+            },
+            ...
+         },
+         ...
+      ]
+   }
+}
+</code></pre>
+<p>Datamängdernas metadata uttrycks i <a href="https://www.w3.org/TR/rdf-json/">formatet rdf/json</a>.</p>
+<p>Om man har koll på vilken identitet en datamängd har, dvs dess URI kan man göra följande anrop för att nå dess metadata:</p>
+<blockquote>
+<p><a href="https://admin.dataportal.se/store/search?type=solr&amp;query=public:true+AND+(resource:URI)">https://admin.dataportal.se/store/search?type=solr&amp;query=public:true+AND+(resource:URI)</a></p>
+</blockquote>
+<p>Där du ersätter URI med datamängdens adress (eller någon annan entitet som en utgivare, kontakt, distribution osv.), glöm inte att först escapa <code>:</code> och sen urlenkoda.</p>
+<p>Notera att i sökresultat får man bara med metadata för precis det man söker efter t.ex. datamängdens egen metadata. Man får inte med refererade entiteter, t.ex. distributioner, utgivare, kontakter osv. Dessa är bara angivna via deras identifierare (URI:er). Detta skiljer sig från dumpen ovan där alla relaterade entiteter finns med.</p>
+<p>Det går att be om att få ut all metadata för en viss datamängd om man känner till dess identitet i API:et. I resultatlistan anges varje träffs identitet via en kombinationen av<code>contextId</code> och <code>entryId</code>. Med hjälp av dessa id:n kan vi få ut all metadata för en datamängd:</p>
+<blockquote>
+<p><a href="https://admin.dataportal.se/store/{contextId}/entry/{entryId}?recursive=dcat">https://admin.dataportal.se/store/{contextId}/entry/{entryId}?recursive=dcat</a></p>
+</blockquote>
+<p>Du kan välja mellan lite olika format, antingen via content negotiation eller genom att sätta den explicita format parametern <code>&amp;format=text/turtle</code>. Om man inte anger ett format får man <code>application/rdf+xml</code>.</p>
+<h2 id="skordningsstatus">Skördningsstatus<a class="headerlink" href="#skordningsstatus" title="Permanent link">&para;</a></h2>
+<p>Den som är nyfiken över hur många datamängder det finns per organisation kan göra följande anrop:</p>
+<blockquote>
+<p><a href="https://admin.dataportal.se/charts/orgData.json">https://admin.dataportal.se/charts/orgData.json</a></p>
+</blockquote>
+<p>För att få information om exakt vilken organisation som skördades senaste dygnet och hur många av dessa datamängder som kommer från offentlig sektor kan man göra följande anrop:</p>
+<blockquote>
+<p><a href="https://admin.dataportal.se/store/search?type=solr&amp;query=rdfType:http%5C%3A%2F%2Fentrystore.org%2Fterms%2Fstatistics%23CatalogStatistics&amp;limit=1">https://admin.dataportal.se/store/search?type=solr&amp;query=rdfType:http%5C%3A%2F%2Fentrystore.org%2Fterms%2Fstatistics%23CatalogStatistics&amp;limit=1</a></p>
+</blockquote>
+<p>I det sistnämnda anropet kan man ändra limit och se historiska data flera år tillbaka. Formatet i det svaret kräver dock lite mer bearbetning då organisationsnamn inte står i klartext utan istället anges indirekt via ett <code>contextId</code> som motsvarar en skördad datakatalog. Man kan se <code>contextId</code> insprängt i en speciell property, som i följande exempel där contextId är <code>170</code>, värdet som pekas ut är antalet datamängder som skördats för den organisationen:</p>
+<pre><code>http://entrystore.org/terms/statistics#datasets_in_context_170: 2
+</code></pre>
+<p>För att förstå resultatet bättre är det rekommenderat att man kombinerar med följande anrop som ger alla senaste skördningsrapporter per organisation. Utöver detaljerad skördningsstatus ser man nämligen också kopplingen mellan <code>contextId</code> och namn på organisationen (via propertyn <code>dcterms:title</code>):</p>
+<blockquote>
+<p><a href="https://admin.dataportal.se/store/search?type=solr&amp;query=tag.literal:latest+AND+metadata.predicate.literal.b1ddd1d5:true&amp;limit=100">https://admin.dataportal.se/store/search?type=solr&amp;query=tag.literal:latest+AND+metadata.predicate.literal.b1ddd1d5:true&amp;limit=100</a></p>
+</blockquote>
+<p>Om man bara vill få ut skördninstrapporter för offentliga organisationer kan man lägga till filtret <code>psi</code>:</p>
+<blockquote>
+<p><a href="https://admin.dataportal.se/store/search?type=solr&amp;query=(tag.literal:latest+AND+tag.literal:psi)+AND+metadata.predicate.literal.b1ddd1d5:true&amp;limit=100">https://admin.dataportal.se/store/search?type=solr&amp;query=(tag.literal:latest+AND+tag.literal:psi)+AND+metadata.predicate.literal.b1ddd1d5:true&amp;limit=100</a></p>
+</blockquote>
+                
+                  
+                
+              
+              
+                
+
+
+              
+            </article>
+          </div>
+        </div>
+      </main>
+      
+        
+<footer class="md-footer">
+  
+    <div class="md-footer-nav">
+      <nav class="md-footer-nav__inner md-grid">
+        
+          <a href="../verktygslada/" title="Använda verktygslådan" class="md-flex md-footer-nav__link md-footer-nav__link--prev" rel="prev">
+            <div class="md-flex__cell md-flex__cell--shrink">
+              <i class="md-icon md-icon--arrow-back md-footer-nav__button"></i>
+            </div>
+            <div class="md-flex__cell md-flex__cell--stretch md-footer-nav__title">
+              <span class="md-flex__ellipsis">
+                <span class="md-footer-nav__direction">
+                  Föregående
+                </span>
+                Använda verktygslådan
+              </span>
+            </div>
+          </a>
+        
+        
+      </nav>
+    </div>
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-footer-copyright">
+        
+          <div class="md-footer-copyright__highlight">
+            Copyright &copy; 2020 DIGG – Myndigheten för digital förvaltning
+          </div>
+        
+        
+      </div>
+      <div class="md-footer-copyright">
+        <a href="/accessibility/statement">Tillgänglighetsredogörelse</a>
+      </div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    
+      <script src="../../assets/javascripts/application.3ca04de7.js"></script>
+      
+        
+        
+          
+          <script src="../../assets/javascripts/lunr/lunr.stemmer.support.js"></script>
+          
+            
+              
+              
+                <script src="../../assets/javascripts/lunr/lunr.sv.js"></script>
+              
+            
+          
+          
+        
+      
+      <script>app.initialize({version:"1.1.2",url:{base:"../.."}})</script>
+      
+        <script src="../../search/main.js"></script>
+      
+    
+  </body>
+</html>
