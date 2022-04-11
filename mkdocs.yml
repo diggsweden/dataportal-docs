@@ -45,6 +45,8 @@ nav:
       - 'Redigera specifikationer': specifications/edit.md
 #      - 'Versionshantering': specifications/versions.md
       - 'Fördelar specfikationer': specifications/benefits.md
+      - 'Metadataspecifikation - svenska': https://docs.dataportal.se/prof/sv
+      - 'Metadataspecifikation - engelska': https://docs.dataportal.se/prof/en
   - 'Begrepp':
       - 'Översikt': concepts/index.md
       - 'Komma igång': concepts/start.md
