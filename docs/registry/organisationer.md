@@ -42,5 +42,5 @@ För att rensa er datakatalog ändrar ni skördningskällan från en trasig kata
 12. Se och bekräfta att du nu har länken http://admin.dataportal.se/empty.rdf under rubriken "Skördningskälla" / Harvesting Source.
 13. Nu behöver du skörda den nya katalogen för att rensa bort dina gamla metadata. Därför ska du klicka på fliken "Status" i popup-rutan.
 14. Klicka sedan på blå knappen "Skörda om" ("Reharvest").
-15. Invänta att skördningen är klar. Efter 5 minuter kan du kan klicka på uppdatera-ikonen bredvid blå knappen "Skörda om" och se att jobbet är klart.
+15. Invänta att skördningen är klar. Efter 5-10 minuter kan du kan klicka på uppdatera-ikonen bredvid blå knappen "Skörda om" och se att jobbet är klart.
 16. Grattis! Du har nu bytt till en tom metadatakatalog och rensat gammal metadata från din organisation!
