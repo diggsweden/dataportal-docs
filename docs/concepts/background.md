@@ -1,7 +1,5 @@
 # Bakgrund
 
-- Den här dokumentationen är under bearbetning. 
-
 I denna dokumentation använder vi oss av följande definitioner för begrepp och terminologi:
 
 **Begrepp** - ett begrepp motsvarar något mer eller mindre abstrakt som vi eller maskiner kommunicerar kring. Ett begrepp bör ha en definition och en eller flera ord eller koder som används för att referera till det. T.ex. begreppet “Sambo” kan också refereras till som “Sammanboende” och eller kanske med en fyrsiffrig kod som används internt i olika system.
