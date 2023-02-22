@@ -1,11 +1,6 @@
 site_author: 'DIGG – Myndigheten för digital förvaltning'
 site_url: 'https://docs.dataportal.se/'
 
-extra:
-  social:
-    - type: 'globe'
-      link: 'https://digg.se'
-
 markdown_extensions:
   - admonition
   - attr_list
@@ -22,17 +17,21 @@ theme:
     text: 'Roboto'
     code: 'Roboto Mono'
   logo: 'img/logo_square.svg'
+  icon:
+    logo: logo
 #    icon: "\uE80C"
-  feature:
-    tabs: true
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
   favicon: assets/images/favicon.ico
   language: 'sv'
 
 site_name: Dokumentation - Sveriges dataportal
 
-copyright: 'Copyright &copy; 2020 DIGG – Myndigheten för digital förvaltning'
+copyright: 'Copyright &copy; 2023 <a href="https://digg.se" target="_blank">DIGG – Myndigheten för digital förvaltning</a>'
 
 extra:
+  generator: false
   search:
     language: 'sv'
 
