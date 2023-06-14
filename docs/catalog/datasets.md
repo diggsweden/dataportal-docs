@@ -102,22 +102,26 @@ För att göra datamängden sökbar, och därmed möjlig att hitta, behöver du 
 Att fylla i de olika fälten kan kräva lite eftertanke och arbete men de är mycket viktiga för att göra det möjligt att hitta datamängderna, både i vår egen katalog men också i andra kataloger som skördar vår katalog (t.ex dataportal.se).
 
 #### Nyckelord
+
 Beskriv datamängden med egna nyckelord, ett per rad utan kommatecken. Skapa en ny rad med plus-tecknet (+).
 
 ![Skärmdump av datamängdens metadatadialog](img/catalog_dataset_edit_keywords.png)
 
 ### Kategori (Data Theme Vocabulary)
+
 Välj en eller flera ämneskategorier enligt Data Theme Vocabulary där din datamängd passar in.
 ![Skärmdump av Kategori](img/catalog_dataset_metadata-category.png)
 *Kategori (Data Theme Vocabulary)*
 
 ### Datum – Utgivningsdatum – Ändringsdatum
+
 ![Skärmdump av Datum – Utgivningsdatum – Ändringsdatum](img/catalog_dataset_metadata_date_publishingdate_changedate.png)
 *Datum – Utgivningsdatum – Ändringsdatum*
 
 Ange datamängdens utgivningsdatum samt eventuellt ändringsdatum, vid underhåll.
 
 ### Tidsperiod
+
 Metadatafältet Tidsperiod under fliken Frivilligt betyder att du kan ange den tidsperiod som datamängden gäller, t.ex. mellan ett antal månader samma år eller ett antal år, eller dagar samma vecka. Du kan ange detta genom att skriva in datumet eller genom att klicka på kalenderikonen. Detta gäller både för tidsperiodens start eller slut.
 
 ![Skärmdump av Tidsperiod Start och Slut](img/catalog_dataset_metadata_time_period_start_end.png)
@@ -256,6 +260,7 @@ Kom ihåg att klicka på "Skapa" längst ned för att spara.
 # Publicera
 
 ## Tillgängliggör publicering
+
 Vill du veta om katalogen du arbetar i är publicerad och därmed är Publik? I så fall ska knappen Publik synas och vara möjlig att klicka på. Om denna knapp inte syns eller inte går att klicka på så behöver du eller kollega som är Gruppansvarig publicera den Katalog du använder. Se i så fall översikt över Kataloger och klicka på den röda knappen för den opublicerade katalogen och aktivera den.
 
 ### Förhandsvisa innan publicering
@@ -271,6 +276,7 @@ Detta är för att se att datamängden och beskrivningar är korrekta och få en
 När du tittat klart på förhandsvisningen kan du stänga fliken eller backa tillbaka och antingen fortsätta beskriva genom "Redigera" eller gå till att Publicera.
 
 ### Publicera med knappen Status
+
 När du är färdig med beskrivningen av din datamängd och dina distributioner så ställer du dig i översiktsvyn för din datamängd.
 
 ![Skärmdump av Datamängd opublicerad](img/catalog_dataset_publish_unpublished.png)

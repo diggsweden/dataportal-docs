@@ -10,9 +10,11 @@ Admin.dataportal.se använder sig av [EntryScape Registry](https://entryscape.co
 Utöver denna generella dokumentation följer nedan mer specifik och förenklad dokumentation om hur API:et används på admin.dataportal.se. 
 
 ## Uppdateringsfrekvens
+
 Varje natt försöker registrera uppdatera infomrationen om datamängderna genom att skörda om från alla registrerade organisationer. Det innebär att informationen kan som mest vara 24 timmar gammal förutsatt att skördningen från källan fungerar som den ska.
 
 ## Nattlig dump
+
 Varje natt efter att informationen om datamängder uppdaterats skapas en dump där all information samlats i formatet [RDF/XML](https://www.w3.org/TR/rdf-syntax-grammar/) enligt den svenska profilen DCAT-AP-SE2.0.0:
 
 > [http://admin.dataportal.se/all.rdf](http://admin.dataportal.se/all.rdf)

@@ -47,6 +47,7 @@ Tänk på att ange titel både på svenska och engelska.
 ![Skärmdump dubbelspråkig titel](img/catalog_proposal_dual_title.png)
 
 #### Ange beskrivning
+
 När du angett en tydlig titel som är kortare än en mening så är det viktigt att skriva en beskrivning för att göra det enklare att förstå datamängden. Beskrivningen ska göra det tydligt för användaren att förstå vad det är för datamängd. Även denna uppgift är obligatorisk.
 
 Tänk på att beskrivningen ska vara både på svenska och engelska.
@@ -60,6 +61,7 @@ Om det finns till exempel en begäran om datamängd från exempelvis länk till 
 ![Skärmdump Request URI](img/catalog_proposal_request_uri.png)
 
 #### Skapa förslag
+
 När du angett titel och beskrivning så klickar du på knappen “Skapa” längst ned.
 
 ![Skärmdump Skapa förslag](img/catalog_proposal_create.png)

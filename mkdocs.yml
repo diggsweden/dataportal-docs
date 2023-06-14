@@ -47,6 +47,7 @@ nav:
       - 'Fördelar specfikationer': specifications/benefits.md
   - 'Delad katalog':
       - 'Översikt': catalog/index.md
+      - 'Komma igång': catalog/start.md
       - 'Katalog': catalog/catalog.md
       - 'Kontakter': catalog/contacts.md
       - 'Förslag': catalog/suggestions.md      
