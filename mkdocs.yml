@@ -43,8 +43,16 @@ nav:
       - 'Översikt': specifications/index.md
       - 'Komma igång': specifications/start.md
       - 'Redigera specifikationer': specifications/edit.md
-#      - 'Versionshantering': specifications/versions.md
+#     - 'Versionshantering': specifications/versions.md
       - 'Fördelar specfikationer': specifications/benefits.md
+  - 'Delad katalog':
+      - 'Översikt': catalog/index.md
+      - 'Katalog': catalog/catalog.md
+      - 'Kontakter': catalog/contacts.md
+      - 'Förslag': catalog/suggestions.md      
+      - 'Datamängder': catalog/datasets.md
+      - 'Datatjänster': catalog/dataservices.md
+      - 'Dokument': catalog/documents.md
   - 'Begrepp':
       - 'Översikt': concepts/index.md
       - 'Komma igång': concepts/start.md
