@@ -6,13 +6,9 @@ När du står i översiktsvyn av en katalog kan du klicka på Kontakter.
 
 ![Skärmdump av översikt kontaktlista](img/catalog_contacts_overview.png)
 
-### Video: Lägg till och skapa en kontakt
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/igZ60ygJ5uA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
 ## Lista
 
-En Kontakt anges som en funktionsadress till en datamängd. Det är en ansvarig funktion för datamängdens förvaltning och har som ansvar att hålla metadata uppdaterad och korrekt. Använd sökfältet för att hitta den kontakt som du vill ange i din datamängd. Det krävs minst tre tecken för att kunna söka efter en kontakt. Finns kontakten redan så kan du hoppa över detta steg.
+En Kontakt anges helst som en funktionsadress till en datamängd, kopplad till funktion eller process i organisationen, i sista hand en personbunden adress. Denna kontakt är en ansvarig funktion för datamängdens förvaltning och har som ansvar att hålla metadata uppdaterad och korrekt. Använd sökfältet för att hitta den kontakt som du vill ange i din datamängd. Det krävs minst tre tecken för att kunna söka efter en kontakt. Finns kontakten redan så kan du hoppa över detta steg.
 
 ![Skärmdump av kontaktlista](img/catalog_contacts_list.png)
 
@@ -36,7 +32,7 @@ Fyll i Obligatoriska och Rekommenderade fält. Frivilliga fält finns inte.
 
 Klicka slutligen på “Skapa” längst ned.
 
-Kontakten ska vara en underorganisation i organisationen som lagts till under [organisationer](organisationer.md). Det kan till exempel vara en arbetsenhet eller projektenhet med funktionsadress som ansvarig har tillgång still. Klicka på Organisation och fyll i Obligatoriska och Rekommenderade fält. Frivilliga fält finns ej.
+Kontakten ska vara en underorganisation i din organisation. Det kan till exempel vara en arbetsenhet eller projektenhet med funktionsadress som ansvarig har tillgång still. Klicka på Organisation och fyll i Obligatoriska och Rekommenderade fält. Frivilliga fält finns ej.
 
 ## Redigera och versioner 
 

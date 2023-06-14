@@ -1,10 +1,10 @@
 # Dokument
 
-I avsnittet "Dokument" i EntryScape Catalog är det möjligt att ladda upp filer som sedan kan länkas till. För närvarande stöds tre dokumenttyper: Dokumentation, Licens och Standard/Rekommendation/Specifikation.
+I funktionen "Dokument" är det möjligt att länka till kompletterande dokument för din metadata. Det kan handla om t.ex. ytterligare information om din datamängd, datatjänst, licens, policy eller annat valfritt komplement till din metadata du beskrivit och publicerat. För närvarande stöds tre dokumenttyper: Dokumentation, Licens och Standard/Rekommendation/Specifikation.
 
 ## Översikt
 
-När du står i katalogen kan du se antalet inlagda dokument och funktionen dokument.
+När du står i katalogen kan du se antalet länkade dokument och funktionen dokument.
 
 ![Skärmdump översikt av dokument](img/catalog_documents_overview.png)
 
@@ -18,11 +18,7 @@ Om det inte finns dokument eller du vill lägga till dokument finns det två alt
 
 ![Skärmdump av tom lista dokument](img/catalog_documents_empty_list.png)
 
-### Importera
-
-#### Video: Importera en specifikation
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/dUZg0l8SNK4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+### Importera specifikation
 
 Klicka på "Importera" för att importera det första dokumentet från länkade dataportaler, oftast är dessa specifikationer, d.v.s. instruktioner och guider, för specifika datamängder.
 
@@ -40,15 +36,15 @@ Om du vill börja med att skapa första dokumentet klickar du på "Skapa".
 
 ![Skärmdump av skapa första dokument](img/catalog_documents_create_first_document.png)
 
-Ange sedan länk (URL) eller välj fil och ladda upp det dokument du vill hänvisa till. Det kan vara PDF, webbsida via länk eller annat valfritt.
+Ange sedan länk (URL) till det dokument du vill hänvisa till. Det kan vara PDF, webbsida via länk eller annat valfritt.
 
 Välj också dokumenttyp om det är Dokumentation, Licens och Standard/Rekommendation/Specifikation.
 
-Fyll sedan i ytterligare metadata och klicka Skapa.
+Fyll sedan i ytterligare metadata och klicka "Skapa".
 
 ![Skärmdump av beskriv dokument](img/catalog_documents_create_describe_document.png)
 
 ## Använd uppladdade filer som dokumentation
 
-I varje datamängd kan du hänvisa till importerade, länkade och uppladdade dokument. Använd metadatafältet "Dokumentation" och välj dokument i listan.
+I varje datamängd kan du hänvisa till importerade och länkade dokument. Använd metadatafältet "Dokumentation" och välj dokument i listan.
 

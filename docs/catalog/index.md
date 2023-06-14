@@ -1,28 +1,24 @@
 # Delad katalog
 
- * Har den kommun, region eller statliga myndighet du jobbar vid ingen central metadatakatalog? Då kan ni använda en delad metadatakatalog hos oss på Digg.
+ * Har din kommun, region eller statliga myndighet som du jobbar vid ingen central metadatakatalog? Då kan ni använda en delad metadatakatalog hos oss på Digg.
  * Om din organisation vill skapa en lokal källa på den delade metadatakatalogen kontaktar ni Digg på [info@digg.se](mailto:info@digg.se). Förbered er med max två medarbetares e-postadresser i organisation för registrering och hantering. Användarinstruktioner för användning av den delade katalogen finns här.
 
 Datamängder och datatjänster (APIer) med metadata enligt [DCAT-AP-SE](/DCAT-AP-SE/index.md) har många nyttor i samband med Sveriges Dataportal.
 
 För den nyfikne finns en fördjupande text att läsa om [att publicera metadata och hur de hör ihop med dataportal.se](https://docs.dataportal.se/dcat/).
 
-## Jobba med delad katalog på editera
+## Jobba med delad katalog på editera.dataportal.se
 
-1. [Komma igång](start.md)
-2. [Redigera begrepp](edit.md)
-3. [Samarbeta med andra aktörer](collab.md)
-4. [Publicera till dataportalen](publish.md)
-
-## Begrepp från andra källor
-
-1. [Skörda terminologier](harvest.md)
-2. [Återanvända begrepp](reuse.md)
-3. [Sammanlänka begrepp](linking.md)
+1. [Kom igång](index.md)
+2. [Redigera förslag](suggestions.md)
+3. [Jobba med datamängder](datasets.md)
+4. [Jobba med datatjänster](dataservices.md)
+5. [Redigera kontakter](contacts.md)
+6. [Länka och koppla entiteter till dokument](documents.md)
 
 ## Delningsinställningar
 
-I EntryScape Catalog kan en användare vara antingen en gruppansvarig eller en medlem.
+I delad katalog kan en användare vara antingen en gruppansvarig eller en medlem. Digg hjälper till att göra 2 tillåtna personbundna användare till gruppansvariga i din organisations katalog. 
 
 ![Skärmdump av att gå in i delningsinställningarna](img/catalog_enter_sharing_settings.png)
 
@@ -44,17 +40,9 @@ Om du inte har tillgång till den katalog du behöver så begär tillgång av de
 
 Observera att stegen i denna instruktion om att ge tillgång till en katalog kräver att du är Gruppansvarig för att kunna följas och utföras. Du som gör detta som Medlem i en katalog kommer inte kunna hantera andra än dig själv.
 
-#### Video: Ändra roller - gruppansvarig, medlem och rättigheter
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/oThPLT-xvas" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-#### Video: Ändra rättigheter på deltagare
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/4Dk-ad59wlk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
 ### Dela en datakatalog och lägg till ansvarig
 
-!!! info Observera att du endast kan göra detta om du har nivån Gruppansvarig. 
+!!! info Observera att det är lämpligast att Digg kan göra denna ändring för din organisation.
 
 Klicka på alternativmenyn på katalogen där du vill lägga till en användare. Klicka sen på Delningsinställningar. 
 
@@ -70,10 +58,6 @@ Ska personen vara Gruppansvarig (till exempel enhetschef) så klicka på Person-
 
 Klicka slutligen “KLART” om det behövs.
 
-#### Video: Katalog - Lägg till användare
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/3VyX7tOczq4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
 ### Registrering och inloggning via Single-Sign-On (SSO)
 
 Din organisation kan ha installerat och konfigurerat inloggning med SSO. Tillgång till resurser och olika behörigheter sätts när de skapat konto åt dig eller ändras efteråt.
@@ -82,7 +66,7 @@ Din organisation kan ha installerat och konfigurerat inloggning med SSO. Tillgå
 
 ## Ladda ned
 
-Du kan ladda ned din katalog som olika format.
+Du kan ladda ned din delade katalog som olika format.
 
 ![Skärmdump gå in i Ladda ned](img/catalog_enter_download.png)
 

@@ -2,7 +2,7 @@
 
 ## Vad är datatjänster?
 
-Datatjänster är en funktionalitet från DCAT-AP-2 och kan lättast beskrivas som ett sätt att beskriva och publicera ett eller flera API:er. Det här hjälper dig att peka från en datatjänst som försörjer och ger data till en eller flera [datamängder](datamangder.md). Det går även att peka från en distribution i en [datamänd](datamangder.md) som försörjs av en datatjänst.
+Datatjänster är en funktionalitet från DCAT-AP-2 och kan lättast beskrivas som ett sätt att beskriva och publicera roten till ett eller flera API:er. Det här hjälper dig att peka från en datatjänst som försörjer och ger data till en eller flera [datamängder](datasets.md). Det går även att peka från en distribution i en [datamänd](datasets.md) som försörjs av en datatjänst.
 
 ## Skapa din första datatjänst
 
@@ -43,7 +43,7 @@ Flera frivilliga fält hjälper användaren extra mycket. Dessa är
 
 #### Försörjer datamängd
 
-Med fältet **Försörjer datamängd** kan du peka på [datamängder](datamangder.md) som din datatjänst försörjer och levererar data till. För att kunna använda fältet behöver du ha lagt till och beskrivit datamängden. Därefter kan du välja datamängden i rullgardin-listan.
+Med fältet **Försörjer datamängd** kan du peka på [datamängder](datasets.md) som din datatjänst försörjer och levererar data till. För att kunna använda fältet behöver du ha lagt till och beskrivit datamängden. Därefter kan du välja datamängden i rullgardin-listan.
 
 ![Beskriv datatjänst med datamängd som datatjänsten försörjer](img/catalog_dataservices_serves_dataset.png)
 

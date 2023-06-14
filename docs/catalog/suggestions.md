@@ -2,11 +2,11 @@
 
 ## Komma igång med förslag
 
-Förslag till datamängder är ett steg före en "riktig" datamängd och rekommenderas att användas om information behöver samlas eller om detaljer måste kontrolleras innan en datamängd kan beskrivas och publiceras. Den här funktionen gör det lättare för dig att förbereda data och undvika misstag då du bland annat får stöd av en checklista.
+Förslag till datamängder är ett steg före en "riktig" datamängd och rekommenderas att användas om information behöver samlas eller om detaljer måste kontrolleras innan en datamängd kan beskrivas och publiceras. Den här funktionen gör det lättare för dig att förbereda data och undvika misstag då du bland annat får stöd av en checklista. Börja titta listan med förslag.
 
 ![Skärmdump översikt av förslag](img/catalog_overview_proposals.png)
 
-Sök sedan under Datamängder för att se om datamängden du tänkt skapa redan har påbörjas att beskrivas. Skriv minst tre tecken.
+Byt sedan till fliken Datamängder och sök i listan för att se om datamängden du tänkt skapa redan har påbörjas att beskrivas. Skriv minst tre tecken.
 
 ![Skärmdump översikt av datamängder](img/catalog_overview_datasets.png)
 
@@ -18,9 +18,10 @@ Gå tillbaka Förslag. Nästa steg är att börja förbereda förslag.
 
 ![Skärmdump börja förbereda förslag](img/catalog_create_proposal.png)
 
-Beskriv ditt förslag enligt instruktioner i [förslag](forslag.md). Sen återgå till att lägga till eller redigera Organisationer.
+Beskriv ditt förslag enligt instruktioner i [Förslag](suggestions.md).
 
 ### Översikt
+
 När du står i översikten ser du olika funktioner för förslag.
 
 ![Skärmdump av förslagsvy](img/catalog_proposal_alternatives.png)
@@ -34,10 +35,6 @@ Kärnan hos en förslag är dess checklista, som används för att hålla reda p
 När du står i förslag klickar du på “+ Skapa” uppe till höger.
 
 ![Skärmdump av skapa första förslag](img/catalog_proposal_create_proposal.png)
-
-#### Video: Skapa förslag
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/aOkRa2QrXBM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 #### Ange titel på förslag
 
@@ -79,10 +76,6 @@ När du klickat i nödvändiga krav och ytterligare möjliga aspekter klickar du
 
 En förslag kan bli till en vanlig datamängd, lämpligen så snart alla obligatoriska punkter är klarmarkerade (förslag redan tillagda som datamängder kan också nedgraderas).
 
-##### Video: Checklista för enkel informationsklassificering
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/bQ43epP0ojs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
 #### Kommentarer
 
 Behöver du fortsätta efterforska möjligheterna för att klargöra de obligatoriska kraven kan du skriva kommentarer (med hjälp av instruktioner nedanför) kring det som behöver lösas. Detta för att hjälpa kollegor eller dig själv med anteckningar för fortsatt beredning. Uppgifterna om kontaktpunkt i organisationen ska vara uppdaterade som funktionsadress i enlighet med vad som bestämts i informationsklassningen och bör uppdateras i enlighet med nya ansvar och anställda. 
@@ -101,9 +94,9 @@ En indikator för antalet kommentarer visas bredvid trepunktsmenyn till förslag
 
 #### Sekretessklassad datamängd
 
-Organisationer ska alltid kunna bekräfta att organisationen har en datamängd. Därför kan en datamängd som beskrivs med metadata i katalogen behöva läggas upp i PSI-förteckningen. Själva distributionerna till datamängderna ska dock inte hanteras i EntryScape Catalog utan ska hanteras separat då det till exempel kan röra rikets säkerhet och därmed ska datamängden endast beskrivas minimalt - till exempel endast med titel på datamängden. 
+Organisationer ska alltid kunna bekräfta att organisationen har en datamängd. Därför kan en datamängd som beskrivs med metadata i katalogen behöva läggas upp i PSI-förteckningen. Själva distributionerna till datamängderna ska dock inte hanteras i den delade katalogen utan ska hanteras separat då det till exempel kan röra rikets säkerhet och därmed ska datamängden endast beskrivas minimalt - till exempel endast med titel på datamängden. 
 
-När du bereder en sekretessklassad förslag kommer EntryScape Catalog ändå fråga dig om du kontrollerat att förslaget till datamängd inte har känsliga personuppgifter eller sekretessklassad information. 
+När du bereder en sekretessklassad förslag kommer den delade katalogen ändå fråga dig om du kontrollerat att förslaget till datamängd inte har känsliga personuppgifter eller sekretessklassad information. 
 
 Ange att du har kontrollerat detta och fortsätt ändå med att uppgradera förslaget till datamängd. När du senare kommer till att Redigera datamängd anger du ”Begränsad” under metadatafältet ”Åtkomsträttigheter” för att tydliggöra att den sekretessklassade datamängden inte ska publiceras som öppna data utan endast är tillgänglig internt för organisationen.
 
@@ -120,10 +113,6 @@ Skriv sedan in Titel och Beskrivning på ett eller flera språk. Klicka sedan p�
 För att kunna fortsätta behöver du se till att ta reda på svaren till de obligatoriska kraven för att kunna bocka av dem i checklistan och sedan fortsätta. Om du då hittar fler svar kring andra steg i checklistan så bocka av dem också.
 
 När du uppgraderat ett förslag till datamängd läggs den automatiskt till fliken Datamängder. De finns därmed även kvar under fliken förslag. Det här tar dig till nästa steg - Beskrivning, vilket är det som behöver göras innan du kan publicera.
-
-##### Video: Förslag - Uppgradera förslag till datamängd
-
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/nfuw4AJ1w-8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 #### Länka till datamängd
 
