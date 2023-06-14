@@ -47,6 +47,7 @@ Du kan registrera en datakatalog för din organisation genom att:
  * [Skapa ett konto](https://admin.dataportal.se/signup), svara på bekräftelsemailet och [logga in](https://admin.dataportal.se/signin).
  * Gå in under [Organisationer](https://admin.dataportal.se/organization) och skapa en ny katalog där du anger titel, beskrivning samt en skördningskälla. (Observera att skördningskällan ska leda till en DCAT-AP fil som validerar.)
  * När katalogen är redo att publiceras uppdaterar du status genom att ändra från opublicerat till publicerat läge (på/av knappen längst till vänster på raden.)
+ * Har den kommun, region eller statliga myndighet du jobbar vid ingen central metadatakatalog? Då kan ni använda en delad metadatakatalog hos oss vid Digg. Om din organisation vill skapa en lokal källa på den delade metadatakatalogen kontaktar ni Digg på [info@digg.se](mailto:info@digg.se). Förbered er med max två medarbetares e-postadresser i organisation för registrering och hantering. Användarinstruktioner finns att läsa under [Kataloger](/catalog/index.md)
 
 ## C. Sök fram och utforska datamängder som skördats
 

@@ -3,6 +3,7 @@
 Alla specifikationer hanteras i projekt. Syftet med att ha ett projekt är att det möjliggör förvaltning av ett antal resurser som hör till specifikationen, t.ex. ett eller flera dokument. Ett projekt möjliggör också att en plats etableras för att hantera flera versioner av samma specifikation eller flera närliggande specifikationer som förvaltas tillsammans.     
 
 ## Stabila webbadresser
+
 En viktig princip är att varje specifikation får en stabil webbadress (URL). En specifikation om hur mätningar av luftkvalitet kan få en adress som ser ut som:
 
     https://dataportal.se/specifications/luft/1.0
@@ -56,6 +57,7 @@ Allt du skapar där kommer sen också dyka upp i listan under `Resurs`.
 ![Skärmdump av lista på resurser](img/lista-resurser.png)
 
 ## Ange en kontaktuppgift
+
 Till en specifikation vill man ofta ange en kontaktuppgift som ger en ingång för de som har frågor kring specifikationen. Det rekommenderas att ange en funktionsadress, men det är även tillåtet att ange en enskild person.
 
 En kontaktuppgift kan skapas och knytas an till en specifikation alternativt skapas direkt i specifikationens redigeringsformulär på samma sätt som beskrevs för resurs ovan.
