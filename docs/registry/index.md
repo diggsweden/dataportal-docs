@@ -1,6 +1,6 @@
 # Översikt
 
-EntryScape Registry består av flera delar:
+På admin.dataportal.se finner du en plattform där du kan hantera och få översikt av hur din datakatalog skördas till dataportal.se. Plattformen består av flera delar:
 
 ![Startvy EntryScape Registry](img/start_view.png)
 
