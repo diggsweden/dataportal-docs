@@ -6,6 +6,12 @@
 2. Informera om att du och max 1 kollega till vill ha en delad katalog. 
 3. Den katalog som sätts upp av kundtjänsten vid Digg kan ni användas fritt för att skapa och publicera datamängder och datatjänster med metadata som visas på [dataportal.se](https://dataportal.se/) och Europeiska Unionens dataportal [data.europa.eu](https://data.europa.eu/).
 
+## Logga in
+
+Logga in genom att gå till inloggningssidan [https://editera.dataportal.se/signin](https://sandbox.editera.dataportal.se/signin) och fyll i din personliga e-postadress och lösenord som du skapat i samband med att du fått ett konto för att hantera din organisations delade metadatakatalog.
+
+![Skärmdump som visar en användare logga in på den delade katalogen](img/catalog_login.png)
+
 ## Skapa katalog
 
 Endast kundtjänsten på Digg kan skapa din katalog. Kundtjänsten sköter även de flesta funktionerna beskrivna nedanför i vanliga fall men de finns beskrivna här ifall du vill kunna t.ex. ändra medarbetare i er katalog själv.
@@ -49,12 +55,6 @@ Ska personen vara Gruppansvarig (till exempel enhetschef) så klicka på Person-
 ![Skärmdump filtrera fram användare](img/catalog_promote_user.png)
 
 Klicka slutligen “KLART” om det behövs.
-
-### Registrering och inloggning via Single-Sign-On (SSO)
-
-Din organisation kan ha installerat och konfigurerat inloggning med SSO. Tillgång till resurser och olika behörigheter sätts när de skapat konto åt dig eller ändras efteråt.
-
-![Skärmdump av inloggning via SSO](img/catalog_saml_sso_login.png)
 
 ## Ladda ned
 
