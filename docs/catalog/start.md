@@ -12,6 +12,18 @@ Logga in genom att gå till inloggningssidan [https://editera.dataportal.se/sign
 
 ![Skärmdump som visar en användare logga in på den delade katalogen](img/catalog_login.png)
 
+## Läs och acceptera användarvillkoren
+
+Därefter behöver du acceptera användarvillkoren för användningen av denna delade datakatalog från Digg genom att klicka på "Jag godkänner". Du kan läsa genom villkoren i detalj via länkarna.
+
+![Skärmdump som visar en användare acceptera användarvillkoren för den delade katalogen](img/catalog_login_accept_tos.png)
+
+## Gå in i katalog-modulen
+
+Klicka sedan på "Öppna" under modulen "Kataloger".
+
+![Skärmdump som visar en användare gå in i katalogmodulen för delade katalogen](img/catalog_overview_enter_catalog.png)
+
 ## Skapa katalog
 
 Endast kundtjänsten på Digg kan skapa din katalog. Kundtjänsten sköter även de flesta funktionerna beskrivna nedanför i vanliga fall men de finns beskrivna här ifall du vill kunna t.ex. ändra medarbetare i er katalog själv.
@@ -40,17 +52,15 @@ Observera att stegen i denna instruktion om att ge tillgång till en katalog kr�
 
 ### Dela en datakatalog och lägg till ansvarig
 
-!!! info Observera att det är lämpligast att Digg kan göra denna ändring för din organisation.
+!!! info "Observera att det är lämpligast att Digg gör denna ändring för din organisation."
 
 Klicka på alternativmenyn på katalogen där du vill lägga till en användare. Klicka sen på Delningsinställningar. 
 
 ![Skärmdump förslag på användare](img/catalog_sharing_proposed_users.png)
 
-Skriv därefter in minst 3 bokstäver från förnamn på den användare du vill lägga till. Klicka sedan på namnet. 
+Skriv därefter in minst 3 bokstäver från förnamn på den användare du vill lägga till. Klicka sedan på "Välj". 
 
-![Skärmdump filtrera fram användare](img/catalog_sharing_users.png)
-
-Ska personen vara Gruppansvarig (till exempel enhetschef) så klicka på Person-ikonen och klicka på Gruppansvarig.
+Ska personen vara Gruppansvarig (till exempel enhetschef) så klicka på Person-ikonen och klicka på Gruppansvarig. Sen klicka "Stäng".
 
 ![Skärmdump filtrera fram användare](img/catalog_promote_user.png)
 
