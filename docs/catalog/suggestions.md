@@ -26,7 +26,7 @@ När du står i översikten ser du olika funktioner för förslag.
 
 ![Skärmdump av förslagsvy](img/catalog_proposal_alternatives.png)
 
-Kärnan hos en förslag är dess checklista, som används för att hålla reda på de olika stegen i publiceringsprocessen. Standardchecklistorna baseras på arbetet från Naturvårdsverket och Göteborgs stad, men checklistorna kan även anpassas till organisationens behov.
+Kärnan hos en förslag är dess checklista, som används för att hålla reda på de olika stegen i publiceringsprocessen. Standardchecklistorna baseras på arbetet från andra myndigheters arbete med metadata och informationshantering.
 
 ![Skärmdump av förslagchecklistan](img/catalog_proposal_checklist.png)
 
@@ -34,11 +34,17 @@ Kärnan hos en förslag är dess checklista, som används för att hålla reda p
 
 När du står i förslag klickar du på “+ Skapa” uppe till höger.
 
+![Skärmdump av skapa första förslag](img/catalog_create_proposal.png)
+
+### Skapa nya förslaget
+
+När du står i förslag klickar du på “+ Skapa” uppe till höger.
+
 ![Skärmdump av skapa första förslag](img/catalog_proposal_create_proposal.png)
 
 #### Ange titel på förslag
 
-![Skärmdump titel](img/catalog_proposal_title.png)
+![Skärmdump titel på förslag](img/catalog_proposal_title.png)
 
 Först anger du titel på förslaget. Denna titel kommer sedan bli datamängdens titel och är **obligatorisk** att fylla i. Förslagsvis är detta samma titel som informationsmängden eller namnet på delmängd i informationsmängd. Ha gärna en så tydlig och specifik titel som möjligt men helst kortare än en mening. Förslagsvis ska förslaget ha samma namn som informationsmängden när den beretts och uppgraderas till datamängd. Finns det olika delmängder i informationsmängden kan distributionerna ha dessa delmängders namn.
 
@@ -56,7 +62,7 @@ Tänk på att beskrivningen ska vara både på svenska och engelska.
 
 #### Ange Request URI
 
-Om det finns till exempel en begäran om datamängd från exempelvis länk till diarium så ange den länken här i "Request URI(rekommenderat)".
+Om det finns till exempel en begäran om datamängd från exempelvis länk till diarium så ange den länken här i "Request URI (rekommenderat)".
 
 ![Skärmdump Request URI](img/catalog_proposal_request_uri.png)
 
@@ -96,9 +102,9 @@ En indikator för antalet kommentarer visas bredvid trepunktsmenyn till förslag
 
 #### Sekretessklassad datamängd
 
-Organisationer ska alltid kunna bekräfta att organisationen har en datamängd. Därför kan en datamängd som beskrivs med metadata i katalogen behöva läggas upp i PSI-förteckningen. Själva distributionerna till datamängderna ska dock inte hanteras i den delade katalogen utan ska hanteras separat då det till exempel kan röra rikets säkerhet och därmed ska datamängden endast beskrivas minimalt - till exempel endast med titel på datamängden. 
+Organisationer ska alltid kunna bekräfta att organisationen har en datamängd. Därför kan en datamängd som beskrivs med metadata i katalogen behöva läggas upp i PSI-förteckningen. Själva distributionerna till datamängderna ska dock inte hanteras i den delade katalogen utan ska hanteras separat då det till exempel kan röra rikets säkerhet och därmed ska datamängden endast beskrivas minimalt - till exempel endast med titel på datamängden.
 
-När du bereder en sekretessklassad förslag kommer den delade katalogen ändå fråga dig om du kontrollerat att förslaget till datamängd inte har känsliga personuppgifter eller sekretessklassad information. 
+När du bereder en sekretessklassad förslag kommer den delade katalogen ändå fråga dig om du kontrollerat att förslaget till datamängd inte har känsliga personuppgifter eller sekretessklassad information.
 
 Ange att du har kontrollerat detta och fortsätt ändå med att uppgradera förslaget till datamängd. När du senare kommer till att Redigera datamängd anger du ”Begränsad” under metadatafältet ”Åtkomsträttigheter” för att tydliggöra att den sekretessklassade datamängden inte ska publiceras som öppna data utan endast är tillgänglig internt för organisationen.
 
@@ -130,7 +136,7 @@ Därefter ser du en siffra till vänster om förslaget som indikation på en ell
 
 ![Skärmdump av indikator för länkade datamängd](img/catalog_proposal_linked_dataset_indicator.png)
 
-##### Ta bort länkad datamängd
+#### Ta bort länkad datamängd
 
 Vill du ta bort en länkad datamängd trycker du på indikatorn och sen på kedje-ikonen.
 

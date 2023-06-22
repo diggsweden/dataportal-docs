@@ -154,6 +154,18 @@ Du kan välja bland geografiska områden på detaljerad nivå i menyn.
 
 ![Skärmdump av Geografiskt området](img/catalog_dataset_metadata_geographical_area_choose.png)
 
+### Geografiskt område
+
+Du kan skapa en omskrivande rektangel för att visa vart data omfattas. Du kan använda knappnålen eller rita ett område genom att placera två punkter på diagonalen i kartan. Alternativt kan du skriva in koordinater för att göra en omskrivande rektangel. För Sverige är det följande som gäller:
+
+- Norr: 69.5
+
+- Syd: 54.5
+
+- Väst: 9.5
+
+- Öst: 25.5
+
 ### Åtkomsträttighet för sekretessklassade datamängder
 För datamängder som har känsliga personuppgifter eller annan sekretessklassad data behöver du ange korrekt inställning på åtkomsträttighet. Under fältet *Åtkomsträttigheter* anger du *Begränsad* för att tydliggöra till att datamängden med distributioner inte är tillgänglig som öppna data. Observera att metadata bör publiceras men att distributioner inte bör skapas till dessa datamängder.
 
@@ -292,22 +304,6 @@ Härnäst kan du arbeta på hur du och din enhet ska underhålla datamängden.
 För att redigera och uppdatera metadata i en distribution klickar du på distributionen eller alternativmenyn och sedan på "Redigera". Sedan kan du redigera som när du skapade distributionen med fält som är obligatoriska, rekommenderade och frivilliga. Du kan ändra beskrivningar i existerande fält och lägga till metadata i fält som du tidigare inte fyllt i. Du kan till exempel lägga till i fält som kan beskrivas om du trycker på “Rekommenderat” och “Frivilligt” för att få möjlighet att förbättra metadata.
 
 ![Skärmdump av Uppdatera metadata](img/catalog_dataset_metadata_edit_update.png)
-
-## Versioner
-
-För att se versioner av en fil-distribution kan du klicka på alternativmenyn till en fil-distribution och sedan "Versioner".
-
-![Skärmdump av meny till Version](img/catalog_dataset_distribution_versions_menu.png)
-
-Sen kan du välja vilken version du vill se.
-
-![Skärmdump av Välj version](img/catalog_dataset_distribution_versions_choose.png)
-
-När du valt version att se mer om ser du metadata om just den versionen.
-
-![Skärmdump av info om Version](img/catalog_dataset_distribution_versions_info.png)
-
-Klicka på stäng för att återgå till översikten för datamängden.
 
 ## Ta bort
 
