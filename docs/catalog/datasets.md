@@ -293,22 +293,6 @@ För att redigera och uppdatera metadata i en distribution klickar du på distri
 
 ![Skärmdump av Uppdatera metadata](img/catalog_dataset_metadata_edit_update.png)
 
-## Versioner
-
-För att se versioner av en fil-distribution kan du klicka på alternativmenyn till en fil-distribution och sedan "Versioner".
-
-![Skärmdump av meny till Version](img/catalog_dataset_distribution_versions_menu.png)
-
-Sen kan du välja vilken version du vill se.
-
-![Skärmdump av Välj version](img/catalog_dataset_distribution_versions_choose.png)
-
-När du valt version att se mer om ser du metadata om just den versionen.
-
-![Skärmdump av info om Version](img/catalog_dataset_distribution_versions_info.png)
-
-Klicka på stäng för att återgå till översikten för datamängden.
-
 ## Ta bort
 
 Vill du ta bort en distribution klickar du på alternativmenyn och ta bort.

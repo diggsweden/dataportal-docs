@@ -44,7 +44,7 @@ När du står i förslag klickar du på “+ Skapa” uppe till höger.
 
 #### Ange titel på förslag
 
-![Skärmdump titel](img/catalog_proposal_title.png)
+![Skärmdump titel på förslag](img/catalog_proposal_title.png)
 
 Först anger du titel på förslaget. Denna titel kommer sedan bli datamängdens titel och är **obligatorisk** att fylla i. Förslagsvis är detta samma titel som informationsmängden eller namnet på delmängd i informationsmängd. Ha gärna en så tydlig och specifik titel som möjligt men helst kortare än en mening. Förslagsvis ska förslaget ha samma namn som informationsmängden när den beretts och uppgraderas till datamängd. Finns det olika delmängder i informationsmängden kan distributionerna ha dessa delmängders namn.
 
@@ -136,7 +136,7 @@ Därefter ser du en siffra till vänster om förslaget som indikation på en ell
 
 ![Skärmdump av indikator för länkade datamängd](img/catalog_proposal_linked_dataset_indicator.png)
 
-##### Ta bort länkad datamängd
+#### Ta bort länkad datamängd
 
 Vill du ta bort en länkad datamängd trycker du på indikatorn och sen på kedje-ikonen.
 

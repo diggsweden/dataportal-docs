@@ -59,22 +59,6 @@ Vill du avpublicera datatjänsten kan du klicka på samma reglage för att avpub
 
 ![Avpublicera datatjänst](img/catalog_dataservices_unpublish.png)
 
-### Versionshantering
-
-Börja med att klicka på Versioner i alternativ-menyn.
-
-![Välj version för i trepunktsmeny](img/catalog_dataservices_menu_versions_choose.png)
-
-Klicka sedan på att expandera den version du vill återställa till.
-
-![Ta bort datatjänst välj trepunktsmeny](img/catalog_dataservices_menu_versions_click_version.png)
-
-Klicka sedan på **Återställ** om du vill återställa den versionen. 
-
-![Ta bort datatjänst välj trepunktsmeny](img/catalog_dataservices_menu_versions_reset_version.png)
-
-Därefter har du backat tillbaka eller flyttat fram din metadataversion.
-
 ## Ta bort datatjänst
 
 Vill du ta bort en datatjänst bör du först avpublicera den. Därefter klickar du på trepunktsmenyn till höger i datatjänsten i listan.
