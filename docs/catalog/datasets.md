@@ -154,6 +154,18 @@ Du kan välja bland geografiska områden på detaljerad nivå i menyn.
 
 ![Skärmdump av Geografiskt området](img/catalog_dataset_metadata_geographical_area_choose.png)
 
+### Geografiskt område
+
+Du kan skapa en omskrivande rektangel för att visa vart data omfattas. Du kan använda knappnålen eller rita ett område genom att placera två punkter på diagonalen i kartan. Alternativt kan du skriva in koordinater för att göra en omskrivande rektangel. För Sverige är det följande som gäller:
+
+- Norr: 69.5
+
+- Syd: 54.5
+
+- Väst: 9.5
+
+- Öst: 25.5
+
 ### Åtkomsträttighet för sekretessklassade datamängder
 För datamängder som har känsliga personuppgifter eller annan sekretessklassad data behöver du ange korrekt inställning på åtkomsträttighet. Under fältet *Åtkomsträttigheter* anger du *Begränsad* för att tydliggöra till att datamängden med distributioner inte är tillgänglig som öppna data. Observera att metadata bör publiceras men att distributioner inte bör skapas till dessa datamängder.
 
