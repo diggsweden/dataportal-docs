@@ -1,9 +1,9 @@
 # Komma igång
 
-## Skaffa delad katalog
+## Skaffa delad metadatakatalog
 
 1. Skicka ett e-postmeddelande till [info@digg.se](mailto:info@digg.se) från din kommun, region, statliga myndighet alternativt ett bolag, förening eller stiftelse som ägs av en kommun, region eller statlig myndighet. 
-2. Informera om att du och max 1 kollega till vill ha en delad katalog. 
+2. Informera om att du och max 1 kollega till vill ha en delad metadatakatalog. 
 3. Den katalog som sätts upp av kundtjänsten vid Digg kan ni användas fritt för att skapa och publicera datamängder och datatjänster med metadata som visas på [dataportal.se](https://dataportal.se/) och Europeiska Unionens dataportal [data.europa.eu](https://data.europa.eu/).
 
 ## Logga in
@@ -30,7 +30,7 @@ Endast kundtjänsten på Digg kan skapa din katalog. Kundtjänsten sköter även
 
 ## Delningsinställningar
 
-I delad katalog kan en användare vara antingen en gruppansvarig eller en medlem. Digg hjälper till att göra denna ändring. I den delade katalogen är endast 2 personbundna användare tillåtna som användare och har där rollen Gruppansvarig i din organisations katalog. 
+I delad metadatakatalog kan en användare vara antingen en gruppansvarig eller en medlem. Digg hjälper till att göra denna ändring. I den delade katalogen är endast 2 personbundna användare tillåtna som användare och har där rollen Gruppansvarig i din organisations katalog. 
 
 ![Skärmdump av att gå in i delningsinställningarna](img/catalog_enter_sharing_settings.png)
 
