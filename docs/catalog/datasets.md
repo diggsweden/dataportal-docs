@@ -297,7 +297,7 @@ När du tittat klart på förhandsvisningen kan du stänga fliken eller backa ti
 
 ### Publicera med knappen Status
 
-När du är färdig med beskrivningen av din datamängd och dina distributioner så ställer du dig i översiktsvyn för din datamängd.
+När du är färdig med beskrivningen av din datamängd och dina distributioner så ställer du dig i översiktsvyn för din datamängd. Om du inte kan klicka på reglaget så att det blir grönt eller får ett popup-meddelande vid muspekaren som säger att den "omgivande katalogen inte är publik" så kontaktar du Digg. Då har du antingen inte fått de korrekta rättigheter att publicera alternativt att din katalog ännu inte publicerats och gjorts i ordning. Kontakta kundtjänst på [Digg](https://www.digg.se/om-oss/kontakta-oss) för åtgärd.
 
 ![Skärmdump av Datamängd opublicerad](img/catalog_dataset_publish_unpublished.png)
 
