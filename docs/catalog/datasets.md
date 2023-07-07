@@ -201,7 +201,9 @@ Du kan även skapa en datamängd från en mall.
 
 ## Kopiera datamängd
 
-Du kan kopiera datamängder som finns i din katalog. Detta är praktiskt för att kunna återanvända generella metadata och beskrivningar du eller andra användare annars behöver fylla i gång på gång. Du slipper detta om du valt att anpassa din metadataprofil med vissa förifyllda fält men du kan även då använda funktionen för att kopiera. Via gränssnitt fungerar det att kopiera datamängden inom själva katalogen. Du kan därför skapa en eller flera datamängder utan distributioner som kan fungera som mallar för andra datamängder. Du kan bland annat ha beskrivit dessa datamängder som är anpassade till specifika applikationsprofiler. Det kan exempelvis vara öppna data enligt öppna data-lagen och PSI-direktivet som du kan jobba med i denna delade katalog. 
+Du kan kopiera datamängder som finns i din katalog. Detta är praktiskt för att kunna återanvända generella metadata och beskrivningar du eller andra användare annars behöver fylla i gång på gång. 
+
+Via gränssnitt fungerar det att kopiera datamängden inom den delade katalogen. Du kan därför skapa en eller flera datamängder utan distributioner som kan fungera som mallar för andra datamängder. Du kan bland annat ha beskrivit dessa datamängder som är anpassade till specifika behov, t.ex. olika kategorier som Ekonomi och finans, Befolkning och samhälle, Energi eller Hälsa. I denna delade katalog kan det endast vara öppna data enligt öppna data-lagen och PSI-direktivet som du kan jobba med i denna delade katalog, det vill säga DCAT-AP-SE.
 
 Börja med att skapa en datamängd som du kan beskriva med korrekt metadata. Du kan skapa olika specifika mallar, t.ex. en för öppna data, en för delade data, en för öppna geodata och så vidare.
 
@@ -221,13 +223,19 @@ Bekräfta sedan att du vill kopiera datamängden utan distributioner.
 
 ## Lägga till distributioner
 
-Distributioner är manifestationen av en datamängd. Vanligtvis finns en distribution per format. T.ex. har en datamängd två länkade distributioner så att den kan laddas ner som t.ex. CSV-fil och att det även finns åtkomst via ett API. Det finns ingen gräns för antalet distributioner per datamängd. Det rekommenderas att inte ha fler än en distribution per tekniskt tillgängligt format.
+Distributioner är manifestationen av en datamängd. Vanligtvis finns en distribution per format. T.ex. har en datamängd två länkade distributioner så att den kan laddas ner som t.ex. CSV-fil och att det även finns åtkomst via ett API. Det finns ingen gräns för antalet distributioner per datamängd. Dock så rekommenderas det att **inte** ha fler än en distribution per tekniskt tillgängligt format vilket betyder att det bara får finnas t.ex. en distribution som har CSV-filer, en distribution som har JSON och t.ex. en distribution som har ODS-filer. I delad metadatakatalog kan användare bara arbeta med distributioner som är externa API:er eller externa filer som alltså är API:er från andra system eller filer lagrade i andra datalagringsystem som tillåter nedladdning utifrån den egna IT-miljön.
+
+### Skapa första distribution
+
+![Skärmdump av skapningsdialogen för distributioner](img/catalog_distribution_create.png)
 
 En distribution skapas för en datamängd genom att klicka på skapa-knappen <input type="button" value="+"> i datamängdens listrad.
 
-![Skärmdump av skapningsdialogen för distributioner](img/catalog_distribution_creation.png)
+#### Beskriv distribution
 
-En enskild distribution kan bestå av flera filer. Detta är särskilt användbart om en datamängd innehåller tidsserier som regelbundet uppdateras/utökas. Det är tillräckligt att bara lägga till ny data till en befintlig distribution, istället för att ersätta alla data för distributionen.
+![Skärmdump av skapningsdialogen för distributioner](img/catalog_distribution_creation_dialog.png)
+
+En enskild distribution kan bestå av flera filer som du länkar till. Detta är särskilt användbart om en datamängd innehåller tidsserier som regelbundet uppdateras/utökas. Det är tillräckligt att bara lägga till ny data till en befintlig distribution, istället för att ersätta alla data för distributionen.
 
 ### Skapa Utforska API-knapp för distribution
 
@@ -236,7 +244,7 @@ En enskild distribution kan bestå av flera filer. Detta är särskilt användba
 3. Ange länk till API:ets "swagger.json"-fil.
 4. Aktivera så kallad CORS-header vid din API-lösning. Detta krävs för att dataportal.se ska kunna göra en "Utforska API"-knapp.
 
-### Beskriv distribution
+### Rekommenderad beskrivning av distribution
 
 #### Licens
 
@@ -249,13 +257,13 @@ Beskriv vilket format det är på din distribution. Välj i listan av olika tekn
 
 ## Externt API eller extern fil som distribution
 
-Detta sätt att tillgängliggöra data görs genom en URL-länk du anger till ett externt API eller extern fil. Det systemet uppdaterar sitt API när det finns uppdateringar. Detta sätt lämpar sig då det endast går att arbeta med externa APIer och externt länkade filer i delad katalog.
+Detta sätt att tillgängliggöra data görs genom en URL-länk du anger till ett externt API eller extern fil. Det systemet uppdaterar sitt API när det finns uppdateringar. Detta sätt lämpar sig då det endast går att arbeta med externa APIer och externt länkade filer i delad metadatakatalog.
 
 Utgå från översikten för datamängden. När beskrivningen är korrekt kan du lägga till en Distribution.
 
 För att göra det klickar du på (+) Plus-ikonen till höger om Distributioner.
 
-![Skärmdump av Lägg till distribution](img/catalog_create_api_distribution.png)
+![Skärmdump av Lägg till distribution](img/catalog_distribution_create.png)
 
 Välj sedan “Webbadress för åtkomst” och klistra in en länk från ett API som slutar på till exempel “.json”.
 
