@@ -9,7 +9,7 @@ För den nyfikne finns en fördjupande text att läsa om [att publicera metadata
 
 ## Jobba med delad katalog på editera.dataportal.se
 
-1. [Kom igång](index.md)
+1. [Kom igång](start.md)
 2. [Redigera förslag](suggestions.md)
 3. [Jobba med datamängder](datasets.md)
 4. [Jobba med datatjänster](dataservices.md)
