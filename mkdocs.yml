@@ -72,6 +72,7 @@ nav:
       - 'Metadata på dataportalen': dcat/docs/dataportal.md
       - 'Metadataspecifikation - svenska': https://docs.dataportal.se/dcat/sv
       - 'Metadataspecification - english': https://docs.dataportal.se/dcat/en
+      - 'Metadatakvalitet': dcat/docs/quality.md
       - 'Rekommendationer': dcat/docs/recommendations.md
       - 'Exempel': dcat/docs/examples.md
       - 'Vanliga frågor': dcat/docs/faq.md
