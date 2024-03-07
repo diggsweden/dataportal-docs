@@ -154,6 +154,18 @@ Du kan välja bland geografiska områden på detaljerad nivå i menyn.
 
 ![Skärmdump av Geografiskt området](img/catalog_dataset_metadata_geographical_area_choose.png)
 
+### Geografiskt område
+
+Du kan skapa en omskrivande rektangel för att visa vart data omfattas. Du kan använda knappnålen eller rita ett område genom att placera två punkter på diagonalen i kartan. Alternativt kan du skriva in koordinater för att göra en omskrivande rektangel. För Sverige är det följande som gäller:
+
+- Norr: 69.5
+
+- Syd: 54.5
+
+- Väst: 9.5
+
+- Öst: 25.5
+
 ### Åtkomsträttighet för sekretessklassade datamängder
 För datamängder som har känsliga personuppgifter eller annan sekretessklassad data behöver du ange korrekt inställning på åtkomsträttighet. Under fältet *Åtkomsträttigheter* anger du *Begränsad* för att tydliggöra till att datamängden med distributioner inte är tillgänglig som öppna data. Observera att metadata bör publiceras men att distributioner inte bör skapas till dessa datamängder.
 
@@ -189,7 +201,9 @@ Du kan även skapa en datamängd från en mall.
 
 ## Kopiera datamängd
 
-Du kan kopiera datamängder som finns i din katalog. Detta är praktiskt för att kunna återanvända generella metadata och beskrivningar du eller andra användare annars behöver fylla i gång på gång. Du slipper detta om du valt att anpassa din metadataprofil med vissa förifyllda fält men du kan även då använda funktionen för att kopiera. Via gränssnitt fungerar det att kopiera datamängden inom själva katalogen. Du kan därför skapa en eller flera datamängder utan distributioner som kan fungera som mallar för andra datamängder. Du kan bland annat ha beskrivit dessa datamängder som är anpassade till specifika applikationsprofiler. Det kan exempelvis vara öppna data enligt öppna data-lagen och PSI-direktivet som du kan jobba med i denna delade katalog. 
+Du kan kopiera datamängder som finns i din katalog. Detta är praktiskt för att kunna återanvända generella metadata och beskrivningar du eller andra användare annars behöver fylla i gång på gång. 
+
+Via gränssnitt fungerar det att kopiera datamängden inom den delade katalogen. Du kan därför skapa en eller flera datamängder utan distributioner som kan fungera som mallar för andra datamängder. Du kan bland annat ha beskrivit dessa datamängder som är anpassade till specifika behov, t.ex. olika kategorier som Ekonomi och finans, Befolkning och samhälle, Energi eller Hälsa. I denna delade katalog kan det endast vara öppna data enligt öppna data-lagen och PSI-direktivet som du kan jobba med i denna delade katalog, det vill säga DCAT-AP-SE.
 
 Börja med att skapa en datamängd som du kan beskriva med korrekt metadata. Du kan skapa olika specifika mallar, t.ex. en för öppna data, en för delade data, en för öppna geodata och så vidare.
 
@@ -209,13 +223,19 @@ Bekräfta sedan att du vill kopiera datamängden utan distributioner.
 
 ## Lägga till distributioner
 
-Distributioner är manifestationen av en datamängd. Vanligtvis finns en distribution per format. T.ex. har en datamängd två länkade distributioner så att den kan laddas ner som t.ex. CSV-fil och att det även finns åtkomst via ett API. Det finns ingen gräns för antalet distributioner per datamängd. Det rekommenderas att inte ha fler än en distribution per tekniskt tillgängligt format.
+Distributioner är manifestationen av en datamängd. Vanligtvis finns en distribution per format. T.ex. har en datamängd två länkade distributioner så att den kan laddas ner som t.ex. CSV-fil och att det även finns åtkomst via ett API. Det finns ingen gräns för antalet distributioner per datamängd. Dock så rekommenderas det att **inte** ha fler än en distribution per tekniskt tillgängligt format vilket betyder att det bara får finnas t.ex. en distribution som har CSV-filer, en distribution som har JSON och t.ex. en distribution som har ODS-filer. I delad metadatakatalog kan användare bara arbeta med distributioner som är externa API:er eller externa filer som alltså är API:er från andra system eller filer lagrade i andra datalagringsystem som tillåter nedladdning utifrån den egna IT-miljön.
+
+### Skapa första distribution
+
+![Skärmdump av skapningsdialogen för distributioner](img/catalog_distribution_create.png)
 
 En distribution skapas för en datamängd genom att klicka på skapa-knappen <input type="button" value="+"> i datamängdens listrad.
 
-![Skärmdump av skapningsdialogen för distributioner](img/catalog_distribution_creation.png)
+#### Beskriv distribution
 
-En enskild distribution kan bestå av flera filer. Detta är särskilt användbart om en datamängd innehåller tidsserier som regelbundet uppdateras/utökas. Det är tillräckligt att bara lägga till ny data till en befintlig distribution, istället för att ersätta alla data för distributionen.
+![Skärmdump av skapningsdialogen för distributioner](img/catalog_distribution_creation_dialog.png)
+
+En enskild distribution kan bestå av flera filer som du länkar till. Detta är särskilt användbart om en datamängd innehåller tidsserier som regelbundet uppdateras/utökas. Det är tillräckligt att bara lägga till ny data till en befintlig distribution, istället för att ersätta alla data för distributionen.
 
 ### Skapa Utforska API-knapp för distribution
 
@@ -224,7 +244,7 @@ En enskild distribution kan bestå av flera filer. Detta är särskilt användba
 3. Ange länk till API:ets "swagger.json"-fil.
 4. Aktivera så kallad CORS-header vid din API-lösning. Detta krävs för att dataportal.se ska kunna göra en "Utforska API"-knapp.
 
-### Beskriv distribution
+### Rekommenderad beskrivning av distribution
 
 #### Licens
 
@@ -237,13 +257,13 @@ Beskriv vilket format det är på din distribution. Välj i listan av olika tekn
 
 ## Externt API eller extern fil som distribution
 
-Detta sätt att tillgängliggöra data görs genom en URL-länk du anger till ett externt API eller extern fil. Det systemet uppdaterar sitt API när det finns uppdateringar. Detta sätt lämpar sig då det endast går att arbeta med externa APIer och externt länkade filer i delad katalog.
+Detta sätt att tillgängliggöra data görs genom en URL-länk du anger till ett externt API eller extern fil. Det systemet uppdaterar sitt API när det finns uppdateringar. Detta sätt lämpar sig då det endast går att arbeta med externa APIer och externt länkade filer i delad metadatakatalog.
 
 Utgå från översikten för datamängden. När beskrivningen är korrekt kan du lägga till en Distribution.
 
 För att göra det klickar du på (+) Plus-ikonen till höger om Distributioner.
 
-![Skärmdump av Lägg till distribution](img/catalog_create_api_distribution.png)
+![Skärmdump av Lägg till distribution](img/catalog_distribution_create.png)
 
 Välj sedan “Webbadress för åtkomst” och klistra in en länk från ett API som slutar på till exempel “.json”.
 
@@ -277,7 +297,7 @@ När du tittat klart på förhandsvisningen kan du stänga fliken eller backa ti
 
 ### Publicera med knappen Status
 
-När du är färdig med beskrivningen av din datamängd och dina distributioner så ställer du dig i översiktsvyn för din datamängd.
+När du är färdig med beskrivningen av din datamängd och dina distributioner så ställer du dig i översiktsvyn för din datamängd. Om du inte kan klicka på reglaget så att det blir grönt eller får ett popup-meddelande vid muspekaren som säger att den "omgivande katalogen inte är publik" så kontaktar du Digg. Då har du antingen inte fått de korrekta rättigheter att publicera alternativt att din katalog ännu inte publicerats och gjorts i ordning. Kontakta kundtjänst på [Digg](https://www.digg.se/om-oss/kontakta-oss) för åtgärd.
 
 ![Skärmdump av Datamängd opublicerad](img/catalog_dataset_publish_unpublished.png)
 
@@ -292,22 +312,6 @@ Härnäst kan du arbeta på hur du och din enhet ska underhålla datamängden.
 För att redigera och uppdatera metadata i en distribution klickar du på distributionen eller alternativmenyn och sedan på "Redigera". Sedan kan du redigera som när du skapade distributionen med fält som är obligatoriska, rekommenderade och frivilliga. Du kan ändra beskrivningar i existerande fält och lägga till metadata i fält som du tidigare inte fyllt i. Du kan till exempel lägga till i fält som kan beskrivas om du trycker på “Rekommenderat” och “Frivilligt” för att få möjlighet att förbättra metadata.
 
 ![Skärmdump av Uppdatera metadata](img/catalog_dataset_metadata_edit_update.png)
-
-## Versioner
-
-För att se versioner av en fil-distribution kan du klicka på alternativmenyn till en fil-distribution och sedan "Versioner".
-
-![Skärmdump av meny till Version](img/catalog_dataset_distribution_versions_menu.png)
-
-Sen kan du välja vilken version du vill se.
-
-![Skärmdump av Välj version](img/catalog_dataset_distribution_versions_choose.png)
-
-När du valt version att se mer om ser du metadata om just den versionen.
-
-![Skärmdump av info om Version](img/catalog_dataset_distribution_versions_info.png)
-
-Klicka på stäng för att återgå till översikten för datamängden.
 
 ## Ta bort
 
