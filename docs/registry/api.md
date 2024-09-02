@@ -21,7 +21,13 @@ Varje natt efter att informationen om datamängder uppdaterats skapas en dump d�
 
 ## Datamängdssök
 
-Datamängderna beskrivs med hjälp av DCAT-AP-SE2.0.0 och formatet som används är RDF. API:et tillåter anrop för att få ut enskilda metadata om enskilda datamängder såväl som ett sökAPI där man kan filtrera fram vilka datamängder man vill ha i en lista. Man kan naturligtvis också välja att inte ha något filter och få en paginerad lista med alla datamängder, följande API anrop gör just det:
+Datamängderna beskrivs med hjälp av DCAT-AP-SE2.0.0 och formatet som används är RDF där datamängdernas identifierare är URI:er som sätts av utgivande organisationer. Det är viktigt att bevara dessa URI:er. Detta skapar viss komplexitet i API:et då man behöver slå upp baserat på identiferare som motsvarar andra domäner.
+
+API:et innefattar ett sökorienterat API där man kan filtrera fram vilka datamängder man vill ha i en lista. API:et tillåter också anrop för att få ut metadata om enskilda datamängder såväl som andra entiteter.
+
+### Söka efter datamängder
+
+Följande sökfråga ger en paginerad lista med alla datamängder:
 
 > [https://admin.dataportal.se/store/search?type=solr&query=rdfType:http%5C%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23Dataset+AND+public:true&limit=10&offset=0&sort=modified+desc](https://admin.dataportal.se/store/search?type=solr&query=rdfType:http%5C%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23Dataset+AND+public:true&limit=10&offset=0&sort=modified+desc)
 
@@ -50,24 +56,38 @@ Svaren man får tillbaka är en JSON struktur som ser ut som:
 
 Datamängdernas metadata uttrycks i [formatet rdf/json](https://www.w3.org/TR/rdf-json/).
 
-Om man har koll på vilken identitet en datamängd har, dvs dess URI, kan man söka efter den för att nå dess metadata via `resource` fältet i sökindexet:
+Det finns en mängd olika sökkriterier man kan lägga till, t.ex. för att söka efter datamängder där svenska titlar matchar ett visst kriterium kan använda parametern `title.sv` i sökfrågan, t.ex:
+
+> [https://admin.dataportal.se/store/search?type=solr&query=title.sv:bidrag+AND+rdfType:http%5C%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23Dataset+AND+public:true&limit=10&offset=0&sort=modified+desc](https://admin.dataportal.se/store/search?type=solr&query=title.sv:bidrag+AND+rdfType:http%5C%3A%2F%2Fwww.w3.org%2Fns%2Fdcat%23Dataset+AND+public:true&limit=10&offset=0&sort=modified+desc)
+
+
+### Slå upp en enskild datamängd
+Om man har koll på vilken identitet en datamängd har enligt organisationen som publicerar den, dvs dess URI, kan man söka efter den för att nå dess metadata via `resource` fältet i sökindexet:
 
 > [https://admin.dataportal.se/store/search?type=solr&query=public:true+AND+(resource:URI)](https://admin.dataportal.se/store/search?type=solr&query=public:true+AND+(resource:URI))
 
-Där du ersätter URI med datamängdens adress (eller någon annan entitet som en utgivare, kontakt, distribution osv.), glöm inte att först escapa `:` och sen urlenkoda.
+Där du ersätter URI med datamängdens adress (eller någon annan entitet som en utgivare, kontakt, distribution osv.), glöm inte att först escapa `:` och sen urlenkoda. Här är ett exempel på hur man gör det i JavaScript.
 
-Låt oss ta ett exempel där vi har hittat en datamängd och i dess metadata står det att dess utgivare (dcterms:publisher) är `http://id.kb.se/organisations/SE2021000837`. För att hitta metadata för utgivares URI behöver vi använda sökfrågan ovan, här är ett exempel på hur man gör det i javascript:
+    const dataset = encodeURIComponent('http://example.com/dataset1'.replace(':', '\\:'));
+    // dataset now has the value "http%5C%3A%2F%2Fexample.com%2Fdataset1"
+    const queryURL = `https://admin.dataportal.se/store/search?type=solr&query=public:true+AND+(resource:${dataset})`;
 
-    const publisher = encodeURIComponent('http://id.kb.se/organisations/SE2021000837'.replace(':', '\\:'));
-    const queryURL = `https://admin.dataportal.se/store/search?type=solr&query=public:true+AND+(resource:${publisher})`;
-
-Observera att exemplet ovan motsvarar en mer generell princip. Dvs i sökresultat får man bara med metadata för precis det man söker efter t.ex. datamängdens egen metadata. Man får inte med refererade entiteter, t.ex. distributioner, utgivare, kontakter osv. Dessa är enbart angivna via deras identifierare (URI:er) och nås via separata uppslag (*). Detta skiljer sig från dumpen ovan där alla relaterade entiteter finns med.
-
-Det går att be om att få ut all metadata för en viss datamängd om man känner till API:ets egna sätt att identifiera datamängden (observera att API:et gör sitt bästa att behålla identifierarna över tid, men om datamängden tas bort och sen läggs till igen kan identifieraren ha ändrats). I resultatlistan anges varje träffs identitet via en kombinationen av`contextId` och `entryId`. I detta fall kan vi be att också få med relaterade entiteter (t.ex. distributioner och utgivare) genom att lägga till parametern `recursive=dcat`:
+Det går också att be om att få ut all metadata för en viss datamängd om man känner till API:ets egna sätt att identifiera datamängden (observera att API:et gör sitt bästa att behålla identifierarna över tid, men om datamängden tas bort och sen läggs till igen kan identifieraren ha ändrats). I resultatlistan anges varje träffs identitet via en kombinationen av`contextId` och `entryId`. I detta fall kan vi be att också få med relaterade entiteter (t.ex. distributioner och utgivare) genom att lägga till parametern `recursive=dcat`:
 
 > [https://admin.dataportal.se/store/{contextId}/entry/{entryId}?recursive=dcat](https://admin.dataportal.se/store/{contextId}/entry/{entryId}?recursive=dcat)
 
 Du kan välja mellan lite olika format, antingen via content negotiation eller genom att sätta den explicita format parametern `&format=text/turtle`. Om man inte anger ett format får man `application/rdf+xml`.
+
+### Slå upp andra förvaltade entiteter
+
+Låt oss ta ett exempel där vi har hittat en datamängd och i dess metadata står det att dess utgivare (dcterms:publisher) är `http://id.kb.se/organisations/SE2021000837`. För att hitta metadata för utgivares URI behöver vi söka efter den på liknande sätt som för en datamängd när man har dess URI, här är ett exempel på hur man gör det i JavaScript:
+
+    const publisher = encodeURIComponent('http://id.kb.se/organisations/SE2021000837'.replace(':', '\\:'));
+    // publisher now has the value "http%5C%3A%2F%2Fid.kb.se%2Forganisations%2FSE2021000837"
+    const queryURL = `https://admin.dataportal.se/store/search?type=solr&query=public:true+AND+(resource:${publisher})`;
+
+Observera att exemplet ovan motsvarar en mer generell princip. Dvs i sökresultat får man bara med metadata för precis det man söker efter t.ex. datamängdens egen metadata. Man får inte med refererade entiteter, t.ex. distributioner, utgivare, kontakter osv. Dessa är enbart angivna via deras identifierare (URI:er) och nås via separata uppslag (*). Detta skiljer sig från dumpen ovan där alla relaterade entiteter finns med.
+
 
 (*) Detta gäller för förvaltade entiteter som datamängder, distributioner, kataloger, osv. De förvaltade entiteterna är de som listas i specifikationen under [primära klasser](https://docs.dataportal.se/dcat/sv/#profiles). De övriga klasserna som benämns [stödjande klasser](https://docs.dataportal.se/dcat/sv/#supportive) levereras som en del av metadatat för respektive primär klass och behöver därmed ingen separat uppslagning. Slutligen finns det referenser till begrepp, dvs allt som listas under [vokabulärer](https://docs.dataportal.se/dcat/sv/#vocabs). Metadata om dessa begrepp (URI:er) är information som förvaltas som en del av DCAT-AP-SE, inte något som API:et förvaltar. Implementatörer förväntas ha information om dessa URI:er, t.ex. för att kunna presentera lablar istället för URI:er. Relevant informationen om begreppen ska gå att slå upp genom att dereferera dem, men ytterligare information, t.ex. lämpliga översättningar i maskinläsbara format, finns också som en del av den [svenska specifikationen på github](https://github.com/diggsweden/DCAT-AP-SE/).
 
