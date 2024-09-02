@@ -63,7 +63,7 @@ Låt oss ta ett exempel där vi har hittat en datamängd och i dess metadata st�
 
 Observera att exemplet ovan motsvarar en mer generell princip. Dvs i sökresultat får man bara med metadata för precis det man söker efter t.ex. datamängdens egen metadata. Man får inte med refererade entiteter, t.ex. distributioner, utgivare, kontakter osv. Dessa är enbart angivna via deras identifierare (URI:er) och nås via separata uppslag (*). Detta skiljer sig från dumpen ovan där alla relaterade entiteter finns med.
 
-Det går att be om att få ut all metadata för en viss datamängd om man känner till dess identitet i API:et. I resultatlistan anges varje träffs identitet via en kombinationen av`contextId` och `entryId`. Med hjälp av dessa id:n kan vi få ut all metadata för en datamängd:
+Det går att be om att få ut all metadata för en viss datamängd om man känner till API:ets egna sätt att identifiera datamängden (observera att API:et gör sitt bästa att behålla identifierarna över tid, men om datamängden tas bort och sen läggs till igen kan identifieraren ha ändrats). I resultatlistan anges varje träffs identitet via en kombinationen av`contextId` och `entryId`. I detta fall kan vi be att också få med relaterade entiteter (t.ex. distributioner och utgivare) genom att lägga till parametern `recursive=dcat`:
 
 > [https://admin.dataportal.se/store/{contextId}/entry/{entryId}?recursive=dcat](https://admin.dataportal.se/store/{contextId}/entry/{entryId}?recursive=dcat)
 
