@@ -93,3 +93,4 @@ nav:
       - 'Hantera organisationer och skördningskällor': registry/organisationer.md
       - 'Använda verktygslådan': registry/verktygslada.md
       - 'API': registry/api.md
+      - 'Länkkontroll': registry/lankkontroll.md
