@@ -52,7 +52,7 @@ nav:
       - 'Komma igång': catalog/start.md
       - 'Katalog': catalog/catalog.md
       - 'Kontakter': catalog/contacts.md
-      - 'Förslag': catalog/suggestions.md      
+      - 'Förslag': catalog/suggestions.md
       - 'Datamängder': catalog/datasets.md
       - 'Datatjänster': catalog/dataservices.md
       - 'Dokument': catalog/documents.md
@@ -75,6 +75,7 @@ nav:
       - 'Metadatakvalitet': dcat/docs/quality.md
       - 'Rekommendationer': dcat/docs/recommendations.md
       - 'Exempel': dcat/docs/examples.md
+      - 'SPARQL': dcat/docs/sparql.md
       - 'Vanliga frågor': dcat/docs/faq.md
       - 'Interoperabilitet, standarder och profiler': dcat/docs/standards.md
       - 'Avvikelser och ändringslogg': dcat/docs/changes.md
