@@ -10,7 +10,7 @@ Ger en översikt över vilka organisationer som tillhandahåller DCAT-AP-metadat
 
 ### Sök
 
-Ett sökgränssnitt för att bläddra igenom alla datakataloger och datamängder som skördas eller hanteras av denna Registry instans.
+Ett sökgränssnitt för att bläddra igenom alla datakataloger och datamängder som skördas eller hanteras av denna Registry-instans.
 
 ### Organisationer
 
