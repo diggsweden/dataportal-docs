@@ -95,3 +95,4 @@ nav:
       - 'Använda verktygslådan': registry/verktygslada.md
       - 'API': registry/api.md
       - 'Länkkontroll': registry/lankkontroll.md
+      - 'Notifikationer': registry/notifikationer.md

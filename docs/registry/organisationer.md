@@ -26,7 +26,7 @@ Knappen "Skörda om" lägger till organisationen i skördningskön och ett nytt 
 
 ## Rensa metadatakatalog
 
-För att rensa er datakatalog ändrar ni skördningskällan från en trasig katalog till en tom datakatalog som inte levererar ny metadata eller valideringsfel. För att göra detta gör du enligt följande:
+För att rensa er datakatalog ändrar du skördningskällan från en trasig katalog till en tom datakatalog som inte levererar ny metadata eller valideringsfel. För att göra detta gör du enligt följande:
 
 1. Börja med att logga in som administratör för din organisation och katalog på [admin.dataportal.se](https://admin.dataportal.se/signin).
 2. Klicka sedan på Statusrapport.
