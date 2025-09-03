@@ -28,7 +28,7 @@ theme:
 
 site_name: Dokumentation - Sveriges dataportal
 
-copyright: 'Copyright &copy; 2025 <a href="https://digg.se" target="_blank">DIGG – Myndigheten för digital förvaltning</a> <img src="img/eu.png" alt="Finansieras av EU" style="vertical-align:middle; height: 50px;">'
+copyright: 'Copyright &copy; 2025 <a href="https://digg.se" target="_blank">DIGG – Myndigheten för digital förvaltning</a>'
 
 extra:
   generator: false
