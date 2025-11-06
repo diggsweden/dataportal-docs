@@ -26,7 +26,7 @@ Läs mer om hur Editera fungerar för:
 1. [hantering av specifikationer](specifications/index.md)
 2. [hantering av begrepp](concepts/index.md)
 
-Läs mer om hur du får konto på editera.
+Läs mer om hur du får konto på Editera [här](https://docs.dataportal.se/accounts/#konto-pa-editeradataportalse).
 
 ## Sandbox
 
