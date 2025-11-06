@@ -14,8 +14,8 @@ Du kan även se denna video.
 
 ## Konto på sandbox.admin.dataportal.se
 
-I denna installation finns inga förregistrerade konton, så det är fritt fram att skapa ett nytt konto.
+I denna installation finns inga förregistrerade konton, så det är fritt fram att skapa ett nytt konto [här](https://sandbox.admin.dataportal.se/signup).
 
 ## Konto på editera.dataportal.se
 
-För att få konto på editera.dataportal.se vänligen kontakta DIGG på [info@digg.se](mailto:info@digg.se). 
+För att få konto på [editera.dataportal.se](editera.dataportal.se), vänligen kontakta DIGG på [info@digg.se](mailto:info@digg.se). Detta gäller för att hantera [Delad katalog](https://docs.dataportal.se/catalog/), [Specifikationer](https://docs.dataportal.se/specifications/) eller [Begrepp](https://docs.dataportal.se/concepts/).
