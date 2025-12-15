@@ -140,9 +140,14 @@ Den här egenskapen hänvisar till en webbsida som ger tillgång till datamängd
 
 ### Uppfyller
 
-Med denna egenskapen kan du hänvisa till en tillämpningsföreskrift eller annan specifikation. Det går t.ex. att hänvisa till något du importerat eller länkat till i funktionen [Dokument](documents.md). Du kan t.ex. välja en specifikation du importerat från en dataportal.
+Fältet "Uppfyller" används för att hänvisa till en specifikation eller tillämpningsföreskrift som gäller för datamängden. (Om datamängden hör till en datamängdsserie, bör även datamängdsserien hänvisa till samma specifikation som dess datamängder via fältet "Uppfyller".) Du hittar fältet genom att slå på Rekommenderade fält.
 
-![Skärmdump av Uppfyller](img/catalog_dataset_metadata_conforms_to.png)
+![Fältet Uppfyller](img/catalog_dataset_metadata_conformsto1.png)
+
+Du kan välja bland färdiga specifikationer som finns upplagda på Sveriges dataportal och egna specifikationer som du har länkat till via funktionen [Dokument](documents.md). För att söka fram en specifikation, skriv in minst tre tecken i sökfältet eller klicka på förstoringsglaset för att bläddra. Observera att dokument som du har lagt till själv måste vara av dokumenttypen "Standard/rekommendation/specifikation" för att synas här.
+
+![Söka fram en specifikation](img/catalog_dataset_metadata_conformsto2.png)
+
 
 ### Namngivet geografiskt område
 
@@ -219,9 +224,9 @@ Bekräfta sedan att du vill kopiera datamängden utan distributioner.
 
 Ändra sedan titeln för din kopia till en unik titel och fortsätt beskriva den med unika metadata för den nya datamängden baserat på din kopia. Klicka på spara när du är klar.
 
-# Distributioner 
+## Distributioner 
 
-## Lägga till distributioner
+### Lägga till distributioner
 
 Distributioner är manifestationen av en datamängd. Vanligtvis finns en distribution per format. T.ex. har en datamängd två länkade distributioner så att den kan laddas ner som t.ex. CSV-fil och att det även finns åtkomst via ett API. Det finns ingen gräns för antalet distributioner per datamängd. Dock så rekommenderas det att **inte** ha fler än en distribution per tekniskt tillgängligt format vilket betyder att det bara får finnas t.ex. en distribution som har CSV-filer, en distribution som har JSON och t.ex. en distribution som har ODS-filer. I delad metadatakatalog kan användare bara arbeta med distributioner som är externa API:er eller externa filer som alltså är API:er från andra system eller filer lagrade i andra datalagringsystem som tillåter nedladdning utifrån den egna IT-miljön.
 
@@ -231,7 +236,7 @@ Distributioner är manifestationen av en datamängd. Vanligtvis finns en distrib
 
 En distribution skapas för en datamängd genom att klicka på skapa-knappen <input type="button" value="+"> i datamängdens listrad.
 
-#### Beskriv distribution
+### Beskriv distribution
 
 ![Skärmdump av skapningsdialogen för distributioner](img/catalog_distribution_creation_dialog.png)
 
@@ -255,7 +260,14 @@ Välj licensen som gäller för distributionen även om du också angivit den f�
 
 Beskriv vilket format det är på din distribution. Välj i listan av olika tekniska format som tagaren av data tar del av. Du kan välja i listorna bland "Vanliga mediatyper", "Geografiska mediatyper" eller ange "Övriga mediatyper" som text. För att ange övriga mediatyper i MIME-format finns en komplett lista hos organisationen [IANA](https://www.iana.org/assignments/media-types/media-types.xhtml).
 
-## Externt API eller extern fil som distribution
+### Frivillig beskrivning
+
+#### Länkade scheman
+
+Fältet "Länkade scheman" hittas under frivilliga fält och används för att hänvisa till ett etablerat schema som distributionen följer. Om du använder länkade scheman ska det vara som ett komplement till format (mediatyper) där du berättar mer om distributionens datastruktur. Typiskt är ett XML-schema, JSON-schema eller en API-beskrivning (t.ex i enlighet med OpenAPI-specifikation). Ibland kan det vara lämpligt att peka ut en ontologi, en datamodell eller en profil. Notera att om det du pekar ut är oberende av format, så är det kanske bättre att använda fältet ["Uppfyller"](#uppfyller) på datamängdsnivån.
+
+
+### Externt API eller extern fil som distribution
 
 Detta sätt att tillgängliggöra data görs genom en URL-länk du anger till ett externt API eller extern fil. Det systemet uppdaterar sitt API när det finns uppdateringar. Detta sätt lämpar sig då det endast går att arbeta med externa APIer och externt länkade filer i delad metadatakatalog.
 
@@ -277,9 +289,9 @@ Fyll i titel, beskrivning, formatet på filen och licensen (troligtvis CC0 1.0) 
 
 Kom ihåg att klicka på "Skapa" längst ned för att spara.
 
-# Publicera
+## Publicera
 
-## Tillgängliggör publicering
+### Tillgängliggör publicering
 
 Vill du veta om katalogen du arbetar i är publicerad och därmed är Publik? I så fall ska knappen Publik synas och vara möjlig att klicka på. Om denna knapp inte syns eller inte går att klicka på så behöver du eller kollega som är Gruppansvarig publicera den Katalog du använder. Se i så fall översikt över Kataloger och klicka på den röda knappen för den opublicerade katalogen och aktivera den.
 
@@ -305,15 +317,15 @@ Där finns en knapp till höger som heter Status. Den är dragen till vänster o
 
 Härnäst kan du arbeta på hur du och din enhet ska underhålla datamängden.
 
-# Underhåll
+## Underhåll
 
-## Redigera
+### Redigera
 
 För att redigera och uppdatera metadata i en distribution klickar du på distributionen eller alternativmenyn och sedan på "Redigera". Sedan kan du redigera som när du skapade distributionen med fält som är obligatoriska, rekommenderade och frivilliga. Du kan ändra beskrivningar i existerande fält och lägga till metadata i fält som du tidigare inte fyllt i. Du kan till exempel lägga till i fält som kan beskrivas om du trycker på “Rekommenderat” och “Frivilligt” för att få möjlighet att förbättra metadata.
 
 ![Skärmdump av Uppdatera metadata](img/catalog_dataset_metadata_edit_update.png)
 
-## Ta bort
+### Ta bort
 
 Vill du ta bort en distribution klickar du på alternativmenyn och ta bort.
 
@@ -327,7 +339,7 @@ Sen bekräfta att du vill ta bort distributionen.
 
 Här kan du se en översikt av olika filer i fil-distributionen. Denna funktion lämpar sig om du lägger till en eller flera uppdaterade filer i distributionen per ny tidsperiod, t.ex. data för en ny månad på månatlig basis. Eller om du ersätter fil med ytterligare uppdaterade data.
 
-## Uppdateringsfrekvens
+### Uppdateringsfrekvens
 
 Baserat på det du har beskrivit i fältet “Uppdateringsfrekvens” så bör du uppdatera din datamängd enligt angiven frekvens. Förslagsvis kan du sätta påminnelser i din kalender eller i projektledningsverktyg för att påminna dig om att uppdatera datamängden enligt angiven uppdateringsfrekvens. En datamängd som inte är uppdaterad enligt angiven uppdateringsfrekvens kan leda till att tagare av data kontaktar dig eller din organisation för att notifiera er om att datamängden inte är uppdaterad. Det kan skapa merarbete och det är att föredra att uppdatera proaktivt enligt uppdateringsfrekevensen.
 
