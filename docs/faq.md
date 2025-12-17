@@ -2,6 +2,8 @@
 
 Här kan du hitta svar på vanliga frågor som kommer till Diggs kundtjänst gällande de olika problem som kan uppstå.
 
+**Observera: Digg erbjuder aldrig support för att hjälpa rätta till fel som orsakats av leverantörer eller egna lösningar. Däremot är felrapporter alltid välkomna. Kontakta då Diggs kundtjänst via [e-post](mailto:info@digg.se).**
+
 ## "Jag kan inte logga in"
 
 När en inloggning inte fungerar så använder verksamhetens personer fel lösenord på respektive system till exempel [Admin](https://admin.dataportal.se/), [Editera](https://editera.dataportal.se/), eller [Sandbox Admin](https://sandbox.admin.dataportal.se/). Gör då **endast 1 lösenordsåterställning** och låt behövd tid gå - gör inte flera lösenordsåterställningar. Bekräfta via länk i mejl och logga in med rätt lösenord. Vid problem, aktivera visning av lösenordet och kopiera det till ett textdokument som du sedan kopierar det från och klistrar in vid inloggning. Detta för att undvika stavfel och fel med skift-tangenter med mera. Felmeddelandet när du eller ditt e-postsystem redan klickat på länken ser ut som i bilden nedan.
@@ -15,8 +17,6 @@ Detta problem förekommer ofta med e-postsystemet Microsoft Outlook där leveran
 ## "Vår organisation syns som flera stycken av samma organisation - hur gör vi för att rätta till detta?"
 
 Det här behöver du rätta till i din metadatakatalog och ange rätt identifierare i varje del ni pekar på er organisation. Ta hjälp av de ansvariga i din organisation eller din systemleverantör som tagit fram er lösning. Ni behöver rätta den felaktiga utgivarens identifierare, det vill säga dubblettens identifierare. Ange samma korrekta identifierare som den korrekta utgivaren. Om det inte är ni själva som har korrekt identifierare men att någon annan använder fel identifierare för er som organisation så behöver ni kontakta denna aktör och så behöver de rätta till detta enligt instruktioner nedan.
-
-Digg erbjuder inte support för att rätta till fel som orsakats av att leverantörer eller egna lösningar inte följer den nationella rekommendationen.
 
 ### Exempel på hur dubbletter kan uppstå
 
@@ -50,7 +50,7 @@ Det här beror på två olika möjliga fel:
 
 I 99% av fallen är det i själva verket fel på katalogen hos den som försöker lämna metadata till nationella dataportalen.
 
-[Validatorn](https://sandbox.admin.dataportal.se/toolkit/catalog) fungerar och är inställd på att följa senaste versionen av skördningsspecifikationen [DCAT-AP-SE](https://docs.dataportal.se/dcat/sv/) som utvecklas varje år på EU- och Sverige-nivå. Om du har en fungerande katalog så ger den återkoppling på vilka delar som inte fungerar perfekt och vad som kan bli bättre. Den utvecklas kontinuerligt för att interoperabilitet i metadatadelning inom EU ska förbättras och fungera mellan medlemsstaterna. Därför är det extra viktigt att du har kravställt att din lösning för metadatakatalog ska följa denna rörliga specifikation. Detta gäller oavsett om det är en katalog som byggts inom verksamheten, av en extern konsult, eller av en extern leverantör. Därför kan du testa en annan katalog från en annan katalog och se om samma fel uppstår - troligtvis inte.
+[Validatorn](https://sandbox.admin.dataportal.se/toolkit/catalog) fungerar och är inställd på att följa den senaste versionen av skördningsspecifikationen [DCAT-AP-SE](https://docs.dataportal.se/dcat/sv/) som utvecklas varje år på EU- och Sverige-nivå. Om du har en fungerande katalog så ger den återkoppling på vilka delar som inte fungerar perfekt och vad som kan bli bättre. Validatorn utvecklas kontinuerligt i takt med skördningsspecifikationen för att interoperabilitet i metadatadelning inom EU ska förbättras och fungera mellan medlemsstaterna. Därför är det extra viktigt att du har kravställt att din lösning för metadatakatalog ska följa denna rörliga specifikation. Detta gäller oavsett om det är en katalog som byggts inom verksamheten, av en extern konsult, eller av en extern leverantör. Därför kan du testa en annan katalog från en annan katalog och se om samma fel uppstår - troligtvis inte.
 
 Den verksamhet i offentlig sektor som enkelt vill komma igång med en fungerande katalog rekommenderas den lösning som Digg erbjuder gratis som heter [Delad katalog](https://docs.dataportal.se/catalog/). Annars rekommenderas ni att använda en lösning som har garanterad framtidssäkrad funktionalitet att fungera med skördningsspecifikationen nu och framöver. Om en lösning byggs av anställda eller av externa konsulter behöver ni då planera in att uppdatera och underhålla lösningen kontinuerligt. Om ni tar in extern leverantör behöver ni ha ska-krav på att lösningen till 100% ska följa skördningsspecifikation som uppdateras kontinuerligt under avtalstiden.
 
@@ -62,7 +62,7 @@ Den verksamhet i offentlig sektor som enkelt vill komma igång med en fungerande
 
 ## "Varför är inte skördningen uppdaterad från en natt till en annan?"
 
-Problem med skördning kan ibland (sällan) förekomma nattligen. Då uppdateras ingen metadata på [Dataportal.se](https://www.dataportal.se/). Kolla då fler kataloger via funktionen på admin.dataportal.se som heter [Rapporter](https://admin.dataportal.se/status/reports) och se om skördningen misslyckats för fler kataloger än din verksamhets. Vanligtvis är skördningen igång nästa natt igen.
+Problem med skördning kan ibland (sällan) förekomma nattligen. Då uppdateras ingen metadata på [Dataportal.se](https://www.dataportal.se/). Kolla då fler kataloger via funktionen på admin.dataportal.se som heter [Rapporter](https://admin.dataportal.se/status/reports) och se om skördningen misslyckats för fler kataloger än endast din egen verksamhets. Vanligtvis är skördningen igång nästkommande natt igen.
 
 ## "Länk i beskrivningsfältet i utgivare fungerar ej"
 
