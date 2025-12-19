@@ -9,7 +9,7 @@ På [Sveriges dataportal](https://dataportal.se) kan du söka efter datamängder
 
 ## Frågor och svar
 
-Diggs kundtjänst hanterar löpande frågor och svar. De allra vanligaste frågorna har enkla svar och finns besvarat och förklarat på sidan [Frågor och svar](faq.md).
+Diggs kundtjänst hanterar löpande frågor och svar. De allra vanligaste frågorna har enkla svar och finns besvarade och förklarade på sidan [Frågor och svar](faq.md).
 
 ## [Admin.dataportal.se](https://admin.dataportal.se/)
 

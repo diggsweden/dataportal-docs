@@ -33,7 +33,7 @@ Fältet "Uppfyller" används för att hänvisa till en specifikation eller till�
 
 ![Fältet Uppfyller](img/catalog_dataservices_metadata_conformsto1.png)
 
-Du kan välja bland färdiga specifikationer som finns upplagda på Sveriges dataportal och egna specifikationer som du har länkat till via funktionen [Dokument](documents.md). För att söka fram en specifikation, skriv in minst tre tecken i sökfältet eller klicka på förstoringsglaset för att bläddra. Observera att dokument som du har lagt till själv måste vara av dokumenttypen "Standard/rekommendation/specifikation" för att synas här.
+Du kan välja bland färdiga specifikationer som finns upplagda på Sveriges dataportal och egna specifikationer som du har länkat till via funktionen [Dokument](documents.md). För att söka fram en specifikation, använd sökfältet eller klicka på förstoringsglaset för att bläddra bland specifikationer. Observera att dokument som du har lagt till själv måste vara av dokumenttypen "Standard/rekommendation/specifikation" för att synas här.
 
 ![Söka fram en specifikation](img/catalog_dataservices_metadata_conformsto2.png)
 

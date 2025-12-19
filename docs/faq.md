@@ -41,10 +41,10 @@ Det här löstes i samband med nyheten på [dataportal.se](https://www.dataporta
 
 ## "Varför ser vi fel antal publiceringar på Dataportal.se?" 
 
-Det här beror på två olika möjliga fel:
-1. att din metadatakatalog inte följer skördningsspecifikationen korrekt
-2. att din organisation inte har publicerat entiteter, till exempel datamängder publikt, eller endast publicerat de internt. Det här kan bero på vilken typ av lösning din verksamhet anvädner.
-3. Konfigurationen av er metadatakatalog inte är korrekt med till exempel underkataloger som har publiceringar som är felinställda. Se över er katalog för publiceringar och se till extern skördning är aktiverad i er lösning.
+Det här beror på tre olika möjliga fel:
+1. att din metadatakatalog inte följer skördningsspecifikationen korrekt.
+2. att din organisation inte har publicerat entiteter, till exempel datamängder publikt, eller endast publicerat de internt. Det här kan bero på vilken typ av lösning din verksamhet använder.
+3. att konfigurationen av er metadatakatalog inte är korrekt med till exempel underkataloger som har publiceringar som är felinställda. Se över er katalog för publiceringar och se till extern skördning är aktiverad i er lösning.
 
 ## "Validatorn fungerar inte"
 
@@ -52,7 +52,7 @@ I 99% av fallen är det i själva verket fel på katalogen hos den som försöke
 
 [Validatorn](https://sandbox.admin.dataportal.se/toolkit/catalog) fungerar och är inställd på att följa den senaste versionen av skördningsspecifikationen [DCAT-AP-SE](https://docs.dataportal.se/dcat/sv/) som utvecklas varje år på EU- och Sverige-nivå. Om du har en fungerande katalog så ger den återkoppling på vilka delar som inte fungerar perfekt och vad som kan bli bättre. Validatorn utvecklas kontinuerligt i takt med skördningsspecifikationen för att interoperabilitet i metadatadelning inom EU ska förbättras och fungera mellan medlemsstaterna. Därför är det extra viktigt att du har kravställt att din lösning för metadatakatalog ska följa denna rörliga specifikation. Detta gäller oavsett om det är en katalog som byggts inom verksamheten, av en extern konsult, eller av en extern leverantör. Därför kan du testa en annan katalog från en annan katalog och se om samma fel uppstår - troligtvis inte.
 
-Den verksamhet i offentlig sektor som enkelt vill komma igång med en fungerande katalog rekommenderas den lösning som Digg erbjuder gratis som heter [Delad katalog](https://docs.dataportal.se/catalog/). Annars rekommenderas ni att använda en lösning som har garanterad framtidssäkrad funktionalitet att fungera med skördningsspecifikationen nu och framöver. Om en lösning byggs av anställda eller av externa konsulter behöver ni då planera in att uppdatera och underhålla lösningen kontinuerligt. Om ni tar in extern leverantör behöver ni ha ska-krav på att lösningen till 100% ska följa skördningsspecifikation som uppdateras kontinuerligt under avtalstiden.
+För den verksamhet i offentlig sektor som enkelt vill komma igång med en fungerande katalog rekommenderas den lösning som Digg erbjuder gratis som heter [Delad katalog](https://docs.dataportal.se/catalog/). Annars rekommenderas ni att använda en lösning som har garanterad framtidssäkrad funktionalitet att fungera med skördningsspecifikationen nu och framöver. Om en lösning byggs av anställda eller av externa konsulter behöver ni då planera in att uppdatera och underhålla lösningen kontinuerligt. Om ni tar in extern leverantör behöver ni ha ska-krav på att lösningen till 100% ska följa skördningsspecifikation som uppdateras kontinuerligt under avtalstiden.
 
 ## "DCAT-AP-SE-Processor fungerar inte"
 
@@ -62,15 +62,15 @@ Den verksamhet i offentlig sektor som enkelt vill komma igång med en fungerande
 
 ## "Varför är inte skördningen uppdaterad från en natt till en annan?"
 
-Problem med skördning kan ibland (sällan) förekomma nattligen. Då uppdateras ingen metadata på [Dataportal.se](https://www.dataportal.se/). Kolla då fler kataloger via funktionen på admin.dataportal.se som heter [Rapporter](https://admin.dataportal.se/status/reports) och se om skördningen misslyckats för fler kataloger än endast din egen verksamhets. Vanligtvis är skördningen igång nästkommande natt igen.
+Problem med skördning kan ibland (sällan) förekomma nattligen. Då uppdateras ingen metadata på [Dataportal.se](https://www.dataportal.se/). Kolla då fler kataloger via funktionen på admin.dataportal.se som heter [Rapporter](https://admin.dataportal.se/status/reports) och se om skördningen har misslyckats för fler kataloger än endast din egen verksamhets. Vanligtvis är skördningen igång nästkommande natt igen.
 
 ## "Länk i beskrivningsfältet i utgivare fungerar ej"
 
-Skördningsspecifikationen anger inte att hyperlänkar med automatik ska fungera blandat med annan fritext i fältet "Beskrivning" eller andra metadata-fält med fritext. Därför ska länkar användas i andra lämpligare fält. Detta gäller tills vidare om inte presentationsvyn för dataportal.se presentatörsvy för att automatiskt konvertera URLer i fältet "Beskrivning" och andra fritext-fält som idag inte blir till hyperlänkar med automatik. Det finns i skrivande stund inga planer att frångå specifikationen för detta.
+Skördningsspecifikationen anger inte att hyperlänkar med automatik ska fungera blandat med annan fritext i fältet "Beskrivning" eller andra metadata-fält med fritext. Dataportal.se konverterar alltså inte URLer i fritxextfält till länkar i presentationsvyn. Därför ska länkar användas i andra lämpligare fält. Det finns i skrivande stund inga planer att frångå specifikationen för detta.
 
 ## "Det är fel i vår metadata som visas på dataportal.se"
 
 I de allra flesta fall är det fel i metadata i verksamhetens egna lösning för metadatakatalogen. Då är det verksamheten som själva behöver göra ändringarna hemma i sin katalog.
 
-Innan du kontaktar Digg om möjligt fel bör du förhandsvisa hur verksamhetens publiceringar av metadata kan komma att se ut. Därför uppmuntras verksamheter använda testmiljön på [https://sandbox.admin.dataportal.se/](https://sandbox.admin.dataportal.se/) och presentationsvyn kopplad till denna som finns på [https://www-sandbox.dataportal.se/](https://www-sandbox.dataportal.se/).
+Innan du kontaktar Digg om möjligt fel bör du testa att förhandsvisa hur verksamhetens publiceringar av metadata kan komma att se ut. Därför uppmuntras verksamheter använda testmiljön på [https://sandbox.admin.dataportal.se/](https://sandbox.admin.dataportal.se/) och presentationsvyn kopplad till denna som finns på [https://www-sandbox.dataportal.se/](https://www-sandbox.dataportal.se/).
 
