@@ -144,9 +144,15 @@ Fältet "Uppfyller" används för att hänvisa till en specifikation eller till�
 
 ![Fältet Uppfyller](img/catalog_dataset_metadata_conformsto1.png)
 
-Du kan välja bland färdiga specifikationer som finns upplagda på Sveriges dataportal och egna specifikationer som du har länkat till via funktionen [Dokument](documents.md). För att söka fram en specifikation använd sökfältet eller klicka på förstoringsglaset för att bläddra bland specifikationer. Observera att dokument som du har lagt till själv måste vara av dokumenttypen "Standard/rekommendation/specifikation" för att synas här.
+Du kan antingen välja en specifikation som finns upplagd på Sveriges dataportal eller välja ett eget specifikationsdokument som du har laddat upp eller länkat till via funktionen [Dokument](documents.md).
+
+Du kan söka fram en specifikation från Sveriges dataportal via sökfältet eller klicka på förstoringsglaset för att bläddra bland specifikationer.
 
 ![Söka fram en specifikation](img/catalog_dataset_metadata_conformsto2.png)
+
+För att välja ett eget specifikationsdokument som har lagts upp **lokalt**, klicka på **förstoringsglaset** och välj **"Lokal"**. Observera att dokument som du har länkat till själv måste vara av dokumenttypen "Standard/rekommendation/specifikation" för att synas här.
+
+![Fältet Uppfyller, välja lokal källa](img/catalog_dataset_metadata_conformsto3.png)
 
 
 ### Namngivet geografiskt område
