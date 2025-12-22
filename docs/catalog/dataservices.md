@@ -22,24 +22,45 @@ Mer detaljerade beskrivningar med ytterligare ifyllda metadatafält hjälper med
 
 Vill du beskriva datatjänsten ytterligare enligt nationella rekommendationer kan du klicka på "Rekommenderat".
 
-Några rekommenderade fält som hjälper användaren extra är **Beskrivning åtkomstadress, Kontaktuppgift, Nyckelord, Åtkomsträttigheter**
+Några rekommenderade fält som hjälper användaren extra är **Beskrivning åtkomstadress, Kontaktuppgift, Nyckelord, Uppfyller och Åtkomsträttigheter**
 
 ![Beskriv datatjänst med Rekommenderade fält](img/catalog_dataservices_describe_recommended.png)
+
+
+#### Uppfyller
+
+Fältet "Uppfyller" används för att hänvisa till en specifikation eller tillämpningsföreskrift som gäller för datatjänsten. 
+
+![Fältet Uppfyller](img/catalog_dataservices_metadata_conformsto1.png)
+
+Du kan antingen välja en specifikation som finns upplagd på Sveriges dataportal eller välja ett eget specifikationsdokument som du har laddat upp eller länkat till via funktionen [Dokument](documents.md).
+
+Du kan söka fram en specifikation från Sveriges dataportal via sökfältet eller klicka på förstoringsglaset för att bläddra bland specifikationer.
+
+![Söka fram en specifikation](img/catalog_dataservices_metadata_conformsto2.png)
+
+För att välja ett eget specifikationsdokument som har lagts upp **lokalt**, klicka på **förstoringsglaset** och välj **"Lokal"**. Observera att dokument som du har länkat till själv måste vara av dokumenttypen "Standard/rekommendation/specifikation" för att synas här.
+
+![Fältet Uppfyller, välja lokal källa](img/catalog_dataservices_metadata_conformsto3.png)
 
 ### Beskriv med frivilliga fält
 
 Vill du beskriva datatjänsten ytterligare kan du klicka på "Frivilliga" för att aktivera frivilliga fält att beskriva med metadata.
 
 Flera frivilliga fält hjälper användaren extra mycket. Dessa är 
+
 - **Beskrivning** - för att berätta kort om din datatjänst.
+
 - **Utgivare** - för att peka på din eller annan organisation som publicerande utgivare
+
 - **Arkitekturstil** - för att förenkla för den som vill använda datatjänsten. Är oftast REST-arkitektur. 
+
 - **Kategori** - för att göra det enklare att filtrera fram på dataportaler. 
-- **Uppfyller** - för att peka på en dataspecifikation om det finns.
+
 - **Försörjer datamängd** - för att peka på datamängder som regelbundet uppdateras med data från datatjänsten.
+
 - **Licens** - för att tydliggöra juridiskt hur data från datatjänsten från användas.
 
-![Beskriv datatjänst med Frivilliga fält](img/catalog_dataservices_describe_optional.png)
 
 #### Försörjer datamängd
 
