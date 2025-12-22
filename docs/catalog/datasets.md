@@ -46,7 +46,7 @@ En datamängd kan beskrivas med metadatastandarden DCAT-AP genom att klicka på 
 
 De fält du måste fylla i enligt organisationens krav är märkta som asterisker som visar att de är obligatoriska och ligger under fliken “Obligatoriskt”. Detta syns alltid som standard. 
 
-De fält som är rekommenderade eller frivilliga enligt organisationens rutin och vald applikationsprofil kan du aktivera genom att klicka på “Rekommenderat” och “Frivilligt” i svart. Tänk på att det kan vara obligatoriskt i din organisation att fylla i obligatoriska metadatafält på flera språk. När du redigerar en datamängd kanske du ska se till att ange vissa fält på både ditt språk och ytterligare ett språk för att datamängden ska synas, förstås och användas mera. Dessa fält kan t.ex.: Titel, Beskrivning, och Nyckelord. På så sätt kan kollegor och andra användare av datamängder enklare hitta och göra mer nytta.
+De fält som är rekommenderade eller frivilliga enligt organisationens rutin och vald applikationsprofil kan du aktivera genom att klicka på “Rekommenderat” och “Frivilligt” i svart. Tänk på att det kan vara obligatoriskt i din organisation att fylla i obligatoriska metadatafält på flera språk. När du redigerar en datamängd kanske du ska se till att ange vissa fält på både ditt språk och ytterligare ett språk för att datamängden ska synas, förstås och användas mera. Dessa fält kan till exempel: Titel, Beskrivning, och Nyckelord. På så sätt kan kollegor och andra användare av datamängder enklare hitta och göra mer nytta.
 
 ### Titel - Lägg till eller redigera
 
@@ -64,7 +64,7 @@ Beskrivningen kan redigera här och förbättra från den du satte i vyn med fö
 
 #### Utgivare, vid fall av extern datamängd
 
-När en extern datavärd förvaltar datamängd på uppdrag av organisationen ska den organisationen stå som utgivare av datamängden. Detta är för att organisationen endast kan ställa krav på hur den externa datavärden ska förvalta datamängden men i praktiken inte kan utöva kontroll, t.ex. myndighetskontroll utöver den.
+När en extern datavärd förvaltar datamängd på uppdrag av organisationen ska den organisationen stå som utgivare av datamängden. Detta är för att organisationen endast kan ställa krav på hur den externa datavärden ska förvalta datamängden men i praktiken inte kan utöva kontroll, till exempel myndighetskontroll utöver den.
 
 ![Skärmdump av datamängdens metadatadialog](img/catalog_dataset_edit_publisher.png)
 
@@ -78,7 +78,7 @@ Välj en kontakt i rullgardinslistan.
 
 ![Skärmdump av datamängdens metadatadialog](img/catalog_dataset_edit_choose_existing_contact.png)
 
-Annars behöver du skapa kontakt, antingen individ eller organisation, t.ex. funktionsadress för projekt, avdelning eller enhet.
+Annars behöver du skapa kontakt, antingen individ eller organisation, till exempel funktionsadress för projekt, avdelning eller enhet.
 
 ### Skapa kontakt
 
@@ -98,7 +98,7 @@ Sen är kontakten ifylld i datamängdens beskrivning.
 
 ### Nyckelord, kategorier och kopplade terminologier
 
-För att göra datamängden sökbar, och därmed möjlig att hitta, behöver du beskriva den genom att definiera nyckelord, kategorier och ämnesord (t.ex. via länkade eller importerade terminologier som GEMET från EU).
+För att göra datamängden sökbar, och därmed möjlig att hitta, behöver du beskriva den genom att definiera nyckelord, kategorier och ämnesord (till exempel via länkade eller importerade terminologier som GEMET från EU).
 Att fylla i de olika fälten kan kräva lite eftertanke och arbete men de är mycket viktiga för att göra det möjligt att hitta datamängderna, både i vår egen katalog men också i andra kataloger som skördar vår katalog (t.ex dataportal.se).
 
 #### Nyckelord
@@ -122,7 +122,7 @@ Ange datamängdens utgivningsdatum samt eventuellt ändringsdatum, vid underhål
 
 ### Tidsperiod
 
-Metadatafältet Tidsperiod under fliken Frivilligt betyder att du kan ange den tidsperiod som datamängden gäller, t.ex. mellan ett antal månader samma år eller ett antal år, eller dagar samma vecka. Du kan ange detta genom att skriva in datumet eller genom att klicka på kalenderikonen. Detta gäller både för tidsperiodens start eller slut.
+Metadatafältet Tidsperiod under fliken Frivilligt betyder att du kan ange den tidsperiod som datamängden gäller, till exempel mellan ett antal månader samma år eller ett antal år, eller dagar samma vecka. Du kan ange detta genom att skriva in datumet eller genom att klicka på kalenderikonen. Detta gäller både för tidsperiodens start eller slut.
 
 ![Skärmdump av Tidsperiod Start och Slut](img/catalog_dataset_metadata_time_period_start_end.png)
 
@@ -204,19 +204,13 @@ Klicka sedan "Spara" för att spara dina ändringar eller "Förkasta" om du inte
 
 ![Skärmdump av skapningsdialogen för tabellvy](img/catalog_tableview_save.png)
 
-## Lägg till datamängd
-
-### Skapa datamängd från mall
-
-Du kan även skapa en datamängd från en mall.
-
 ## Kopiera datamängd
 
 Du kan kopiera datamängder som finns i din katalog. Detta är praktiskt för att kunna återanvända generella metadata och beskrivningar du eller andra användare annars behöver fylla i gång på gång. 
 
-Via gränssnitt fungerar det att kopiera datamängden inom den delade katalogen. Du kan därför skapa en eller flera datamängder utan distributioner som kan fungera som mallar för andra datamängder. Du kan bland annat ha beskrivit dessa datamängder som är anpassade till specifika behov, t.ex. olika kategorier som Ekonomi och finans, Befolkning och samhälle, Energi eller Hälsa. I denna delade katalog kan det endast vara öppna data enligt öppna data-lagen och PSI-direktivet som du kan jobba med i denna delade katalog, det vill säga DCAT-AP-SE.
+Via gränssnitt fungerar det att kopiera datamängden inom den delade katalogen. Du kan därför skapa en eller flera datamängder utan distributioner som kan fungera som mallar för andra datamängder. Du kan bland annat ha beskrivit dessa datamängder som är anpassade till specifika behov, till exempel olika kategorier som Ekonomi och finans, Befolkning och samhälle, Energi eller Hälsa. I denna delade katalog kan det endast vara öppna data enligt öppna data-lagen och PSI-direktivet som du kan jobba med i denna delade katalog, det vill säga DCAT-AP-SE.
 
-Börja med att skapa en datamängd som du kan beskriva med korrekt metadata. Du kan skapa olika specifika mallar, t.ex. en för öppna data, en för delade data, en för öppna geodata och så vidare.
+Börja med att skapa en datamängd som du kan beskriva med korrekt metadata. Du kan skapa olika specifika mallar, till exempel en för öppna data, en för delade data, en för öppna geodata och så vidare.
 
 ![Skärmdump av skapningsdialogen för tabellvy](img/catalog_dataset_create_template.png)
 
@@ -234,7 +228,7 @@ Bekräfta sedan att du vill kopiera datamängden utan distributioner.
 
 ### Lägga till distributioner
 
-Distributioner är manifestationen av en datamängd. Vanligtvis finns en distribution per format. T.ex. har en datamängd två länkade distributioner så att den kan laddas ner som t.ex. CSV-fil och att det även finns åtkomst via ett API. Det finns ingen gräns för antalet distributioner per datamängd. Dock så rekommenderas det att **inte** ha fler än en distribution per tekniskt tillgängligt format vilket betyder att det bara får finnas t.ex. en distribution som har CSV-filer, en distribution som har JSON och t.ex. en distribution som har ODS-filer. I delad metadatakatalog kan användare bara arbeta med distributioner som är externa API:er eller externa filer som alltså är API:er från andra system eller filer lagrade i andra datalagringsystem som tillåter nedladdning utifrån den egna IT-miljön.
+Distributioner är manifestationen av en datamängd. Vanligtvis finns en distribution per format. till exempel har en datamängd två länkade distributioner så att den kan laddas ner som till exempel CSV-fil och att det även finns åtkomst via ett API. Det finns ingen gräns för antalet distributioner per datamängd. Dock så rekommenderas det att **inte** ha fler än en distribution per tekniskt tillgängligt format vilket betyder att det bara får finnas till exempel en distribution som har CSV-filer, en distribution som har JSON och till exempel en distribution som har ODS-filer. I delad metadatakatalog kan användare bara arbeta med distributioner som är externa API:er eller externa filer som alltså är API:er från andra system eller filer lagrade i andra datalagringsystem som tillåter nedladdning utifrån den egna IT-miljön.
 
 ### Skapa första distribution
 
@@ -271,7 +265,6 @@ Beskriv vilket format det är på din distribution. Välj i listan av olika tekn
 #### Länkade scheman
 
 Fältet "Länkade scheman" hittas under frivilliga fält och används för att hänvisa till ett etablerat schema som distributionen följer. Om du använder länkade scheman ska det vara som ett komplement till format (mediatyper) där du berättar mer om distributionens datastruktur. Typiskt är ett XML-schema, JSON-schema eller en API-beskrivning (t.ex i enlighet med OpenAPI-specifikation). Ibland kan det vara lämpligt att peka ut en ontologi, en datamodell eller en profil. Notera att om det du pekar ut är oberende av format, så är det kanske bättre att använda fältet ["Uppfyller"](#uppfyller) på datamängdsnivån.
-
 
 ### Externt API eller extern fil som distribution
 
@@ -343,7 +336,7 @@ Sen bekräfta att du vill ta bort distributionen.
 
 ### Översikt
 
-Här kan du se en översikt av olika filer i fil-distributionen. Denna funktion lämpar sig om du lägger till en eller flera uppdaterade filer i distributionen per ny tidsperiod, t.ex. data för en ny månad på månatlig basis. Eller om du ersätter fil med ytterligare uppdaterade data.
+Här kan du se en översikt av olika filer i fil-distributionen. Denna funktion lämpar sig om du lägger till en eller flera uppdaterade filer i distributionen per ny tidsperiod, till exempel data för en ny månad på månatlig basis. Eller om du ersätter fil med ytterligare uppdaterade data.
 
 ### Uppdateringsfrekvens
 
