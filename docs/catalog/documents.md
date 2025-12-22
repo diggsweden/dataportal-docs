@@ -14,27 +14,20 @@ Finns det dokument i katalogen kommer du se dem i en lista.
 
 ![Skärmdump av tom lista dokument](img/catalog_documents_list_view.png)
 
-## Skapa första dokument
+## Skapa dokument
 
-Om du vill börja med att skapa första dokumentet klickar du på "Skapa".
+För att **skapa/lägga till ett nytt dokument**, gå in på Dokument och klicka på ”Skapa”.
 
-![Skärmdump av skapa första dokument](img/catalog_documents_create_first_document.png)
+![Skapa-knappen för dokument](img/catalog_documents_createbutton.png)
 
-### Skapa fler dokument
 
-Om det inte finns dokument eller du vill lägga till dokument finns det ett alternativ.
+Fyll i webbadressen (URL) till dokumentet. Det är obligatoriskt att fylla i **Titel** och **Dokumenttyp**, men det rekommenderas också att du fyller i en **beskrivning**. 
 
-![Skärmdump av tom lista dokument](img/catalog_documents_create_another_document.png)
+Om det är en **specifikation** som du vill länka till så är det viktigt att du väljer **dokumenttypen "Standard/rekommendation/specifikation"** för att dokumentet ska kunna tolkas som en specifikation.
 
-Ange sedan länk (URL) till det dokument du vill hänvisa till. Det kan vara PDF, webbsida via länk eller annat valfritt.
+Klicka sedan på ”Skapa” längst ner till höger.
 
-Välj också dokumenttyp om det är Dokumentation, Licens och Standard/Rekommendation/Specifikation.
+![Inmatningsfält för att skapa ett nytt dokument](img/catalog_documents_createnewdocument.png)
 
-Fyll sedan i ytterligare metadata och klicka "Skapa".
-
-![Skärmdump av beskriv dokument](img/catalog_documents_create_describe_document.png)
-
-## Använd uppladdade filer som dokumentation
-
-I varje datamängd eller datatjänst kan du hänvisa till länkade dokument. Använd metadatafältet "Dokumentation" och välj dokument i listan.
+Dokumentet är nu skapat men ligger som ett löst dokument som inte hör ihop med något annat än. Klicka på länkarna för att läsa mer om du hur länkar en specifikation till en [datamängd](datasets.md#uppfyller) eller [datatjänst](dataservices.md#uppfyller) via fältet "Uppfyller".
 

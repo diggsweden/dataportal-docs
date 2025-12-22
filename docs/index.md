@@ -7,6 +7,10 @@ Tjänsterna och tillhörande dokumentation är under utveckling och uppdateras l
 
 På [Sveriges dataportal](https://dataportal.se) kan du söka efter datamängder, specifikationer och begrepp. Informationen på dataportalen uppdateras nattligen genom att information skördas (samlas in) från olika källor. Läs mer om hur insamlingen går till under [metadata](dcat/index.md).
 
+## Frågor och svar
+
+Diggs kundtjänst hanterar löpande frågor och svar. De allra vanligaste frågorna har enkla svar och finns besvarade och förklarade på sidan [Frågor och svar](faq.md).
+
 ## [Admin.dataportal.se](https://admin.dataportal.se/)
 
 Tjänst som riktar sig till de som levererar information till [dataportal.se](https://dataportal.se/). På [admin.dataportal.se](https://admin.dataportal.se/) kan man logga in för sin organisation, ställa in vad som ska skördas, se skördningsstatus för sin metadata och övergripande statistik. Skördningen sker i enlighet med metadataspecifikationen [DCAT-AP-SE](dcat/index.md).

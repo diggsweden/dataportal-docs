@@ -39,6 +39,7 @@ nav:
   - 'Hem':
       - 'Översikt': index.md
       - 'Användarkonto': accounts.md
+      - 'Frågor och svar': faq.md
   - 'Specifikationer':
       - 'Översikt': specifications/index.md
       - 'Komma igång': specifications/start.md
