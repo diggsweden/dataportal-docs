@@ -56,9 +56,11 @@ För den verksamhet i offentlig sektor som enkelt vill komma igång med en funge
 
 ## "DCAT-AP-SE-Processor fungerar inte"
 
- DCAT-AP-SE-processor är en lösning som olika organisationer i offentlig sektor har tittat på att använda för att synas på dataportal.se med sina APIer. Det är dock en ej färdigutvecklad prototyp som inte är menad för användning i produktion. Den är numera även utdaterad och följer inte nuvarande eller kommande versioner av skördningsspecifikationen. Ett förtydligande om denna lösnings status finns [här](https://github.com/DIGGSweden/DCAT-AP-SE-Processor?tab=readme-ov-file#status-v09). 
+ [DCAT-AP-SE processorn](https://github.com/DIGGSweden/DCAT-AP-SE-Processor) är ett verktyg för att generera metadata enligt DCAT-AP-SE från ett befintligt API. Verktyget är i dagsläget inte uppdaterad till den senaste versionen av skördningsspecifikationen till Sveriges dataportal, varför Digg för tillfället rekommenderar att istället använda den [delade metadatakatalog](https://docs.dataportal.se/catalog/) som Digg erbjuder (om det inte finns en annan egen lösning). Läs mer om att lämna metadata till Sveriges dataportal här: [Lämna metadata till Sveriges dataportal | Digg](https://www.digg.se/kunskap-och-stod/oppna-och-delade-data/vagledning-om-oppna-datalagen/lamna-metadata-till-sveriges-dataportal).
 
- Använd istället den gratis lösning från Digg som heter [Delad katalog](https://docs.dataportal.se/catalog/).
+Ett förtydligande om status för DCAT-AP-SE processorn finns [här](https://github.com/DIGGSweden/DCAT-AP-SE-Processor?tab=readme-ov-file#status-v09). 
+
+Använd gärna istället den lösning från Digg som heter [Delad katalog](https://docs.dataportal.se/catalog/).
 
 ## "Varför är inte skördningen uppdaterad från en natt till en annan?"
 
