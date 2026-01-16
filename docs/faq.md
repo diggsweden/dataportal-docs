@@ -101,7 +101,6 @@ Enligt aktuell [metadataprofil (DCAT-AP-SE)](https://docs.dataportal.se/dcat/sv/
 
 För att länkar ska fungera korrekt ska de placeras i de metadatafält som är avsedda för just länkar och referenser. Det finns i nuläget inga planer på att frångå specifikationen för att tillåta länkar i fritextfält.
 
-
 ## "Det är fel i vår metadata som visas på dataportal.se"
 
 I de allra flesta fall är det fel i metadata i verksamhetens egna lösning för metadatakatalogen. Då är det verksamheten som själva behöver göra ändringarna hemma i sin katalog.
