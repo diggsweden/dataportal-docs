@@ -1,74 +1,105 @@
 # Vanliga frågor och svar
 
-Här kan du hitta svar på vanliga frågor som kommer till Diggs kundtjänst gällande de olika problem som kan uppstå.
-
-**Observera: Digg erbjuder aldrig support för att hjälpa rätta till fel som orsakats av leverantörer eller egna lösningar. Däremot är felrapporter alltid välkomna. Kontakta då Diggs kundtjänst via [e-post](mailto:info@digg.se).**
+Här kan du hitta svar på vanliga frågor av teknisk karaktär som rör Sveriges dataportal. Observera att Digg inte erbjuder vägledning för de externa system eller egenutvecklade plattformar din organisation använder för att leverera metadata. Om du upplever problem med er egna lösning rekommenderar vi att du i första hand kontaktar din organisations IT-avdelning eller systemleverantör.
 
 ## "Jag kan inte logga in"
 
-När en inloggning inte fungerar så använder verksamhetens personer fel lösenord på respektive system till exempel [Admin](https://admin.dataportal.se/), [Editera](https://editera.dataportal.se/), eller [Sandbox Admin](https://sandbox.admin.dataportal.se/). Gör då **endast 1 lösenordsåterställning** och låt behövd tid gå - gör inte flera lösenordsåterställningar. Bekräfta via länk i mejl och logga in med rätt lösenord. Vid problem, aktivera visning av lösenordet och kopiera det till ett textdokument som du sedan kopierar det från och klistrar in vid inloggning. Detta för att undvika stavfel och fel med skift-tangenter med mera. Felmeddelandet när du eller ditt e-postsystem redan klickat på länken ser ut som i bilden nedan.
+När en inloggning misslyckas beror det ofta på att fel lösenord används för det aktuella systemet (till exempel [Admin](https://admin.dataportal.se/), [Editera](https://editera.dataportal.se/) eller [Sandbox Admin](https://sandbox.admin.dataportal.se/)). 
+
+**Så här återställer du ditt lösenord:**
+
+1. Begär lösenordsåterställning: Gör endast en (1) begäran.
+2. Ha tålamod: Det kan ta en liten stund innan mejlet når din inkorg. Gör inte flera återställningar efter varandra, då detta kan göra att den länk du nyss fick slutar att fungera.
+3. Bekräfta via länken: Klicka på länken i mejlet och följ instruktionerna för att välja ett nytt lösenord.
+
+**Tips för att undvika att ange fel lösenord:**
+
+**Visa lösenordet:** Aktivera funktionen "visa lösenord" (ögon-symbolen) när du skriver in det så att du ser om du råkat använda stora/små bokstäver fel eller gjort ett stavfel.
+
+**Kopiera och klistra in:** Om du fortfarande har problem, skriv först lösenordet i ett enkelt textdokument (t.ex. Anteckningar) för att kontrollera att det är rätt. Kopiera det sedan därifrån och klistra in det i inloggningsfältet.
+
+**Felmeddelande om förbrukad länk**
+
+Om du möts av ett felmeddelande om att länken som du fått till din epost redan är använd (se bild nedan), beror det oftast på att ditt e-postsystem har skannat länken automatiskt. Se stycket om "Länken har gått ut" för mer information om hur du hanterar detta se nästa avsnitt nedan.
 
 ![Skärmdump ogiltig bekräftelselänk](img/ogiltig-bekraftelse-lank.png)
 
 ## "När jag skapar konto så står det att länken har gått ut"
 
-Detta problem förekommer ofta med e-postsystemet Microsoft Outlook där leverantörens lösning klickar på alla länkar i mejl för att skanna efter phishing-försök och virus. Det innebär att den också klickar på länken för bekräftelse av lösenordsåterställning per automatik. Detta görs även om mejlet för att aktivera ändring av lösenord hamnar i Spam eller Inkorg. 
+Om du får ett meddelande om att länken har gått ut beror det oftast på att din organisations e-postsystem har "provklickat" på länken i bakgrunden för att kontrollera att den är säker. Då förbrukas länken innan du själv hinner använda den.
 
-## "Vår organisation syns som flera stycken av samma organisation - hur gör vi för att rätta till detta?"
+Prova följande steg:
 
-Det här behöver du rätta till i din metadatakatalog och ange rätt identifierare i varje del ni pekar på er organisation. Ta hjälp av de ansvariga i din organisation eller din systemleverantör som tagit fram er lösning. Ni behöver rätta den felaktiga utgivarens identifierare, det vill säga dubblettens identifierare. Ange samma korrekta identifierare som den korrekta utgivaren. Om det inte är ni själva som har korrekt identifierare men att någon annan använder fel identifierare för er som organisation så behöver ni kontakta denna aktör och så behöver de rätta till detta enligt instruktioner nedan.
+* **Ha tålamod mellan försöken**: Om du begär en ny länk, vänta några minuter innan du klickar. Om du gör många anrop tätt efter varandra kan systemet låsa länken av säkerhetsskäl.  
+* **Öppna mejlet i webbläsaren**: Om du använder ett installerat program för din e-post, prova att istället logga in på din mejl via en webbläsare och klicka på länken därifrån.  
+* **Kopiera och klistra in**: Istället för att klicka på knappen i mejlet, högerklicka på den och välj "Kopiera länk". Öppna sedan ett nytt fönster i din webbläsare och klistra in länken direkt i adressfältet.  
+* **Kontakta din IT-support**: Om problemet kvarstår behöver din organisations IT-avdelning lägga till dataportal.se och digg.se som betrodda avsändare i säkerhetsfiltret så att länkarna inte skannas automatiskt.
 
-### Exempel på hur dubbletter kan uppstå
+## "Vi har dubbletter av vår organisation på Sveriges Dataportal - hur gör vi för att rätta till detta?"
 
-Om Myndigheten för digital förvaltning i vissa fall anger "Digg" och i andra fall "Myndigheten för digital förvaltning" som utgivare, kommer det att se ut som om två olika organisationer finns representerade – trots att det i själva verket är samma organisation. 
+För att säkerställa att den metadata som tillgängliggörs från din organisation visas korrekt på Sveriges dataportal [i den nya organisationsvyn](https://www.dataportal.se/organisations?q=&f=) behöver samma utgivare konsekvent anges för publicerade metadataposter. Det innebär i praktiken att din organisation behöver använda samma organisationsnummer, oavsett om ni delar med er av datamängder, datamängdsserier, specifikationer eller begreppsterminologier.
 
 ### Gör så här för att undvika dubbletter
 
-För att säkerställa att det som tillgängliggörs från din organisation visas korrekt på Sveriges dataportal, i den nya organisationsvyn, behöver du ange en och samma utgivare när du publicerar metadata. Det innebär att din organisation behöver använda samma organisationsnummer, oavsett om ni delar med er av datamängder, datamängdsserier, specifikationer eller begreppsterminologier.
+För att undvika dubbletter när ni publicerar metadata behöver ni konsekvent ange en och samma unika identifierare enligt följande format: http://dataportal.se/organisation/SE där organisationsnumret motsvarar det som finns i SCB:s och Bolagsverkets register. 
 
-Din organisations identifierare behöver anges enligt följande format:
-http://dataportal.se/organisation/SE<organisationsnummer> där organisationsnumret motsvarar det som finns i SCB:s och Bolagsverkets register.
+Exempel: För Myndigheten för digital förvaltning (Digg) ser organisationsidentifieraren ut som följer: [https://dataportal.se/organisation/SE2021006883](https://dataportal.se/organisation/SE2021006883).
 
-Exempel: För Myndigheten för digital förvaltning (Digg) ser organisationsidentifieraren ut som följer: [https://dataportal.se/organisation/SE2021006883](https://dataportal.se/organisation/SE2021006883).
+Ange sedan er organisations unika organisationsidentifierare som utgivare, oavsett om ni delar med er av datamängder, datamängdsserier, specifikationer eller begreppsterminologier. Ta hjälp av er IT-avdelning om ni har en egen plattform eller er leverantör om ni upphandlat eller utvecklat en egen katalog. 
 
-Mer information om hur du anger identifierare för utgivare finns att läsa på [Skördningsspecifikation - Dokumentation - Utgivande organisation](https://docs.dataportal.se/dcat/docs/harvesting/#utgivande-organisation).
+Om ni konsekvent använder en och samma utgivare och det fortfarande finns dubbletter kan det vara så att en annan utgivare använder en felaktig identifierare för er organisation. Om så är fallet behöver ni kontakta aktuell aktör och be dem använda samma organisationsidentifierare. 
+
+Mer information om hur du anger identifierare för utgivare finns att läsa på [Skördningsspecifikation \- Dokumentation \- Utgivande organisation](https://docs.dataportal.se/dcat/docs/harvesting/#utgivande-organisation).
 
 ### När det finns behov av att använda flera utgivare för samma organisation
 
-Om du och din organisation har behov av att informera om att en specifik avdelning eller förvaltning delar med sig av datamängder finns det andra fält för att informera om det. Läs mer på [DCAT-AP-SE version 3.0.1 - Andra aktörsroller](https://docs.dataportal.se/dcat/sv/#dcat_Dataset-dcterms_creator).
+Om du och din organisation har behov av att informera om att en specifik avdelning eller förvaltning delar med sig av datamängder finns det andra fält för att informera om det än fältet Utgivande organisation. Läs mer på [DCAT-AP-SE version 3.0.1 - Andra aktörsroller](https://docs.dataportal.se/dcat/sv/#dcat_Dataset-dcterms_creator).
 
-Det här löstes i samband med nyheten på [dataportal.se](https://www.dataportal.se/nyheter/dataproducenter-kan-behova-se-over-sin-metadata-for-organisationssidorna ).
+Det här löstes i samband med nyheten på [dataportal.se](https://www.dataportal.se/nyheter/dataproducenter-kan-behova-se-over-sin-metadata-for-organisationssidorna).
 
-## "Varför ser vi fel antal publiceringar på Dataportal.se?" 
+## "Varför ser vi fel antal publiceringar på Dataportal.se?"
 
-Det här beror på tre olika möjliga fel:
-1. att din metadatakatalog inte följer skördningsspecifikationen korrekt.
-2. att din organisation inte har publicerat entiteter, till exempel datamängder publikt, eller endast publicerat de internt. Det här kan bero på vilken typ av lösning din verksamhet använder.
-3. att konfigurationen av er metadatakatalog inte är korrekt med till exempel underkataloger som har publiceringar som är felinställda. Se över er katalog för publiceringar och se till extern skördning är aktiverad i er lösning.
+Om det ni levererat till Sveriges Dataportal inte stämmer överens med det ni ser i ert eget system, beror det oftast på något av följande tre problem:
+
+* Det system ni använder för att leverera metadata följer inte den senaste versionen av den svenska metadataprofilen (DCAT-AP-SE) fullt ut. 
+* Din organisation har inte publicerat sin metadata (till exempel datamängder eller datatjänster) publikt. Poster kan vara markerade som "interna" eller ligga i en miljö som kräver inloggning. Beroende på vilken teknisk lösning ni använder kan detta påverka vad som görs tillgängligt för extern skördning.  
+* Felaktig katalogkonfiguration \- Inställningarna i er metadatakatalog kan vara felaktiga. Det kan till exempel handla om att underkataloger är felinställda eller att funktionen för extern skördning inte är aktiverad i er lösning.
+
+### Rekommenderade åtgärder
+
+Se över och uppdatera er metadata enligt den senaste versionen av DCAT-AP-SE. Nyheter och förändringar finns dokumenterade i [ändringshistoriken kopplat till Sveriges dataportal](https://docs.dataportal.se/dcat/docs/changes/#andringar-mellan-dcat-ap-se-300-och-dcat-ap-se-301). Rekommendationer kring hur metadataprofilen ska tillämpas finns dokumenterade i [rekommendationsavsnittet kopplat till Sveriges dataportal](https://docs.dataportal.se/dcat/docs/recommendations/). Använd även Diggs verktygslådan som finns beskriven [här](https://docs.dataportal.se/registry/verktygslada/) för att säkerställa att er katalog följer DCAT-AP-SE, vilket är en förutsättning för att all metadata ska visas korrekt på nationell nivå. 
+
+Kontrollera också att funktionen för extern skördning är påslagen i er lösning och se över inställningarna för er publicerade metadata så att den är markerad som publik.
 
 ## "Validatorn fungerar inte"
 
-I 99% av fallen är det i själva verket fel på katalogen hos den som försöker lämna metadata till nationella dataportalen.
+[Validatorn](https://sandbox.admin.dataportal.se/toolkit/catalog) är ett stödverktyg som tagits fram för att säkerställa att metadata följer den aktuella versionen av metadataprofilen [DCAT-AP-SE](https://docs.dataportal.se/dcat/sv/). Om verktyget ger anmärkningar beror det i de flesta fall på att den lokala katalogens metadata inte fullt ut följer den senaste versionen av [DCAT-AP-SE](https://docs.dataportal.se/dcat/sv/). 
 
-[Validatorn](https://sandbox.admin.dataportal.se/toolkit/catalog) fungerar och är inställd på att följa den senaste versionen av skördningsspecifikationen [DCAT-AP-SE](https://docs.dataportal.se/dcat/sv/) som utvecklas varje år på EU- och Sverige-nivå. Om du har en fungerande katalog så ger den återkoppling på vilka delar som inte fungerar perfekt och vad som kan bli bättre. Validatorn utvecklas kontinuerligt i takt med skördningsspecifikationen för att interoperabilitet i metadatadelning inom EU ska förbättras och fungera mellan medlemsstaterna. Därför är det extra viktigt att du har kravställt att din lösning för metadatakatalog ska följa denna rörliga specifikation. Detta gäller oavsett om det är en katalog som byggts inom verksamheten, av en extern konsult, eller av en extern leverantör. Därför kan du testa kolla en annan katalog från en annan organisation och se om samma fel uppstår - troligtvis inte. Du kan välja bland olika kataloger [här](https://admin.dataportal.se/status/reports) och kopiera deras katalog-länk som finns under rubriken "**Skördningskälla**" - till exempel den som finns [här](https://admin.dataportal.se/organization/83/information). 
+DCAT-AP-SE är en svensk anpassning av den europeiska metadataspecifikationen DCAT-AP och DCAT-AP-SE uppdateras med jämna mellanrum till nya versioner (se [ändringshistoriken kopplat till Sveriges dataportal](https://docs.dataportal.se/dcat/docs/changes/#andringar-mellan-dcat-ap-se-300-och-dcat-ap-se-301)). 
 
-För den verksamhet i offentlig sektor som enkelt vill komma igång med en fungerande katalog rekommenderas den lösning som Digg erbjuder gratis som heter [Delad katalog](https://docs.dataportal.se/catalog/). Annars rekommenderas ni att använda en lösning som har garanterad framtidssäkrad funktionalitet att fungera med skördningsspecifikationen nu och framöver. Om en lösning byggs av anställda eller av externa konsulter behöver ni då planera in att uppdatera och underhålla lösningen kontinuerligt. Om ni tar in extern leverantör behöver ni ha ska-krav på att lösningen till 100% ska följa skördningsspecifikation som uppdateras kontinuerligt under avtalstiden.
+Om er organisation har en fungerande katalog ger verktyget återkoppling på vilka delar som behöver justeras och vad som kan förbättras. Ni kan kontrollera validatorns funktion genom att testa en annan organisations kataloglänk (som återfinns under rubriken ”Skördningskälla” på Sveriges dataportal) för att se om samma anmärkningar uppstår där. Du kan välja bland olika kataloger [här](https://admin.dataportal.se/status/reports) och kopiera deras katalog-länk. 
 
-## "DCAT-AP-SE-Processor fungerar inte"
+För en verksamhet inom offentlig sektor som inte har resurser att utveckla eller upphandla en egen kataloglösning som följer senaste versionen av DCAT-AP-SE, kan den [delade metadatakatalogen](https://docs.dataportal.se/catalog/) som Digg tillhandahåller vara ett alternativ. I annat fall rekommenderas er organisation att använda en lösning som har en garanterad och framtidssäkrad funktionalitet som följer DCAT-AP-SE över tid. Om er organisation anlitar en extern leverantör bör ni ha tydliga krav på att lösningen fullt ut ska följa nuvarande och kommande versioner av DCAT-AP-SE under avtalstiden.
 
- [DCAT-AP-SE processorn](https://github.com/DIGGSweden/DCAT-AP-SE-Processor) är ett verktyg för att generera metadata enligt DCAT-AP-SE från ett befintligt API. Verktyget är i dagsläget inte uppdaterad till den senaste versionen av skördningsspecifikationen till Sveriges dataportal, varför Digg för tillfället rekommenderar att istället använda den [delade metadatakatalog](https://docs.dataportal.se/catalog/) som Digg erbjuder (om det inte finns en annan egen lösning). Läs mer om att lämna metadata till Sveriges dataportal här: [Lämna metadata till Sveriges dataportal | Digg](https://www.digg.se/kunskap-och-stod/oppna-och-delade-data/vagledning-om-oppna-datalagen/lamna-metadata-till-sveriges-dataportal).
+## "DCAT-AP-SE-processor fungerar inte"
 
-Ett förtydligande om status för DCAT-AP-SE processorn finns [här](https://github.com/DIGGSweden/DCAT-AP-SE-Processor?tab=readme-ov-file#status-v09). 
+DCAT-AP-SE-processorn är ett verktyg för att generera metadata enligt DCAT-AP-SE från ett befintligt API. Verktyget är i dagsläget inte uppdaterad till den senaste versionen av metadataprofilen [DCAT-AP-SE](https://docs.dataportal.se/dcat/sv/), varför Digg för tillfället rekommenderar offentliga verksamheter som saknar egen lösning att använda den [delade metadatakatalog](https://docs.dataportal.se/catalog/) som myndigheten tillhandahåller. Läs mer om att lämna metadata till Sveriges dataportal här: [Lämna metadata till Sveriges dataportal | Digg](https://www.digg.se/kunskap-och-stod/oppna-och-delade-data/vagledning-om-oppna-datalagen/lamna-metadata-till-sveriges-dataportal) 
+
+Ett förtydligande om status för DCAT-AP-SE processorn finns [här](https://github.com/DIGGSweden/DCAT-AP-SE-Processor?tab=readme-ov-file#status-v09)
 
 Använd gärna istället den lösning från Digg som heter [Delad katalog](https://docs.dataportal.se/catalog/).
 
 ## "Varför är inte skördningen uppdaterad från en natt till en annan?"
 
-Problem med skördning kan ibland (sällan) förekomma nattligen. Då uppdateras ingen metadata på [Dataportal.se](https://www.dataportal.se/). Kolla då fler kataloger via funktionen på admin.dataportal.se som heter [Rapporter](https://admin.dataportal.se/status/reports) och se om skördningen har misslyckats för fler kataloger än endast din egen verksamhets. Vanligtvis är skördningen igång nästkommande natt igen.
+Skördning av metadata till Sveriges [Dataportal.se](https://www.dataportal.se/) sker normalt varje natt, men vid enstaka tillfällen kan tekniska problem uppstå som förhindrar uppdateringen på Sveriges dataportal. 
+
+Om ni ser att er metadata inte har uppdaterats kan ni kontrollera om felet berör fler än er egen organisation. Använd funktionen [”Rapporter”](https://admin.dataportal.se/status/reports) på admin.dataportal.se för att se status för er och andras kataloger. Om skördningen har misslyckats för flertalet kataloger beror det oftast på ett tillfälligt driftfel och skördningen kommer att som regel återupptas nästkommande natt.
 
 ## "Länk i beskrivningsfältet i utgivare fungerar ej"
 
-Skördningsspecifikationen anger inte att hyperlänkar med automatik ska fungera blandat med annan fritext i fältet "Beskrivning" eller andra metadata-fält med fritext. Dataportal.se konverterar alltså inte URLer i fritxextfält till länkar i presentationsvyn. Därför ska länkar användas i andra lämpligare fält. Det finns i skrivande stund inga planer att frångå specifikationen för detta.
+Enligt aktuell [metadataprofil (DCAT-AP-SE)](https://docs.dataportal.se/dcat/sv/#dcat_Catalog-dcterms_publisher) ska fritextfält, såsom fältet "Beskrivning", inte innehålla klickbara hyperlänkar. Sveriges dataportal konverterar därför inte URL:er i fritext till länkar i presentationsvyn.
+
+För att länkar ska fungera korrekt ska de placeras i de metadatafält som är avsedda för just länkar och referenser. Det finns i nuläget inga planer på att frångå specifikationen för att tillåta länkar i fritextfält.
 
 ## "Det är fel i vår metadata som visas på dataportal.se"
 
