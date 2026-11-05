@@ -1,8 +1,8 @@
-# Gemensam editor
+# Redigera metadata
 
-Den gemensamma editorn finns på [editera.dataportal.se](https://editera.dataportal.se) och är till för organisationer som vill beskriva sin information utan att ha egna system för det. Allt som hanteras i den gemensamma editorn skördas automatiskt till Sveriges dataportal varje natt.
+När du ska redigera metadata utan att ha egna system för det använder du [editera.dataportal.se](https://editera.dataportal.se). Allt som redigeras där skördas automatiskt till Sveriges dataportal varje natt, så du behöver inte själv lämna metadata via admin.dataportal.se.
 
-I den gemensamma editorn kan du hantera:
+På editera.dataportal.se kan du hantera:
 
 - **[Delad katalog](../catalog/index.md)** – en [datakatalog](../ordlista.md#datakatalog) med beskrivningar av organisationens datamängder, dataserier och datatjänster.
 - **[Specifikationer](../specifications/start.md)** – beskrivningar av specifikationer, med dokument som antingen laddas upp eller länkas till.

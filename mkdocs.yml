@@ -36,7 +36,7 @@ extra_css:
 extra:
   generator: false
   # Visar ett lodrätt streck i toppmenyn före denna flik
-  tabs_separator_before: 'Centralt register'
+  tabs_separator_before: 'Lämna metadata'
   search:
     language: 'sv'
 
@@ -72,7 +72,7 @@ nav:
       - 'Metadataspecifikation - engelska': https://docs.dataportal.se/prof/en
   - 'Datastrukturer': structs/index.md
   - 'Organisationer': orgs/index.md
-  - 'Centralt register':
+  - 'Lämna metadata':
       - 'Översikt': registry/index.md
       - 'Användarkonto': registry/konto.md
       - 'Komma igång': registry/start.md
@@ -83,7 +83,7 @@ nav:
       - 'API': registry/api.md
       - 'Länkkontroll': registry/lankkontroll.md
       - 'Notifikationer': registry/notifikationer.md
-  - 'Gemensam editor':
+  - 'Redigera metadata':
       - 'Översikt': editera/index.md
       - 'Användarkonto': editera/konto.md
       - 'Delad katalog':

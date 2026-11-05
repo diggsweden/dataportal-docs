@@ -2,13 +2,13 @@
 
 Här förklaras de begrepp som används i dokumentationen och på Sveriges dataportal.
 
+**admin.dataportal.se** – tjänsten du använder när du ska [lämna metadata](#lamna-metadata). Här registreras [organisationer](#organisation) och deras [skördningskällor](#skordningskalla), och här följer man upp resultatet av skördningen, till exempel med statusrapporter och länkkontroll. Läs mer under [Lämna metadata](registry/index.md).
+{: #admin }
+
 **Begrepp** – en definierad term med en förklaring av vad den betyder. Begrepp ingår alltid i en [terminologi](#terminologi). Läs mer under [Begrepp](concepts/index.md).
 {: #begrepp }
 
-**Centralt register** – tjänsten på [admin.dataportal.se](https://admin.dataportal.se) där [organisationer](#organisation) och deras [skördningskällor](#skordningskalla) registreras. Här loggar en organisation in för att ange vad som ska skördas till dataportalen och för att följa upp resultatet av skördningen, till exempel med statusrapporter och länkkontroll. Läs mer under [Centralt register](registry/index.md).
-{: #centralt-register }
-
-**Datakatalog** – en organisations samling av beskrivningar av [datamängder](#datamangd), [dataserier](#dataserie) och [datatjänster](#datatjanst). En datakatalog kan hanteras i organisationens eget system eller som en [delad katalog](#delad-katalog) i den gemensamma editorn.
+**Datakatalog** – en organisations samling av beskrivningar av [datamängder](#datamangd), [dataserier](#dataserie) och [datatjänster](#datatjanst). En datakatalog kan hanteras i organisationens eget system eller som en [delad katalog](#delad-katalog) på editera.dataportal.se.
 {: #datakatalog }
 
 **Datamängd** – en samling data som publiceras och beskrivs som en helhet, till exempel ett register eller en statistiktabell.
@@ -32,28 +32,34 @@ Här förklaras de begrepp som används i dokumentationen och på Sveriges datap
 **DCAT-AP-SE** – den svenska metadataspecifikationen som beskriver hur [datakataloger](#datakatalog) ska uttryckas för att kunna skördas till dataportalen. Läs mer under [Data & API:er](dcat/index.md).
 {: #dcat-ap-se }
 
-**Delad katalog** – en [datakatalog](#datakatalog) som en organisation hanterar i den [gemensamma editorn](#gemensam-editor) i stället för i ett eget system. Läs mer under [Delad katalog](catalog/index.md).
+**Delad katalog** – en [datakatalog](#datakatalog) som en organisation hanterar på [editera.dataportal.se](#editera) i stället för i ett eget system. Läs mer under [Delad katalog](catalog/index.md).
 {: #delad-katalog }
 
 **Distribution** – en tillgänglig form av en [datamängd](#datamangd), till exempel en nedladdningsbar fil eller en åtkomst via en [datatjänst](#datatjanst). En datamängd kan ha flera distributioner, till exempel i olika format.
 {: #distribution }
 
+**editera.dataportal.se** – tjänsten du använder när du ska [redigera metadata](#redigera-metadata) utan att ha egna system för det. Här hanterar man en [delad katalog](#delad-katalog), [specifikationer](#specifikation) och [begrepp](#begrepp). Det som redigeras här skördas automatiskt till dataportalen. Läs mer under [Redigera metadata](editera/index.md).
+{: #editera }
+
 **Egenskap** – en uppgift som kan anges för en [klass](#klass), till exempel *födelsedatum* för en person.
 {: #egenskap }
-
-**Gemensam editor** – tjänsten på [editera.dataportal.se](https://editera.dataportal.se) där organisationer som saknar egna system kan beskriva sin information. I den gemensamma editorn hanterar man en [delad katalog](#delad-katalog), [specifikationer](#specifikation) och [begrepp](#begrepp). Det som beskrivs här skördas automatiskt till dataportalen. Läs mer under [Gemensam editor](editera/index.md).
-{: #gemensam-editor }
 
 **Klass** – en typ av sak som data beskriver, till exempel *Person* eller *Fastighet*.
 {: #klass }
 
+**Lämna metadata** – att göra en organisations [metadata](#metadata) tillgänglig för [skördning](#skordning) till dataportalen från organisationens egna system. Det görs genom att ange en eller flera [skördningskällor](#skordningskalla) på [admin.dataportal.se](#admin).
+{: #lamna-metadata }
+
 **Metadata** – beskrivningar av data, till exempel titel, beskrivning, utgivare och licens. Det är metadata, inte själva datan, som samlas in till dataportalen.
 {: #metadata }
 
-**Organisation** – en myndighet eller annan aktör som publicerar information på dataportalen. Organisationer loggar in i det [centrala registret](#centralt-register) och den [gemensamma editorn](#gemensam-editor) med ett användarkonto. Läs mer om användarkonton i [det centrala registret](registry/konto.md) och i [den gemensamma editorn](editera/konto.md).
+**Organisation** – en myndighet eller annan aktör som publicerar information på dataportalen. Organisationer loggar in på [admin.dataportal.se](#admin) och [editera.dataportal.se](#editera) med ett användarkonto. Läs mer om användarkonton på [admin.dataportal.se](registry/konto.md) och på [editera.dataportal.se](editera/konto.md).
 {: #organisation }
 
-**Sandbox** – en testmiljö där man kan pröva sig fram utan att det påverkar den riktiga dataportalen. Både det [centrala registret](#centralt-register) och den [gemensamma editorn](#gemensam-editor) har en sandbox, på [sandbox.admin.dataportal.se](https://sandbox.admin.dataportal.se) respektive [sandbox.editera.dataportal.se](https://sandbox.editera.dataportal.se). Resultatet av skördningar i det centrala registrets sandbox visas på [www-sandbox.dataportal.se](https://www-sandbox.dataportal.se).
+**Redigera metadata** – att beskriva en organisations [metadata](#metadata) direkt på [editera.dataportal.se](#editera) i stället för i egna system. Det som redigeras där skördas automatiskt till dataportalen.
+{: #redigera-metadata }
+
+**Sandbox** – en testmiljö där man kan pröva sig fram utan att det påverkar den riktiga dataportalen. Både [admin.dataportal.se](#admin) och [editera.dataportal.se](#editera) har en sandbox, på [sandbox.admin.dataportal.se](https://sandbox.admin.dataportal.se) respektive [sandbox.editera.dataportal.se](https://sandbox.editera.dataportal.se). Resultatet av skördningar i sandbox.admin.dataportal.se visas på [www-sandbox.dataportal.se](https://www-sandbox.dataportal.se).
 {: #sandbox }
 
 **Skördning** – den automatiska insamlingen av [metadata](#metadata) från organisationernas [skördningskällor](#skordningskalla) till dataportalen. Skördningen sker nattligen.

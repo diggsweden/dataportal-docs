@@ -1,6 +1,6 @@
-# Översikt
+# Lämna metadata
 
-På admin.dataportal.se finner du en plattform där du kan hantera och få översikt av hur din datakatalog skördas till dataportal.se. Plattformen består av flera delar:
+När du ska lämna metadata till dataportal.se använder du [admin.dataportal.se](https://admin.dataportal.se). Där anger du varifrån din datakatalog ska skördas och får översikt av hur skördningen går. Plattformen består av flera delar:
 
 ![Startvy EntryScape Registry](img/start_view.png)
 

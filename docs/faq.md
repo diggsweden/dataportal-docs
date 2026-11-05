@@ -4,7 +4,7 @@ Här kan du hitta svar på vanliga frågor av teknisk karaktär som rör Sverige
 
 ## "Jag kan inte logga in"
 
-När en inloggning misslyckas beror det ofta på att fel lösenord används för det aktuella systemet (till exempel [Admin](https://admin.dataportal.se/), [Editera](https://editera.dataportal.se/) eller [Sandbox Admin](https://sandbox.admin.dataportal.se/)). 
+När en inloggning misslyckas beror det ofta på att fel lösenord används för det aktuella systemet (till exempel [admin.dataportal.se](https://admin.dataportal.se/), [editera.dataportal.se](https://editera.dataportal.se/) eller [sandbox.admin.dataportal.se](https://sandbox.admin.dataportal.se/)). 
 
 **Så här återställer du ditt lösenord:**
 

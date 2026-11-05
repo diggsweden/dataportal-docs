@@ -1,10 +1,10 @@
 # Användarkonto
 
-För att logga in i det centrala registret behöver du ett användarkonto. Det finns separata konton för det riktiga centrala registret och för testmiljön.
+För att logga in på admin.dataportal.se behöver du ett användarkonto. Det finns separata konton för admin.dataportal.se och för testmiljön sandbox.admin.dataportal.se.
 
-## Centralt register
+## admin.dataportal.se
 
-De flesta organisationer inom offentlig sektor finns redan inlagda i det centrala registret på [admin.dataportal.se](https://admin.dataportal.se). Om du representerar en organisation inom offentlig sektor bör du leta reda på din organisation här: [admin.dataportal.se/status/public](https://admin.dataportal.se/status/public)
+De flesta organisationer inom offentlig sektor finns redan inlagda på [admin.dataportal.se](https://admin.dataportal.se). Om du representerar en organisation inom offentlig sektor bör du leta reda på din organisation här: [admin.dataportal.se/status/public](https://admin.dataportal.se/status/public)
 
 Om du hittar din organisation så kan du se att det finns en mailadress, försök göra en password reset för den. Om du behöver hjälp eller om mailadressen är felaktig vänligen mejla till [info@digg.se](mailto:info@digg.se).
 
