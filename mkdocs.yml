@@ -30,45 +30,23 @@ site_name: Dokumentation - Sveriges dataportal
 
 copyright: 'Copyright &copy; 2025 <a href="https://digg.se" target="_blank">DIGG – Myndigheten för digital förvaltning</a>'
 
+extra_css:
+  - stylesheets/extra.css
+
 extra:
   generator: false
+  # Visar ett lodrätt streck i toppmenyn före denna flik
+  tabs_separator_before: 'Centralt register'
   search:
     language: 'sv'
 
 nav:
   - 'Hem':
       - 'Översikt': index.md
-      - 'Användarkonto': accounts.md
       - 'Frågor och svar': faq.md
-  - 'Specifikationer':
-      - 'Översikt': specifications/index.md
-      - 'Komma igång': specifications/start.md
-      - 'Redigera specifikationer': specifications/edit.md
-#     - 'Versionshantering': specifications/versions.md
-      - 'Fördelar specfikationer': specifications/benefits.md
-      - 'Metadataspecifikation - svenska': https://docs.dataportal.se/prof/sv
-      - 'Metadataspecifikation - engelska': https://docs.dataportal.se/prof/en
-  - 'Delad katalog':
-      - 'Översikt': catalog/index.md
-      - 'Komma igång': catalog/start.md
-      - 'Katalog': catalog/catalog.md
-      - 'Kontakter': catalog/contacts.md
-      - 'Förslag': catalog/suggestions.md
-      - 'Datamängder': catalog/datasets.md
-      - 'Datatjänster': catalog/dataservices.md
-      - 'Dokument': catalog/documents.md
-  - 'Begrepp':
-      - 'Översikt': concepts/index.md
-      - 'Komma igång': concepts/start.md
-      - 'Redigera begrepp': concepts/edit.md
-      - 'Samarbeta med andra': concepts/collab.md
-      - 'Publicera': concepts/publish.md
-      - 'Skörda terminologier': concepts/harvest.md
-      - 'Återanvända begrepp': concepts/reuse.md
-      - 'Sammanlänka begrepp': concepts/linking.md
-      - 'Bakgrund': concepts/background.md
-  - 'Metadata':
-      - 'Introduktion': dcat/index.md
+      - 'Ordlista': ordlista.md
+  - 'Data & API:er':
+      - 'Översikt': dcat/index.md
       - 'Skördningsspecifikation': dcat/docs/harvesting.md
       - 'Metadata på dataportalen': dcat/docs/dataportal.md
       - 'Metadataspecifikation - svenska': https://docs.dataportal.se/dcat/sv
@@ -87,8 +65,16 @@ nav:
         - 'Vanliga konstruktioner': dcat/docs/geodata/common.md
         - 'Obligatoriska fält': dcat/docs/geodata/mandatory.md
         - 'Rekommenderade fält': dcat/docs/geodata/recommended.md
-  - 'Registrera':
+  - 'Specifikationer':
+      - 'Översikt': specs/index.md
+      - 'Fördelar specifikationer': specifications/benefits.md
+      - 'Metadataspecifikation - svenska': https://docs.dataportal.se/prof/sv
+      - 'Metadataspecifikation - engelska': https://docs.dataportal.se/prof/en
+  - 'Datastrukturer': structs/index.md
+  - 'Organisationer': orgs/index.md
+  - 'Centralt register':
       - 'Översikt': registry/index.md
+      - 'Användarkonto': registry/konto.md
       - 'Komma igång': registry/start.md
       - 'Nyttja statusrapporten': registry/status.md
       - 'Söka igenom datakataloger': registry/sokning.md
@@ -97,3 +83,29 @@ nav:
       - 'API': registry/api.md
       - 'Länkkontroll': registry/lankkontroll.md
       - 'Notifikationer': registry/notifikationer.md
+  - 'Gemensam editor':
+      - 'Översikt': editera/index.md
+      - 'Användarkonto': editera/konto.md
+      - 'Delad katalog':
+          - 'Översikt': catalog/index.md
+          - 'Komma igång': catalog/start.md
+          - 'Katalog': catalog/catalog.md
+          - 'Kontakter': catalog/contacts.md
+          - 'Förslag': catalog/suggestions.md
+          - 'Datamängder': catalog/datasets.md
+          - 'Datatjänster': catalog/dataservices.md
+          - 'Dokument': catalog/documents.md
+      - 'Specifikationer':
+          - 'Komma igång': specifications/start.md
+          - 'Redigera specifikationer': specifications/edit.md
+#         - 'Versionshantering': specifications/versions.md
+      - 'Begrepp':
+          - 'Översikt': concepts/index.md
+          - 'Komma igång': concepts/start.md
+          - 'Redigera begrepp': concepts/edit.md
+          - 'Samarbeta med andra': concepts/collab.md
+          - 'Publicera': concepts/publish.md
+          - 'Skörda terminologier': concepts/harvest.md
+          - 'Återanvända begrepp': concepts/reuse.md
+          - 'Sammanlänka begrepp': concepts/linking.md
+          - 'Bakgrund': concepts/background.md

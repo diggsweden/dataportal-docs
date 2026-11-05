@@ -8,7 +8,7 @@ Det finns många sätt att sätta samman en specifikation och processen att nå 
 2. Ge andra aktörer vägledning hur man ska publicera liknande data.
 3. Bidra till ökad enhetlighet i publicerad data och interoperabilitet mellan datamängder.
 
-Den som vill fördjupa sig kan [läsa sektionen om vilka fördelar man har av att jobba med specifikationer](benefits.md).
+Den som vill fördjupa sig kan [läsa sektionen om vilka fördelar man har av att jobba med specifikationer](../specifications/benefits.md).
 
 För att beskriva en specifikation måste du ha en användare på [editera.dataportal.se](https://editera.dataportal.se). När du lägger upp en specifikation skapar du en stabil webbadress som kan användas för att referera till specifikationen, t.ex. från en datamängd. Specifikationens dokument kan antingen laddas upp till editera eller länkas till om de redan har en stabil adress någon annan stans.
 

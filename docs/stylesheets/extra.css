@@ -1,0 +1,10 @@
+/* Lodrätt streck i toppmenyn som skiljer innehållsflikar från tjänsteflikar */
+.md-tabs__separator {
+  display: inline-block;
+  width: 1px;
+  height: 1.2rem;
+  margin: 0 0.4rem;
+  vertical-align: -0.6rem;
+  background-color: currentColor;
+  opacity: 0.3;
+}
