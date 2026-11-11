@@ -1,47 +1,53 @@
-# Fördelar med att använda / ta fram specifikationer
+# Varför specifikationer?
 
-## Fördelar av specifikationer för användning och publicering av data
+## Varför dataportalen samlar specifikationer
 
-Det finns flera orsaker till varför specifikationer är viktiga för publicering och användning av data:
+Sveriges dataportal samlar beskrivningar av specifikationer i en gemensam förteckning. Syftet är att:
 
-### Praktisk guide för ökad tillgång till enhetlig av data
+1. främja vidareutnyttjande av data och API:er,
+2. ge andra aktörer vägledning om hur de kan publicera liknande data,
+3. bidra till ökad enhetlighet i publicerad data och interoperabilitet mellan datamängder.
 
-En utmaning som en aktör som ska börja publicera data ställs inför är var man ska börja. Söka och identifiera öppna specifikationer som andra aktörer redan använt för att publicera sin data är så pass konkret att man lägga upp en plan för vilka datamängder man ska börja med. Det är särskilt bra när det rör sig om datamängder som många enskilda aktörer ska publicera. 
+## Fördelar för publicering och användning av data
 
-### Möjliggöra effektivare användning data
+### Ett konkret stöd för den som ska publicera
 
-Om det finns en specifikation inom ett visst område kan användare av data enklare bygga upp en egen lösning baserat på denna specifikation. De kan också samla in data, eller slå live mot API:er, utan att behöva göra några komplicerade konverteringar.
+En utmaning för den som ska börja publicera data är att veta var man ska börja. Genom att söka upp öppna specifikationer som andra redan använt för att publicera sin data blir det konkret nog att lägga upp en plan för vilka datamängder man ska börja med. Det är särskilt värdefullt för datamängder som många aktörer var för sig ska publicera.
 
-När det saknas gemensamma specifikationer inom ett visst område kommer användare att behöva sätta sig in i en ny informationsmodell för varje datamängd. Dessutom skulle användare behöva både skriva och underhålla kod specifikt för varje datamängd samt att konvertera till ett gemensamt uttryck. 
+### Effektivare användning av data
 
-## Fördelar med specifikationer i allmänhet
+Om det finns en specifikation inom ett område kan användare av data enklare bygga egna lösningar utifrån den. De kan också samla in data, eller anropa API:er direkt, utan att behöva göra komplicerade konverteringar.
 
-Det finns många andra faser inom systemutveckling där specifikationer är en viktig del i arbetet. Vi listar nedan några vanliga situationer där man har nytta av en specifikation.
+När det saknas gemensamma specifikationer inom ett område behöver användarna sätta sig in i en ny informationsmodell för varje datamängd. De behöver dessutom både skriva och underhålla kod för varje datamängd för att konvertera till ett gemensamt uttryck.
 
-### Utvärdering vid val av system
+## Fördelar i systemutveckling
 
-Ett system som uppfyller en specifikation är lättare att utvärdera av flera skäl. Först och främst innebär att en specifikation följs att en viss stabilitet uppnåtts enbart i och med att specifikationer inte ändras lika ofta. Antingen så har man tagit fram specifikationen själv och lagt ner tid och energi på att hitta en stabil informationsmodell, eller så har man förhållit sig till andras arbete. För det andra så kan den som utvärderar läsa på om en specifikation och därmed få en förståelse för flera potentiella system. För det tredje innebär det att man någorlunda enkelt kan testa ett system tekniskt, ibland kan man utnyttja existerande tester.
+Specifikationer är också en viktig del i många faser av systemutveckling. Här är några vanliga situationer där man har nytta av en specifikation.
 
-Kanske det starkaste argumentet för att välja system som uppfyller en specifikation är att det öppnar upp för möjligheten att byta system i ett senare skede. Detta är möjligt då specifikationer skrivs oberoende av system, till skillnad från systemdokumentation.
+### Val av system
 
-### Kravställning och verifiering vid nyutveckling
+Ett system som uppfyller en specifikation är lättare att utvärdera av flera skäl. För det första innebär en specifikation en viss stabilitet, eftersom specifikationer inte ändras lika ofta som system. För det andra kan den som utvärderar läsa på om specifikationen och därmed förstå flera möjliga system på en gång. För det tredje går det att testa systemet tekniskt på ett enklare sätt, ibland med befintliga tester.
 
-Vid kravställning är det viktigt att vara tydlig kring detaljer hur lösningen ska realiseras för att undvika missförstånd. Att förhålla sig till en existerande specifikation kan då ge stora fördelar då misstag och erfarenheter redan är gjorda av någon annan. Detta måste naturligtvis vägas mot risken att man suboptimerar om specifikationen motsvarar ett behov som inte överensstämmer tillräckligt väl med de egna behoven.  
+Det starkaste argumentet är kanske att det blir möjligt att byta system i ett senare skede. Specifikationer skrivs nämligen oberoende av system, till skillnad från systemdokumentation.
 
-Kravställning i form av en specifikation innebär också oftast en detaljnivå som underlättar verifiering i slutfasen av ett utvecklingsprojekt vilket kan vara en trygghet under hela projektfasen för alla inblandade.
+### Kravställning och verifiering
 
-### Utvecklingsfas
+Vid kravställning är det viktigt att vara tydlig med hur lösningen ska realiseras för att undvika missförstånd. Att utgå från en befintlig specifikation ger stora fördelar, eftersom någon annan redan har gjort misstagen och samlat erfarenheterna. Det måste förstås vägas mot risken att specifikationen inte stämmer tillräckligt väl med de egna behoven.
 
-Kravställning som skett med hjälp av existerande specifikationer innebär att utvecklingsfasen kan fortgå smidigare. Risken för att det finns saker som missats i kravställningen minskar och det finns ofta existerande utvecklar-orienterad erfarenhet att luta sig mot. I många fall innebär det att man kan undvika oväntade avbrott i arbetet på grund av under definierade aspekter.
+En kravställning i form av en specifikation har också oftast en detaljnivå som underlättar verifiering i slutet av ett utvecklingsprojekt. Det ger en trygghet för alla inblandade under hela projektet.
+
+### Utveckling
+
+En kravställning som bygger på befintliga specifikationer gör att utvecklingen kan gå smidigare. Risken att något har missats minskar, och det finns ofta erfarenheter från andra utvecklare att luta sig mot. Det minskar risken för oväntade avbrott på grund av sådant som inte var tillräckligt definierat.
 
 ### Dokumentation
 
-System som förlitar sig på existerande specifikationer behöver mindre dokumentation då det redan är gjort till viss del. Alternativt, att skriva tydlig dokumentation, i nivå med hur en specifikation skulle skrivas innebär att man funderar en gång till kring de designval som gjorts. Att ägna tid på att förklara en omständlig design är plågsamt och innebär ofta att man väljer att istället göra om systemet så det blir lättare att förklara vilket nästan alltid innebär att det också blir både bättre och lättare att underhålla. 
+System som bygger på befintliga specifikationer behöver mindre egen dokumentation, eftersom en del redan finns. Att skriva tydlig dokumentation i nivå med en specifikation innebär dessutom att man tänker igenom sina designval en gång till. Är en design svår att förklara väljer man ofta att göra om den så att den blir enklare, och då blir den nästan alltid både bättre och lättare att underhålla.
 
 ### Utbildning
 
-För utvecklare som inte jobbat med ett system tidigare finns alltid initial inlärningsfas innan personen kan bli effektiv. Att investera en del av denna tid för att lära sig en specifikation är mer fördelaktigt ur både den enskilda personen såväl som arbetsgivarens perspektiv då den kunskapen kan appliceras i fler situationer. Detta är samma princip gäller som gäller på traditionella läroanstalter där man föredrar lära ut principerna för ordbehandling snarare än hur Microsoft Word fungerar då man vet att den kunskapen är mer flyktig.
+En utvecklare som är ny för ett system behöver alltid tid att lära sig det. Om en del av den tiden går till att lära sig en specifikation är det en bättre investering, både för personen och för arbetsgivaren, eftersom kunskapen kan användas i fler sammanhang. Det är samma princip som när man hellre lär ut principerna för ordbehandling än hur ett visst program fungerar.
 
 ### Systemintegration
 
-I den bästa av alla världar kan systemintegration genomföras på basis av att flera system redan implementerar samma specifikationer. Alternativt kan det finns tredjepartsbibliotek som kan göra partiella översättningar mellan informationsmodeller uttryckt i olika specifikationer.
+I bästa fall kan system integreras med varandra direkt, eftersom de redan implementerar samma specifikationer. Annars kan det finnas bibliotek från tredje part som översätter mellan informationsmodeller i olika specifikationer.

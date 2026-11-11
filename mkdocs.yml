@@ -67,9 +67,15 @@ nav:
         - 'Rekommenderade fält': dcat/docs/geodata/recommended.md
   - 'Specifikationer':
       - 'Översikt': specs/index.md
-      - 'Fördelar specifikationer': specifications/benefits.md
-      - 'Metadataspecifikation - svenska': https://docs.dataportal.se/prof/sv
-      - 'Metadataspecifikation - engelska': https://docs.dataportal.se/prof/en
+      - 'Vad är en specifikation?': specs/vad.md
+      - 'Varför specifikationer?': specs/varfor.md
+      - 'Nivå 1: Resursspecifikationer':
+          - 'Metadataspecifikation - svenska': https://docs.dataportal.se/prof/sv
+          - 'Metadataspecifikation - engelska': https://docs.dataportal.se/prof/en
+      - 'Nivå 2: Interoperabla specifikationer':
+          - 'Introduktion till INSPEC': specs/inspec.md
+          - 'Andra leveransformat': specs/format.md
+          - 'Formell specifikation (INSPEC)': https://w3id.org/inspec/specification
   - 'Datastrukturer': structs/index.md
   - 'Organisationer': orgs/index.md
   - 'Lämna metadata':
