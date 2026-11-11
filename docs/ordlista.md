@@ -38,7 +38,7 @@ Här förklaras de begrepp som används i dokumentationen och på Sveriges datap
 **Distribution** – en tillgänglig form av en [datamängd](#datamangd), till exempel en nedladdningsbar fil eller en åtkomst via en [datatjänst](#datatjanst). En datamängd kan ha flera distributioner, till exempel i olika format.
 {: #distribution }
 
-**editera.dataportal.se** – tjänsten du använder när du ska [redigera metadata](#redigera-metadata) utan att ha egna system för det. Här hanterar man en [delad katalog](#delad-katalog), [specifikationer](#specifikation) och [begrepp](#begrepp). Det som redigeras här skördas automatiskt till dataportalen. Läs mer under [Redigera metadata](editera/index.md).
+**editera.dataportal.se** – tjänsten du använder när du ska [redigera metadata](#redigera-metadata) utan att ha egna system för det. Här hanterar man en [delad katalog](#delad-katalog), [specifikationer](#specifikation) och [begrepp](#begrepp). Det som publiceras (görs synligt) här skördas automatiskt till dataportalen, utan att någon [skördningskälla](#skordningskalla) behöver registreras på [admin.dataportal.se](#admin). Läs mer under [Redigera metadata](editera/index.md).
 {: #editera }
 
 **Egenskap** – en uppgift som kan anges för en [klass](#klass), till exempel *födelsedatum* för en person.
@@ -56,7 +56,7 @@ Här förklaras de begrepp som används i dokumentationen och på Sveriges datap
 **Organisation** – en myndighet eller annan aktör som publicerar information på dataportalen. Organisationer loggar in på [admin.dataportal.se](#admin) och [editera.dataportal.se](#editera) med ett användarkonto. Läs mer om användarkonton på [admin.dataportal.se](registry/konto.md) och på [editera.dataportal.se](editera/konto.md).
 {: #organisation }
 
-**Redigera metadata** – att beskriva en organisations [metadata](#metadata) direkt på [editera.dataportal.se](#editera) i stället för i egna system. Det som redigeras där skördas automatiskt till dataportalen.
+**Redigera metadata** – att beskriva en organisations [metadata](#metadata) direkt på [editera.dataportal.se](#editera) i stället för i egna system. Det som publiceras (görs synligt) där skördas automatiskt till dataportalen.
 {: #redigera-metadata }
 
 **Sandbox** – en testmiljö där man kan pröva sig fram utan att det påverkar den riktiga dataportalen. Både [admin.dataportal.se](#admin) och [editera.dataportal.se](#editera) har en sandbox, på [sandbox.admin.dataportal.se](https://sandbox.admin.dataportal.se) respektive [sandbox.editera.dataportal.se](https://sandbox.editera.dataportal.se). Resultatet av skördningar i sandbox.admin.dataportal.se visas på [www-sandbox.dataportal.se](https://www-sandbox.dataportal.se).

@@ -31,7 +31,7 @@ När du ska redigera metadata utan att ha egna system för det använder du [edi
 
 Begrepp hanteras alltid tillsammans i terminologier som kan innehålla allt från ett fåtal till tusentals begrepp, ibland organiserade i djupa hierarkier. Terminologier kan också skördas in från andra källor än editera.dataportal.se, om de registreras som datamängder enligt metadataspecifikationen [DCAT-AP-SE](dcat/index.md).
 
-Allt som redigeras på editera.dataportal.se skördas automatiskt till dataportalen varje natt, tillsammans med det som skördas via admin.dataportal.se. Du behöver alltså inte själv lämna metadata för det du redigerar där.
+När du har publicerat (gjort synligt) något på editera.dataportal.se skördas det automatiskt till dataportalen varje natt, tillsammans med det som skördas via admin.dataportal.se. Du behöver alltså inte registrera någon skördningskälla på admin.dataportal.se för det du redigerar på editera.dataportal.se.
 
 Läs mer om hur du redigerar:
 

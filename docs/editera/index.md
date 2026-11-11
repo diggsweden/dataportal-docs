@@ -1,6 +1,6 @@
 # Redigera metadata
 
-När du ska redigera metadata utan att ha egna system för det använder du [editera.dataportal.se](https://editera.dataportal.se). Allt som redigeras där skördas automatiskt till Sveriges dataportal varje natt, så du behöver inte själv lämna metadata via admin.dataportal.se.
+När du ska redigera metadata utan att ha egna system för det använder du [editera.dataportal.se](https://editera.dataportal.se). När du har publicerat (gjort synligt) något där skördas det automatiskt till Sveriges dataportal varje natt. Du behöver alltså inte registrera någon skördningskälla på admin.dataportal.se.
 
 På editera.dataportal.se kan du hantera:
 
