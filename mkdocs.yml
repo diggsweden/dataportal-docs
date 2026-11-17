@@ -69,7 +69,7 @@ nav:
       - 'Översikt': specs/index.md
       - 'Vad är en specifikation?': specs/vad.md
       - 'Varför specifikationer?': specs/varfor.md
-      - 'Nivå 1: Resursspecifikationer':
+      - 'Nivå 1: Specifikationer':
           - 'Metadataspecifikation - svenska': https://docs.dataportal.se/prof/sv
           - 'Metadataspecifikation - engelska': https://docs.dataportal.se/prof/en
       - 'Nivå 2: Interoperabla specifikationer':

@@ -9,18 +9,18 @@ En specifikation är sällan bara ett dokument. Dataportalen förutsätter att m
 Följande gäller för alla specifikationer:
 
 1. **En specifikation har en beständig identifierare.** Identifieraren är en URI som gör det enkelt att peka ut specifikationen, till exempel från de [datamängder](../ordlista.md#datamangd) som följer den.
-2. **En specifikation beskrivs med metadata.** Specifikationer som beskrivs enligt en [metadataspecifikation](https://docs.dataportal.se/prof/sv) som bygger på applikationsprofilen [PROF](https://www.w3.org/TR/dx-prof/) från W3C.
+2. **En specifikation beskrivs med metadata.** Specifikationer beskrivs enligt en [metadataspecifikation](https://docs.dataportal.se/prof/sv) som bygger på applikationsprofilen [PROF](https://www.w3.org/TR/dx-prof/) från W3C.
 3. **En specifikation är ett paket av resurser.** Dataportalen behandlar en specifikation som ett paket av flera resurser snarare än ett enskilt dokument. När man säger att man följer en specifikation pekar man ut hela paketet.
 
 ## Två nivåer av specifikationer
 
 Sveriges dataportal hanterar [specifikationer](../ordlista.md#specifikation) på två nivåer. Skillnaden mellan nivåerna är hur mycket dataportalen förstår av specifikationens resurser.
 
-Börja gärna med att lägga upp din specifikation som en resursspecifikation. Det är en bra början som gör specifikationen synlig och lätt att hänvisa till. När du vill ta nästa steg – så att din data passar ihop med data från andra källor och kan förstås i ett större sammanhang – kan du göra specifikationen interoperabel.
+Börja gärna med att lägga upp din specifikation på nivå 1. Det är en bra början som gör specifikationen synlig och lätt att hänvisa till. När du vill ta nästa steg – så att din data passar ihop med data från andra källor och kan förstås i ett större sammanhang – kan du göra specifikationen interoperabel.
 
-![Två specifikationer sida vid sida. Till vänster en resursspecifikation på nivå 1 med URI, grundläggande metadata och ett paket av resurser (huvuddokument, schema och övrig resurs) som dataportalen inte förstår. Till höger en interoperabel specifikation på nivå 2 med URI, grundläggande och strukturell metadata enligt PROF-INSPEC och ett paket av resurser där dataportalen känner igen några enligt INSPEC: datavokabulär, terminologi, informationsmodell och diagram. En övrig resurs i paketet förstår dataportalen inte.](img/specifikationsnivaer.svg)
+![Två specifikationer sida vid sida. Till vänster en specifikation på nivå 1 med URI, grundläggande metadata och ett paket av resurser (huvuddokument, schema och övrig resurs) som dataportalen inte förstår. Till höger en interoperabel specifikation på nivå 2 med URI, grundläggande och strukturell metadata enligt PROF-INSPEC och ett paket av resurser där dataportalen känner igen några enligt INSPEC: datavokabulär, terminologi, informationsmodell och diagram. En övrig resurs i paketet förstår dataportalen inte.](img/specifikationsnivaer.svg)
 
-## Nivå 1: Resursspecifikationer
+## Nivå 1: Specifikationer
 
 På den första nivån förstår dataportalen inte specifikationens resurser. Det enda som är känt om dem är det som står i metadatan, det vill säga titel, beskrivning, roll och format. Dataportalen visar upp resurserna som länkar, men inget mer.
 
