@@ -11,4 +11,4 @@ Några saker man bör tänka på när man publicerar / har publicerat:
 3. Undvik i görligaste mån att ta bort begrepp, särskilt om du vet att andra börjat använda terminologin utanför den egna organisationen.
 4. Undvik att byta webbadress på terminologier och begrepp.
 
-!!! info (*) I dagsläget är en förenklad publiceringsprocess på plats, i en snar framtid kommer begreppen att först skördas till registrera innan de blir synliga. När den processen är på plats kommer det att ta ett dygn innan begreppen dyker upp på dataportalen.
+!!! info (*) I dagsläget är en förenklad publiceringsprocess på plats, i en snar framtid kommer begreppen att först skördas till admin.dataportal.se innan de blir synliga. När den processen är på plats kommer det att ta ett dygn innan begreppen dyker upp på dataportalen.

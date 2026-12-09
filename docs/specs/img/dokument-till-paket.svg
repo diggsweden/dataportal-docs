@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Från dokument till paket</title>
+  <desc id="d">Till vänster det man ofta tänker: ett omfattande dokument med webbsida, schema, bakgrund, mappningar och exempel utspridda runt omkring. Till höger det dataportalen ser: samma resurser samlade i ett paket med en URI, som ersätter en tidigare version med en egen URI.</desc>
+
+  <defs>
+    <marker id="pil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#5f6368"/>
+    </marker>
+  </defs>
+
+  <!-- Vänster: vad man ofta tänker -->
+  <text x="150" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#202124">Vad man ofta tänker</text>
+
+  <path d="M95 46 H177 L195 64 V274 H95 Z" fill="#ffffff" stroke="#5f6368" stroke-width="1.5"/>
+  <path d="M177 46 V64 H195" fill="none" stroke="#5f6368" stroke-width="1.5"/>
+  <text x="145" y="88" text-anchor="middle" font-size="13" font-weight="bold" fill="#202124">Dokument</text>
+  <text x="145" y="104" text-anchor="middle" font-size="11" fill="#5f6368">120 sidor</text>
+  <g stroke="#bdc1c6" stroke-width="2">
+    <line x1="107" y1="122" x2="183" y2="122"/>
+    <line x1="107" y1="134" x2="183" y2="134"/>
+    <line x1="107" y1="146" x2="170" y2="146"/>
+    <line x1="107" y1="158" x2="183" y2="158"/>
+    <line x1="107" y1="170" x2="160" y2="170"/>
+    <line x1="107" y1="202" x2="183" y2="202"/>
+    <line x1="107" y1="214" x2="176" y2="214"/>
+    <line x1="107" y1="226" x2="183" y2="226"/>
+    <line x1="107" y1="238" x2="150" y2="238"/>
+  </g>
+  <line x1="96" y1="186" x2="194" y2="186" stroke="#80868b" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="145" y="261" text-anchor="middle" font-size="16" font-weight="bold" fill="#5f6368">…</text>
+
+  <g font-size="12" fill="#5f6368" text-anchor="middle">
+    <rect x="8" y="62" width="80" height="26" rx="13" fill="#f8f9fa" stroke="#9aa0a6" stroke-dasharray="4 3"/>
+    <text x="48" y="79">Webbsida</text>
+    <rect x="8" y="140" width="80" height="26" rx="13" fill="#f8f9fa" stroke="#9aa0a6" stroke-dasharray="4 3"/>
+    <text x="48" y="157">Bakgrund</text>
+    <rect x="8" y="218" width="80" height="26" rx="13" fill="#f8f9fa" stroke="#9aa0a6" stroke-dasharray="4 3"/>
+    <text x="48" y="235">Exempel</text>
+    <rect x="204" y="96" width="80" height="26" rx="13" fill="#f8f9fa" stroke="#9aa0a6" stroke-dasharray="4 3"/>
+    <text x="244" y="113">Schema</text>
+    <rect x="204" y="184" width="90" height="26" rx="13" fill="#f8f9fa" stroke="#9aa0a6" stroke-dasharray="4 3"/>
+    <text x="249" y="201">Mappningar</text>
+  </g>
+
+  <text x="150" y="318" text-anchor="middle" font-size="13" fill="#3c4043">Ett dokument, resten ligger utspritt</text>
+
+  <!-- Pil -->
+  <line x1="318" y1="130" x2="402" y2="130" stroke="#5f6368" stroke-width="2" marker-end="url(#pil)"/>
+  <text x="360" y="120" text-anchor="middle" font-size="12" fill="#5f6368">samlas ihop</text>
+
+  <!-- Höger: vad dataportalen ser -->
+  <text x="585" y="24" text-anchor="middle" font-size="15" font-weight="bold" fill="#202124">Vad dataportalen ser</text>
+
+  <rect x="420" y="40" width="330" height="170" rx="8" fill="#ffffff" stroke="#1e6fb8" stroke-width="1.5"/>
+  <path d="M428 40 H742 A8 8 0 0 1 750 48 V70 H420 V48 A8 8 0 0 1 428 40 Z" fill="#dbe9f6"/>
+  <text x="585" y="60" text-anchor="middle" font-size="12" font-family="Roboto Mono, Consolas, monospace" fill="#202124">https://exempel.se/spec/v2</text>
+
+  <g font-size="12" fill="#202124" text-anchor="middle">
+    <rect x="436" y="84" width="146" height="30" rx="5" fill="#f1f6fb" stroke="#9fc0e0"/>
+    <text x="509" y="103">Huvuddokument</text>
+    <rect x="590" y="84" width="146" height="30" rx="5" fill="#f1f6fb" stroke="#9fc0e0"/>
+    <text x="663" y="103">Webbsida</text>
+    <rect x="436" y="122" width="146" height="30" rx="5" fill="#f1f6fb" stroke="#9fc0e0"/>
+    <text x="509" y="141">Schema</text>
+    <rect x="590" y="122" width="146" height="30" rx="5" fill="#f1f6fb" stroke="#9fc0e0"/>
+    <text x="663" y="141">Mappningar</text>
+    <rect x="436" y="160" width="146" height="30" rx="5" fill="#f1f6fb" stroke="#9fc0e0"/>
+    <text x="509" y="179">Bakgrund</text>
+    <rect x="590" y="160" width="146" height="30" rx="5" fill="#f1f6fb" stroke="#9fc0e0"/>
+    <text x="663" y="179">Exempel</text>
+  </g>
+
+  <line x1="585" y1="212" x2="585" y2="254" stroke="#5f6368" stroke-width="2" marker-end="url(#pil)"/>
+  <text x="595" y="238" font-size="12" fill="#5f6368">ersätter</text>
+
+  <rect x="485" y="258" width="200" height="30" rx="6" fill="#f8f9fa" stroke="#9aa0a6"/>
+  <text x="585" y="277" text-anchor="middle" font-size="11" font-family="Roboto Mono, Consolas, monospace" fill="#5f6368">https://exempel.se/spec/v1</text>
+
+  <text x="585" y="318" text-anchor="middle" font-size="13" fill="#3c4043">Ett paket med identifierare, sökbart och versionerat</text>
+</svg>

@@ -8,7 +8,7 @@
 
 ## Logga in
 
-Logga in genom att gå till inloggningssidan [https://editera.dataportal.se/signin](https://sandbox.editera.dataportal.se/signin) och fyll i din personliga e-postadress och lösenord som du skapat i samband med att du fått ett konto för att hantera din organisations delade metadatakatalog.
+Logga in genom att gå till inloggningssidan [https://editera.dataportal.se/signin](https://editera.dataportal.se/signin) och fyll i din personliga e-postadress och lösenord som du skapat i samband med att du fått ett konto för att hantera din organisations delade metadatakatalog.
 
 ![Skärmdump som visar en användare logga in på den delade katalogen](img/catalog_login.png)
 

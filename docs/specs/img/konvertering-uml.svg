@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Konvertering av UML</title>
+  <desc id="d">Till vänster specifikation A som den levereras, med en UML-modell som innehåller diagram och ontologi samt ett specifikationsdokument. Till höger samma specifikation efter konvertering vid skördning: nya resurser har lagts till, en datavokabulär i RDFS och en informationsmodell i SHACL. De nya resurserna pekar med dcterms:source tillbaka till UML-modellen som de är konverterade från.</desc>
+  <defs>
+    <marker id="pil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#5f6368"/>
+    </marker>
+  </defs>
+  <text x="170" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#5f6368">Levererad</text>
+  <text x="580" y="20" text-anchor="middle" font-size="14" font-weight="bold" fill="#5f6368">Efter konvertering</text>
+  <rect x="10" y="34" width="320" height="316" rx="8" fill="#ffffff" stroke="#1e6fb8" stroke-width="1.5"/>
+  <path d="M18 34 H322 A8 8 0 0 1 330 42 V70 H10 V42 A8 8 0 0 1 18 34 Z" fill="#dbe9f6"/>
+  <text x="170" y="58" text-anchor="middle" font-size="15" font-weight="bold" fill="#202124">Specifikation A</text>
+  <rect x="26" y="82" width="38" height="20" rx="4" fill="#1e6fb8"/>
+  <text x="45" y="96" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">URI</text>
+  <text x="74" y="97" font-size="12" font-family="Roboto Mono, Consolas, monospace" fill="#202124">https://exempel.se/spec/a</text>
+  <rect x="26" y="116" width="288" height="70" rx="5" fill="#f1f6fb" stroke="#9fc0e0"/>
+  <text x="40" y="136" font-size="13" font-weight="bold" fill="#202124">UML-modell</text>
+  <rect x="252" y="123" width="50" height="20" rx="4" fill="#ffffff" stroke="#bdc1c6"/>
+  <text x="277" y="137" text-anchor="middle" font-size="11" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" fill="#3c4043">UML</text>
+  <rect x="40" y="150" width="72" height="26" rx="4" fill="#ffffff" stroke="#bdc1c6"/>
+  <text x="76" y="167" text-anchor="middle" font-size="11" fill="#3c4043">Diagram</text>
+  <rect x="120" y="150" width="72" height="26" rx="4" fill="#ffffff" stroke="#bdc1c6"/>
+  <text x="156" y="167" text-anchor="middle" font-size="11" fill="#3c4043">Ontologi</text>
+  <rect x="26" y="196" width="288" height="36" rx="5" fill="#f1f3f4" stroke="#bdc1c6"/>
+  <text x="40" y="219" font-size="13" font-weight="bold" fill="#202124">Specifikationsdokument</text>
+  <line x1="340" y1="190" x2="400" y2="190" stroke="#5f6368" stroke-width="2" marker-end="url(#pil)"/>
+  <text x="370" y="180" text-anchor="middle" font-size="12" fill="#5f6368">konverteras</text>
+  <text x="370" y="207" text-anchor="middle" font-size="11" fill="#5f6368">vid skördning</text>
+  <rect x="410" y="34" width="340" height="316" rx="8" fill="#ffffff" stroke="#1e6fb8" stroke-width="1.5"/>
+  <path d="M418 34 H742 A8 8 0 0 1 750 42 V70 H410 V42 A8 8 0 0 1 418 34 Z" fill="#dbe9f6"/>
+  <text x="580" y="58" text-anchor="middle" font-size="15" font-weight="bold" fill="#202124">Specifikation A</text>
+  <rect x="426" y="82" width="38" height="20" rx="4" fill="#1e6fb8"/>
+  <text x="445" y="96" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">URI</text>
+  <text x="474" y="97" font-size="12" font-family="Roboto Mono, Consolas, monospace" fill="#202124">https://exempel.se/spec/a</text>
+  <rect x="426" y="116" width="264" height="70" rx="5" fill="#f1f6fb" stroke="#9fc0e0"/>
+  <text x="440" y="136" font-size="13" font-weight="bold" fill="#202124">UML-modell</text>
+  <rect x="628" y="123" width="50" height="20" rx="4" fill="#ffffff" stroke="#bdc1c6"/>
+  <text x="653" y="137" text-anchor="middle" font-size="11" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" fill="#3c4043">UML</text>
+  <rect x="440" y="150" width="72" height="26" rx="4" fill="#ffffff" stroke="#bdc1c6"/>
+  <text x="476" y="167" text-anchor="middle" font-size="11" fill="#3c4043">Diagram</text>
+  <rect x="520" y="150" width="72" height="26" rx="4" fill="#ffffff" stroke="#bdc1c6"/>
+  <text x="556" y="167" text-anchor="middle" font-size="11" fill="#3c4043">Ontologi</text>
+  <rect x="426" y="196" width="264" height="36" rx="5" fill="#f1f3f4" stroke="#bdc1c6"/>
+  <text x="440" y="219" font-size="13" font-weight="bold" fill="#202124">Specifikationsdokument</text>
+  <rect x="426" y="246" width="264" height="44" rx="5" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5"/>
+  <text x="440" y="264" font-size="13" font-weight="bold" fill="#202124">Datavokabulär</text>
+  <text x="440" y="280" font-size="11" fill="#3c4043">klasser och egenskaper</text>
+  <rect x="592" y="257" width="32" height="18" rx="9" fill="#2e7d32"/>
+  <text x="608" y="270" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">Ny</text>
+  <rect x="630" y="257" width="50" height="22" rx="4" fill="#ffffff" stroke="#bdc1c6"/>
+  <text x="655" y="272" text-anchor="middle" font-size="11" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" fill="#3c4043">RDFS</text>
+  <path d="M690 268 H704 V146 H694" fill="none" stroke="#5f6368" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#pil)"/>
+  <rect x="426" y="298" width="264" height="44" rx="5" fill="#fff3e0" stroke="#fb8c00" stroke-width="1.5"/>
+  <text x="440" y="316" font-size="13" font-weight="bold" fill="#202124">Informationsmodell</text>
+  <text x="440" y="332" font-size="11" fill="#3c4043">hur delarna hänger ihop</text>
+  <rect x="592" y="309" width="32" height="18" rx="9" fill="#2e7d32"/>
+  <text x="608" y="322" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">Ny</text>
+  <rect x="630" y="309" width="50" height="22" rx="4" fill="#ffffff" stroke="#bdc1c6"/>
+  <text x="655" y="324" text-anchor="middle" font-size="11" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" fill="#3c4043">SHACL</text>
+  <path d="M690 320 H716 V160 H694" fill="none" stroke="#5f6368" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#pil)"/>
+  <text x="736" y="240" text-anchor="middle" font-size="10" font-family="Roboto Mono, Consolas, monospace" fill="#5f6368" transform="rotate(-90 736 240)">dcterms:source</text>
+</svg>

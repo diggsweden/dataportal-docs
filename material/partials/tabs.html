@@ -6,6 +6,9 @@
   <div class="md-tabs__inner md-grid">
     <ul class="md-tabs__list">
       {% for nav_item in nav %}
+        {% if nav_item.title == config.extra.tabs_separator_before %}
+          <li class="md-tabs__separator" aria-hidden="true"></li>
+        {% endif %}
         {% include "partials/tabs-item.html" %}
       {% endfor %}
     </ul>

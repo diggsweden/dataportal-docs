@@ -16,7 +16,7 @@ Gå först till [https://editera.dataportal.se/workbench](https://editera.datapo
 
 ![Skärmdump av skapa projekt knappen](img/skapa-projekt.png)
 
-Klicka på knappen och ange projektets namn och även hur dess webbadress (URL) ska se ut. Det är också möjligt att ange en längre beskrivning av projektet, notera att denna information inte kommer visas på dataportal.se utan endast är till för administrativa syften på editera. Notera att det namn man anger på projektet kommer bli en del av specifikationens webbadress.
+Klicka på knappen och ange projektets namn och även hur dess webbadress (URL) ska se ut. Det är också möjligt att ange en längre beskrivning av projektet, notera att denna information inte kommer visas på dataportal.se utan endast är till för administrativa syften på editera.dataportal.se. Notera att det namn man anger på projektet kommer bli en del av specifikationens webbadress.
 
 ![Skärmdump av skapa projekt dialog](img/skapa-projekt-dialog.png)
 

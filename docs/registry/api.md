@@ -2,7 +2,7 @@
 
 All information om datamängder som syns på [dataportal.se](https://dataportal.se) finns tillgängliga via API:et på [admin.dataportal.se](https://admin.dataportal.se). Det innebär att om man har andra behov som inte täcks av vad som finns på dataportal.se eller api.dataportal.se så kan man ladda ner informationen och vidareutnyttja utifrån eget tycke.
 
-Admin.dataportal.se använder sig av [EntryScape Registry](https://entryscape.com/sv/produkter/registry/) och lagringslösningen [EntryStore](https://entrystore.org/) för att hantera metadata. Generell dokumentation om det underliggande API:et finner du här:
+Tjänsten på admin.dataportal.se använder sig av [EntryScape Registry](https://entryscape.com/sv/produkter/registry/) och lagringslösningen [EntryStore](https://entrystore.org/) för att hantera metadata. Generell dokumentation om det underliggande API:et finner du här:
 
 * Swagger för hela API:et [https://entrystore.org/api/](https://entrystore.org/api/)
 * Samt mer detaljerad information om hur sökning fungerar [https://entrystore.org/kb/search/](https://entrystore.org/kb/search/)
@@ -11,7 +11,7 @@ Utöver denna generella dokumentation följer nedan mer specifik och förenklad 
 
 ## Uppdateringsfrekvens
 
-Varje natt försöker registrera uppdatera infomrationen om datamängderna genom att skörda om från alla registrerade organisationer. Det innebär att informationen kan som mest vara 24 timmar gammal förutsatt att skördningen från källan fungerar som den ska.
+Varje natt försöker admin.dataportal.se uppdatera informationen om datamängderna genom att skörda om från alla registrerade organisationer. Det innebär att informationen kan som mest vara 24 timmar gammal förutsatt att skördningen från källan fungerar som den ska.
 
 ## Nattlig dump
 

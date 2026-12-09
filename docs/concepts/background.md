@@ -1,10 +1,10 @@
-# Bakgrund
+# Översikt begrepp och terminologier
 
-I denna dokumentation använder vi oss av följande definitioner för begrepp och terminologi:
+I [ordlistan](../ordlista.md) finns korta definitioner av [begrepp](../ordlista.md#begrepp) och [terminologi](../ordlista.md#terminologi). Här fördjupar vi dem.
 
-**Begrepp** - ett begrepp motsvarar något mer eller mindre abstrakt som vi eller maskiner kommunicerar kring. Ett begrepp bör ha en definition och en eller flera ord eller koder som används för att referera till det. T.ex. begreppet “Sambo” kan också refereras till som “Sammanboende” och eller kanske med en fyrsiffrig kod som används internt i olika system.
+**Begrepp** – ett begrepp motsvarar något mer eller mindre abstrakt som människor eller maskiner kommunicerar kring. Begreppet är inte detsamma som de ord som används för det. Det har en definition som förklarar vad det betyder, och en eller flera termer eller koder som används för att referera till det. Begreppet ”Sambo” kan till exempel också kallas ”Sammanboende”, eller refereras till med en fyrsiffrig kod som används internt i olika system. Ett begrepp ingår alltid i en terminologi.
 
-**Terminologi** - är en namngiven samling begrepp som har en gemensam tematik och förvaltas gemensamt. Snarlika och rena synonymer till terminologi inkluderar kodverk, taxonomier och vokabulärer.
+**Terminologi** – en terminologi är en namngiven samling begrepp som hör ihop genom en gemensam tematik och som förvaltas gemensamt. Den kan omfatta allt från ett fåtal till tusentals begrepp, ibland ordnade i hierarkier. Eftersom begreppen förvaltas tillsammans återanvänds de oftast genom att hela terminologin återanvänds. Snarlika benämningar är kodverk, kodlistor, klassifikationer och taxonomier. I datauttryck motsvarar en terminologi ofta en värdelista eller en klassificering. Ordet vokabulär används ibland också, men på dataportalen betyder [datavokabulär](../ordlista.md#datavokabular) något annat: en samling klasser och egenskaper.
 
 ## Behov av begrepp i allmänhet
 
@@ -29,6 +29,7 @@ När kommunikation behöver etableras mellan organisationer, må det vara system
 ## Behov av begrepp för publicering av data
 
 En enhetlig hantering för begreppsförvaltning i samband med publicering av data leder till flera positiva effekter:
+
 1. Tydlighet och enkelhet för den som ska vidareutnyttja data.
 2. Tydlighet för den som ska jobba med att publicera data.
 3. Ökad återanvändning av samma begrepp mellan olika datamängder leder till ökad interoperabilitet, dvs möjlighet att kombinera datamängder ökar.
@@ -37,12 +38,13 @@ En enhetlig hantering för begreppsförvaltning i samband med publicering av dat
 ## Huvudsakliga användningsområden vid publicering av data
 
 Det finns två huvudsakliga användningsområden för begrepp vid publicering av data:
+
 1. Uttrycka data
 2. Beskriva en datamängd
 
 ### Uttrycka data
 
-De flesta datamängder uttrycks med hjälp av datastrukturer som innehåller förbestämda koder. Vad dessa koder betyder kräver oftast förklaringar. Dessa förklaringar introducerar i praktiken olika begrepp som refereras via dessa koder. För små mängder koder väljer dataleverantörer ofta att beskriva dem i teknisk dokumentation som tillhandahålls i anslutning till datamängden. Det föredragna sättet är dock att erbjuda maskinläsbara format för begreppen separat snarare än att uttrycka begreppen i textuell form som en del av en större dokumentation. Goda exempel på terminologier som används av aktörer inom öppna data är SNI koder från SCB och AID koder från SKL.
+De flesta datamängder uttrycks med hjälp av datastrukturer som innehåller förbestämda koder. Vad dessa koder betyder kräver oftast förklaringar. Dessa förklaringar introducerar i praktiken olika begrepp som refereras via dessa koder. För små mängder koder väljer dataleverantörer ofta att beskriva dem i teknisk dokumentation som tillhandahålls i anslutning till datamängden. Det föredragna sättet är dock att erbjuda maskinläsbara format för begreppen separat snarare än att uttrycka begreppen i textuell form som en del av en större dokumentation. Goda exempel på terminologier som används av aktörer inom öppna data är SNI-koder från SCB (Statistikmyndigheten) och AID-koder från SKR (Sveriges Kommuner och Regioner).
 
 ### Beskriva en datamängd
 

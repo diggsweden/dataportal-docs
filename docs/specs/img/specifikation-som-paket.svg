@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Specifikationen som paket</title>
+  <desc id="d">Ett paket med en URI som innehåller resurser med olika syften. Till vänster resurser för människor: specifikationsdokument, diagram, bakgrund, vägledning och exempel. Till höger resurser för maskiner: datavokabulär, terminologi, applikationsprofil, schema och mappningar. Längst ner antyds att paketet kan innehålla fler resurser.</desc>
+
+  <!-- Paketet -->
+  <rect x="10" y="10" width="740" height="380" rx="8" fill="#ffffff" stroke="#1e6fb8" stroke-width="1.5"/>
+  <path d="M18 10 H742 A8 8 0 0 1 750 18 V50 H10 V18 A8 8 0 0 1 18 10 Z" fill="#dbe9f6"/>
+  <rect x="26" y="20" width="38" height="20" rx="4" fill="#1e6fb8"/>
+  <text x="45" y="34" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">URI</text>
+  <text x="74" y="35" font-size="12" font-family="Roboto Mono, Consolas, monospace" fill="#202124">https://exempel.se/spec/v2</text>
+  <text x="734" y="35" text-anchor="end" font-size="12" fill="#5f6368">Paket av resurser</text>
+
+  <!-- Kolumn: för människor -->
+  <g fill="#5f6368">
+    <circle cx="35" cy="72" r="5"/>
+    <path d="M26 87 A9 8 0 0 1 44 87 Z"/>
+  </g>
+  <text x="52" y="85" font-size="14" font-weight="bold" fill="#202124">För människor</text>
+
+  <g fill="#202124">
+    <rect x="26" y="98" width="344" height="40" rx="5" fill="#f1f3f4" stroke="#bdc1c6"/>
+    <text x="40" y="114" font-size="13" font-weight="bold">Specifikationsdokument</text>
+    <text x="40" y="130" font-size="11" fill="#3c4043">beskriver informationsmodellen i text och tabeller</text>
+
+    <rect x="26" y="144" width="344" height="40" rx="5" fill="#f1f3f4" stroke="#bdc1c6"/>
+    <text x="40" y="160" font-size="13" font-weight="bold">Diagram</text>
+    <text x="40" y="176" font-size="11" fill="#3c4043">ger en överblick av modellen</text>
+
+    <rect x="26" y="190" width="344" height="40" rx="5" fill="#f1f3f4" stroke="#bdc1c6"/>
+    <text x="40" y="206" font-size="13" font-weight="bold">Bakgrund</text>
+    <text x="40" y="222" font-size="11" fill="#3c4043">användningsfall, scenarier och motiveringar</text>
+
+    <rect x="26" y="236" width="344" height="40" rx="5" fill="#f1f3f4" stroke="#bdc1c6"/>
+    <text x="40" y="252" font-size="13" font-weight="bold">Vägledning</text>
+    <text x="40" y="268" font-size="11" fill="#3c4043">hjälper den som ska tillämpa specifikationen</text>
+
+    <rect x="26" y="282" width="344" height="40" rx="5" fill="#f1f3f4" stroke="#bdc1c6"/>
+    <text x="40" y="298" font-size="13" font-weight="bold">Exempel</text>
+    <text x="40" y="314" font-size="11" fill="#3c4043">visar hur data kan se ut</text>
+  </g>
+
+  <!-- Kolumn: för maskiner -->
+  <text x="390" y="85" font-size="14" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" fill="#1e6fb8">&lt;/&gt;</text>
+  <text x="422" y="85" font-size="14" font-weight="bold" fill="#202124">För maskiner</text>
+
+  <g fill="#202124">
+    <rect x="390" y="98" width="344" height="40" rx="5" fill="#f1f6fb" stroke="#9fc0e0"/>
+    <text x="404" y="114" font-size="13" font-weight="bold">Datavokabulär</text>
+    <text x="404" y="130" font-size="11" fill="#3c4043">definierar klasser och egenskaper</text>
+
+    <rect x="390" y="144" width="344" height="40" rx="5" fill="#f1f6fb" stroke="#9fc0e0"/>
+    <text x="404" y="160" font-size="13" font-weight="bold">Terminologi</text>
+    <text x="404" y="176" font-size="11" fill="#3c4043">begrepp och kodlistor</text>
+
+    <rect x="390" y="190" width="344" height="40" rx="5" fill="#f1f6fb" stroke="#9fc0e0"/>
+    <text x="404" y="206" font-size="13" font-weight="bold">Applikationsprofil</text>
+    <text x="404" y="222" font-size="11" fill="#3c4043">regler som data kan valideras mot</text>
+
+    <rect x="390" y="236" width="344" height="40" rx="5" fill="#f1f6fb" stroke="#9fc0e0"/>
+    <text x="404" y="252" font-size="13" font-weight="bold">Schema</text>
+    <text x="404" y="268" font-size="11" fill="#3c4043">struktur för ett visst format</text>
+
+    <rect x="390" y="282" width="344" height="40" rx="5" fill="#f1f6fb" stroke="#9fc0e0"/>
+    <text x="404" y="298" font-size="13" font-weight="bold">Mappningar</text>
+    <text x="404" y="314" font-size="11" fill="#3c4043">kopplingar till andra specifikationer</text>
+  </g>
+
+  <!-- Fler resurser -->
+  <g font-size="12" fill="#80868b" text-anchor="middle">
+    <rect x="206" y="340" width="160" height="30" rx="5" fill="#f8f9fa" stroke="#bdc1c6" stroke-dasharray="4 3"/>
+    <text x="286" y="359">Övrig resurs</text>
+    <rect x="394" y="340" width="160" height="30" rx="5" fill="#f8f9fa" stroke="#bdc1c6" stroke-dasharray="4 3"/>
+    <text x="474" y="359">…</text>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 # Redigera en specifikation
 
-På Editera uttrycks information om specifikationer med hjälp av egenskaper/fält i huvudsak från [profiles vocabulary](https://www.w3.org/TR/dx-prof/) med några extra egenskaper från [ADMS](https://www.w3.org/TR/vocab-adms/) och [DCAT](https://www.w3.org/TR/vocab-dcat-2/). 
+På editera.dataportal.se uttrycks information om specifikationer med hjälp av egenskaper/fält i huvudsak från [profiles vocabulary](https://www.w3.org/TR/dx-prof/) med några extra egenskaper från [ADMS](https://www.w3.org/TR/vocab-adms/) och [DCAT](https://www.w3.org/TR/vocab-dcat-2/). 
 
 Nedan listar vi de olika inmatningsfälten med kommentarer om hur man ska fylla i dem.
 

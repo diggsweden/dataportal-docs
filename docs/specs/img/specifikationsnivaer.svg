@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 444" width="760" height="444" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Specifikationer på två nivåer</title>
+  <desc id="d">Till vänster en specifikation på nivå 1 vars resurser dataportalen inte förstår. Till höger en interoperabel specifikation på nivå 2 där dataportalen känner igen en del av resurserna enligt INSPEC: datavokabulär, terminologi, informationsmodell och diagram. En övrig resurs förstår dataportalen inte.</desc>
+
+  <!-- Nivå 1 -->
+  <g>
+    <rect x="10" y="10" width="360" height="384" rx="8" fill="#ffffff" stroke="#9aa0a6" stroke-width="1.5"/>
+    <path d="M18 10 H362 A8 8 0 0 1 370 18 V54 H10 V18 A8 8 0 0 1 18 10 Z" fill="#e8eaed"/>
+    <text x="190" y="38" text-anchor="middle" font-size="16" font-weight="bold" fill="#202124">Nivå 1: Specifikation</text>
+
+    <rect x="26" y="68" width="38" height="20" rx="4" fill="#5f6368"/>
+    <text x="45" y="82" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">URI</text>
+    <text x="74" y="83" font-size="12" font-family="Roboto Mono, Consolas, monospace" fill="#202124">https://exempel.se/spec/a</text>
+    <rect x="26" y="96" width="38" height="20" rx="4" fill="#5f6368"/>
+    <text x="45" y="110" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">PROF</text>
+    <text x="74" y="111" font-size="12" fill="#202124">Grundläggande metadata</text>
+
+    <rect x="26" y="126" width="328" height="254" rx="6" fill="none" stroke="#9aa0a6" stroke-dasharray="5 4"/>
+    <text x="38" y="146" font-size="12" fill="#5f6368">Paket av resurser</text>
+
+    <g font-size="13" fill="#3c4043">
+      <rect x="42" y="158" width="296" height="62" rx="5" fill="#f1f3f4" stroke="#bdc1c6"/>
+      <text x="56" y="194">Huvuddokument</text>
+      <rect x="42" y="230" width="296" height="62" rx="5" fill="#f1f3f4" stroke="#bdc1c6"/>
+      <text x="56" y="266">Schema</text>
+      <rect x="42" y="302" width="296" height="62" rx="5" fill="#f1f3f4" stroke="#bdc1c6"/>
+      <text x="56" y="338">Övrig resurs</text>
+    </g>
+    <g font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">
+      <circle cx="314" cy="189" r="11" fill="#9aa0a6"/><text x="314" y="194">?</text>
+      <circle cx="314" cy="261" r="11" fill="#9aa0a6"/><text x="314" y="266">?</text>
+      <circle cx="314" cy="333" r="11" fill="#9aa0a6"/><text x="314" y="338">?</text>
+    </g>
+  </g>
+
+  <!-- Nivå 2 -->
+  <g>
+    <rect x="390" y="10" width="360" height="384" rx="8" fill="#ffffff" stroke="#1e6fb8" stroke-width="1.5"/>
+    <path d="M398 10 H742 A8 8 0 0 1 750 18 V54 H390 V18 A8 8 0 0 1 398 10 Z" fill="#dbe9f6"/>
+    <text x="570" y="38" text-anchor="middle" font-size="16" font-weight="bold" fill="#202124">Nivå 2: Interoperabel specifikation</text>
+
+    <rect x="406" y="68" width="84" height="20" rx="4" fill="#1e6fb8"/>
+    <text x="448" y="82" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">URI</text>
+    <text x="500" y="83" font-size="12" font-family="Roboto Mono, Consolas, monospace" fill="#202124">https://exempel.se/spec/b</text>
+    <rect x="406" y="96" width="84" height="20" rx="4" fill="#1e6fb8"/>
+    <text x="448" y="110" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">PROF-INSPEC</text>
+    <text x="500" y="111" font-size="12" fill="#202124">Grundläggande &amp; strukturell metadata</text>
+
+    <rect x="406" y="126" width="328" height="254" rx="6" fill="none" stroke="#1e6fb8" stroke-dasharray="5 4"/>
+    <text x="418" y="146" font-size="12" fill="#1e6fb8">Paket av resurser, några enligt INSPEC</text>
+
+    <g fill="#202124">
+      <rect x="422" y="156" width="296" height="40" rx="5" fill="#e3f2fd" stroke="#1e88e5"/>
+      <text x="436" y="172" font-size="13" font-weight="bold">Datavokabulär</text>
+      <text x="436" y="188" font-size="11" fill="#3c4043">introducerar klasser och egenskaper</text>
+
+      <rect x="422" y="200" width="296" height="40" rx="5" fill="#e8f5e9" stroke="#43a047"/>
+      <text x="436" y="216" font-size="13" font-weight="bold">Terminologi</text>
+      <text x="436" y="232" font-size="11" fill="#3c4043">introducerar begrepp och samlingar av begrepp</text>
+
+      <rect x="422" y="244" width="296" height="40" rx="5" fill="#fff3e0" stroke="#fb8c00"/>
+      <text x="436" y="260" font-size="13" font-weight="bold">Informationsmodell</text>
+      <text x="436" y="276" font-size="11" fill="#3c4043">applikationsprofil, hur delarna hänger ihop</text>
+
+      <rect x="422" y="288" width="296" height="40" rx="5" fill="#f3e5f5" stroke="#8e24aa"/>
+      <text x="436" y="304" font-size="13" font-weight="bold">Diagram</text>
+      <text x="436" y="320" font-size="11" fill="#3c4043">översiktlig bild av informationsmodellen</text>
+      <rect x="422" y="332" width="296" height="40" rx="5" fill="#f1f3f4" stroke="#bdc1c6"/>
+      <text x="436" y="357" font-size="13" fill="#3c4043">Övrig resurs</text>
+    </g>
+    <g font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">
+      <circle cx="696" cy="352" r="11" fill="#9aa0a6"/><text x="696" y="357" font-size="14">?</text>
+      <circle cx="696" cy="176" r="11" fill="#1e88e5"/><text x="696" y="181">✓</text>
+      <circle cx="696" cy="220" r="11" fill="#43a047"/><text x="696" y="225">✓</text>
+      <circle cx="696" cy="264" r="11" fill="#fb8c00"/><text x="696" y="269">✓</text>
+      <circle cx="696" cy="308" r="11" fill="#8e24aa"/><text x="696" y="313">✓</text>
+    </g>
+  </g>
+
+  <!-- Bildtexter -->
+  <g font-size="13" fill="#3c4043" text-anchor="middle">
+    <text x="190" y="418">Dataportalen kan lista specifikationen,</text>
+    <text x="190" y="436">men förstår inte dess resurser</text>
+    <text x="570" y="418">Dataportalen känner igen INSPEC-resurserna</text>
+    <text x="570" y="436">och kan koppla samman dem</text>
+  </g>
+</svg>

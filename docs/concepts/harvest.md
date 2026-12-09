@@ -1,23 +1,31 @@
 # Skörda terminologier
 
-Det finns två alternativ för att få terminologier och begrepp synliga på dataportal.se:
+För att en terminologi, med dess begrepp, ska skördas och därmed bli sökbar och tillgänglig på dataportalen pekar man ut den från en [interoperabel specifikation](../specs/inspec.md). Terminologin hämtas sedan in när specifikationen [skördas](../specs/skordning.md).
 
-1. Genom att de skapas, hanteras och sedemera publiceras på editera.datportal.se.
-2. Genom att de skördas in som en datamängd.
+Själva terminologin kan uttryckas i [SKOS](skos.md) i ett eget system, eller hanteras på editera.dataportal.se, se [Komma igång med begrepp](start.md). I båda fallen behöver den pekas ut från en interoperabel specifikation för att skördas.
 
-Vi har redan beskrivit alternativ 1.
+## Peka ut terminologin från en specifikation
 
+Terminologin läggs till som en av specifikationens resurser. Resursen markeras som en terminologi genom att den med `dcterms:conformsTo` anger att den uppfyller `inspec:SKOS`. I resursen behöver man dessutom ange:
 
-## Skörda in terminologier som datamängder
+1. **Var terminologin ska hämtas ifrån**, med `prof:hasArtifact`. Det är adressen till själva filen.
+2. **Vilket format källan har**, med `dcterms:format`, till exempel Turtle eller RDF/XML.
+3. **Terminologins officiella URI**, med `dcterms:subject`. Det är URI:n för terminologins `skos:ConceptScheme`, den som alla begrepp pekar på med `skos:inScheme`, se [Uttrycka begrepp i SKOS](skos.md#terminologi-och-begrepp).
 
-!!! info I dagsläget är inte denna skördningsprocess fullt implementerad, nedan beskrivs hur det kommer fungera när fullt stöd är på plats.
+```turtle
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prof:    <http://www.w3.org/ns/dx/prof/> .
+@prefix inspec:  <https://w3id.org/inspec/datavoc/> .
 
-Terminologier kan skördas in från andra källor om de är beskrivna enligt SKOS. Följande bör vara uppfyllt för att skördningen ska fungera:
+<https://exempel.se/spec/fordon> a prof:Profile ;
+    prof:hasResource <https://exempel.se/spec/fordon/skos> .
 
-1. SKOS filen måste vara publikt tillgänglig över http eller https.
-2. Den måste vara uttryckt i RDF/XML.
-3. I filen måste det finnas precis en terminologi (ett skos:ConceptScheme).
-4. Terminologin måste peka ut en utgivare (dcterms:publisher till en foaf:Agent) som redan finns på registrera.
-5. Terminologin måste beskrivas som en datamängd i utgivarens datakatalog.
-6. Webbadressen till terminologin måste anges från en distributionen på datamängden (via dcat:downloadURL).
-7. Datamängden måste markera att det är en terminologi genom att peka ut SKOS specifikationens webbadress på dataportal.se.
+<https://exempel.se/spec/fordon/skos> a prof:ResourceDescriptor ;
+    dcterms:title      "Terminologi för fordonstyper"@sv ;
+    dcterms:conformsTo inspec:SKOS ;
+    prof:hasArtifact   <https://exempel.se/begrepp/fordon.ttl> ;
+    dcterms:format     <http://publications.europa.eu/resource/authority/file-type/RDF_TURTLE> ;
+    dcterms:subject    <https://exempel.se/begrepp/fordon> .
+```
+
+Hur en terminologi introduceras i en specifikation och återanvänds i andra beskrivs under [Specifikationer som byggstenar](../specs/relationer.md#introducera-och-ateranvanda).

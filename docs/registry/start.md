@@ -1,6 +1,6 @@
-# Komma igång med Registrera
+# Komma igång med admin.dataportal.se
 
-[Admin.dataportal.se](https://admin.dataportal.se) är en webbplats som kompletterar portalen [dataportal.se](https://dataportal.se). Här kan men se status över vilka organisationer som publicerar sina data redan idag samt få för hur man publicerar själv.
+Webbplatsen [admin.dataportal.se](https://admin.dataportal.se) är en webbplats som kompletterar portalen [dataportal.se](https://dataportal.se). Här kan man se status över vilka organisationer som publicerar sina data redan idag samt få för hur man publicerar själv.
 
 Här kan du:
 
@@ -16,7 +16,7 @@ Om du går till [Statusrapport](https://admin.dataportal.se/status/overview) så
 
 För att se status för en enskild organisation i offentlig sektor går du in på [Statusrapport / Offentlig sektor](https://admin.dataportal.se/status/public) och söker på organisationsnamnet. Notera att du kan klicka på varje sökträff för att få mer information.
 
-[Admin.dataportal.se](https://admin.dataportal.se) kan även samla in information om öppna data i organisationer som inte tillhör offentlig sektor exempelvis privata företag, stiftelser och andra icke-vinstdrivande organisationer. För att se status för dessa organisationer går du in på [Statusrapport / Privat sektor](https://admin.dataportal.se/status/other) och söker efter namnet, även här kan du se mer detaljer om du klickar på varje organisation.
+Även information om öppna data i organisationer som inte tillhör offentlig sektor, exempelvis privata företag, stiftelser och andra icke-vinstdrivande organisationer, kan samlas in via [admin.dataportal.se](https://admin.dataportal.se). För att se status för dessa organisationer går du in på [Statusrapport / Privat sektor](https://admin.dataportal.se/status/other) och söker efter namnet, även här kan du se mer detaljer om du klickar på varje organisation.
 
 Alla organisationer och datamängder som hittas av [admin.dataportal.se](https://admin.dataportal.se) kan man se under [Sök](https://admin.dataportal.se/search).
 
