@@ -4,7 +4,7 @@ När du ska redigera metadata utan att ha egna system för det använder du [edi
 
 På editera.dataportal.se kan du hantera:
 
-- **[Delad katalog](../catalog/index.md)** – en [datakatalog](../ordlista.md#datakatalog) med beskrivningar av organisationens datamängder, dataserier och datatjänster.
+- **[Delad katalog](../catalog/index.md)** – en [datakatalog](../ordlista.md#datakatalog) med beskrivningar av organisationens datamängder, datamängdsserier och datatjänster.
 - **[Specifikationer](../specifications/start.md)** – beskrivningar av specifikationer, med dokument som antingen laddas upp eller länkas till.
 - **[Begrepp](../concepts/index.md)** – begrepp som hanteras tillsammans i [terminologier](../ordlista.md#terminologi).
 

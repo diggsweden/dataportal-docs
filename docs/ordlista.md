@@ -8,7 +8,7 @@ Här förklaras de begrepp som används i dokumentationen och på Sveriges datap
 **Begrepp** – något som människor eller maskiner kommunicerar kring, med en definition av vad det betyder och en eller flera termer eller koder som används för att referera till det. Begrepp ingår alltid i en [terminologi](#terminologi). Läs mer i [Översikt begrepp och terminologier](concepts/background.md).
 {: #begrepp }
 
-**Datakatalog** – en organisations samling av beskrivningar av [datamängder](#datamangd), [dataserier](#dataserie) och [datatjänster](#datatjanst). En datakatalog kan hanteras i organisationens eget system eller som en [delad katalog](#delad-katalog) på editera.dataportal.se.
+**Datakatalog** – en organisations samling av beskrivningar av [datamängder](#datamangd), [datamängdsserier](#datamangdsserie) och [datatjänster](#datatjanst). En datakatalog kan hanteras i organisationens eget system eller som en [delad katalog](#delad-katalog) på editera.dataportal.se.
 {: #datakatalog }
 
 **Datamängd** – en samling data som publiceras och beskrivs som en helhet, till exempel ett register eller en statistiktabell.
@@ -17,8 +17,8 @@ Här förklaras de begrepp som används i dokumentationen och på Sveriges datap
 **Dataportalen** – [Sveriges dataportal](https://dataportal.se), där man söker efter data och API:er, specifikationer, datastrukturer och organisationer. Informationen samlas in från många olika källor genom [skördning](#skordning).
 {: #dataportalen }
 
-**Dataserie** – en grupp [datamängder](#datamangd) som hör ihop, till exempel samma statistik publicerad år för år.
-{: #dataserie }
+**Datamängdsserie** – en grupp [datamängder](#datamangd) som hör ihop, till exempel samma statistik publicerad år för år.
+{: #datamangdsserie }
 
 **Datastrukturer** – samlingsnamn på dataportalen för [begrepp](#begrepp), [klasser](#klass) och [egenskaper](#egenskap), samt de [datavokabulärer](#datavokabular) och [terminologier](#terminologi) som binder samman dem. De beskriver vad data betyder och hur den är uppbyggd, och är återanvändbara byggstenar i olika [specifikationer](#specifikation). Klasser och egenskaper återanvänds var för sig, medan begrepp oftast återanvänds som hela terminologier. Läs mer under [Datastrukturer](structs/index.md).
 {: #datastrukturer }

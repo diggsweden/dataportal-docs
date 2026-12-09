@@ -2,11 +2,14 @@
 
 Varje [organisation](../ordlista.md#organisation) som publicerar information på Sveriges dataportal har en egen sida där. På organisationens sida samlas allt som organisationen ansvarar för att publicera. Alla organisationer finns samlade på [dataportal.se/organisations](https://www.dataportal.se/organisations).
 
+![Ovanför organisationen en datakatalog, en datamängd, en datamängdsserie och en datatjänst, under den en specifikation, en terminologi och en datavokabulär. Alla pekar ut samma organisation med egenskapen dcterms:publisher. Organisationen är en foaf:Agent med identifieraren http://dataportal.se/organisation/SE2021006883, Myndigheten för digital förvaltning.](img/utgivare.svg)
+
 En och samma organisation kan ansvara för att publicera:
 
+- [datakataloger](../ordlista.md#datakatalog),
 - [datamängder](../ordlista.md#datamangd),
+- [datamängdsserier](../ordlista.md#datamangdsserie),
 - [datatjänster](../ordlista.md#datatjanst),
-- [dataserier](../ordlista.md#dataserie),
 - [specifikationer](../ordlista.md#specifikation),
 - [terminologier](../ordlista.md#terminologi),
 - [datavokabulärer](../ordlista.md#datavokabular).

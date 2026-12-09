@@ -43,7 +43,7 @@ För att säkerställa att den metadata som tillgängliggörs från din organisa
 
 Ange en och samma identifierare för er organisation som utgivare, byggd på ert organisationsnummer. För Myndigheten för digital förvaltning (Digg) är det `http://dataportal.se/organisation/SE2021006883`. Hur identifieraren byggs upp beskrivs under [Identifierare för organisationer](orgs/identifierare.md).
 
-Använd identifieraren oavsett om ni delar med er av datamängder, dataserier, specifikationer eller terminologier. Om ni redan gör det och det ändå finns dubbletter kan en annan aktör använda en felaktig identifierare för er organisation. Läs mer under [Ange utgivare](orgs/utgivare.md#om-organisationen-anda-visas-flera-ganger).
+Använd identifieraren oavsett om ni delar med er av datamängder, datamängdsserier, specifikationer eller terminologier. Om ni redan gör det och det ändå finns dubbletter kan en annan aktör använda en felaktig identifierare för er organisation. Läs mer under [Ange utgivare](orgs/utgivare.md#om-organisationen-anda-visas-flera-ganger).
 
 ### När det finns behov av att använda flera utgivare för samma organisation
 

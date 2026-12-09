@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Organisationen som utgivare</title>
+  <desc id="d">Ovanför organisationen en datakatalog, en datamängd, en datamängdsserie och en datatjänst, under den en specifikation, en terminologi och en datavokabulär. Alla pekar ut samma organisation med egenskapen dcterms:publisher. Organisationen är en foaf:Agent med identifieraren http://dataportal.se/organisation/SE2021006883.</desc>
+  <defs>
+    <marker id="pil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5f6368"/>
+    </marker>
+  </defs>
+
+  <!-- Ovanför: datakatalog och det den beskriver -->
+  <g font-size="13" font-weight="bold" fill="#202124" text-anchor="middle">
+    <rect x="76" y="16" width="140" height="52" rx="6" fill="#e0f2f1" stroke="#00897b"/>
+    <text x="146" y="47">Datakatalog</text>
+    <rect x="232" y="16" width="140" height="52" rx="6" fill="#fce4ec" stroke="#d81b60"/>
+    <text x="302" y="47">Datamängd</text>
+    <rect x="388" y="16" width="140" height="52" rx="6" fill="#f3e5f5" stroke="#8e24aa"/>
+    <text x="458" y="47">Datamängdsserie</text>
+    <rect x="544" y="16" width="140" height="52" rx="6" fill="#f9fbe7" stroke="#9e9d24"/>
+    <text x="614" y="47">Datatjänst</text>
+  </g>
+
+  <!-- Under: specifikation och datastrukturer -->
+  <g font-size="13" font-weight="bold" fill="#202124" text-anchor="middle">
+    <rect x="154" y="362" width="140" height="52" rx="6" fill="#dbe9f6" stroke="#1e6fb8"/>
+    <text x="224" y="393">Specifikation</text>
+    <rect x="310" y="362" width="140" height="52" rx="6" fill="#e8f5e9" stroke="#43a047"/>
+    <text x="380" y="393">Terminologi</text>
+    <rect x="466" y="362" width="140" height="52" rx="6" fill="#e3f2fd" stroke="#1e88e5"/>
+    <text x="536" y="393">Datavokabulär</text>
+  </g>
+
+  <!-- Pilar -->
+  <g stroke="#5f6368" stroke-width="1.5" fill="none" marker-end="url(#pil)">
+    <path d="M146 68 L320 186"/>
+    <path d="M302 68 L360 186"/>
+    <path d="M458 68 L400 186"/>
+    <path d="M614 68 L440 186"/>
+    <path d="M224 362 L330 278"/>
+    <path d="M380 362 L380 278"/>
+    <path d="M536 362 L430 278"/>
+  </g>
+
+  <!-- Etiketter -->
+  <g font-size="11" font-family="Roboto Mono, Consolas, monospace" fill="#202124" text-anchor="middle">
+    <rect x="137" y="95" width="122" height="16" rx="3" fill="#ffffff"/>
+    <text x="198" y="107">dcterms:publisher</text>
+    <rect x="380" y="95" width="122" height="16" rx="3" fill="#ffffff"/>
+    <text x="441" y="107">dcterms:publisher</text>
+    <rect x="279" y="137" width="122" height="16" rx="3" fill="#ffffff"/>
+    <text x="340" y="149">dcterms:publisher</text>
+    <rect x="440" y="137" width="122" height="16" rx="3" fill="#ffffff"/>
+    <text x="501" y="149">dcterms:publisher</text>
+    <rect x="227" y="304" width="122" height="16" rx="3" fill="#ffffff"/>
+    <text x="288" y="316">dcterms:publisher</text>
+    <rect x="411" y="304" width="122" height="16" rx="3" fill="#ffffff"/>
+    <text x="472" y="316">dcterms:publisher</text>
+    <rect x="319" y="331" width="122" height="16" rx="3" fill="#ffffff"/>
+    <text x="380" y="343">dcterms:publisher</text>
+  </g>
+
+  <!-- Organisationen -->
+  <rect x="150" y="190" width="460" height="84" rx="8" fill="#fff3e0" stroke="#fb8c00" stroke-width="1.5"/>
+  <text x="380" y="216" text-anchor="middle" font-size="15" font-weight="bold" fill="#202124">Organisation</text>
+  <rect x="172" y="230" width="76" height="20" rx="4" fill="#e67c00"/>
+  <text x="210" y="244" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">foaf:Agent</text>
+  <text x="260" y="245" font-size="11.5" font-family="Roboto Mono, Consolas, monospace" fill="#202124">http://dataportal.se/organisation/SE2021006883</text>
+  <text x="380" y="266" text-anchor="middle" font-size="12" fill="#3c4043">Myndigheten för digital förvaltning</text>
+</svg>

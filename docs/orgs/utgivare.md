@@ -21,7 +21,7 @@ Vilka uppgifter som krävs för en utgivare framgår av respektive metadataspeci
 
 ## Använd samma utgivare överallt
 
-Ange samma utgivare, med samma identifierare, i allt organisationen publicerar. Det gäller både datamängder, dataserier, specifikationer och terminologier, och oavsett om de skördas från en egen skördningskälla eller publiceras på [editera.dataportal.se](../editera/index.md).
+Ange samma utgivare, med samma identifierare, i allt organisationen publicerar. Det gäller både datamängder, datamängdsserier, specifikationer och terminologier, och oavsett om de skördas från en egen skördningskälla eller publiceras på [editera.dataportal.se](../editera/index.md).
 
 Ta hjälp av er IT-avdelning om ni har en egen plattform, eller av er leverantör om er katalog är upphandlad.
 

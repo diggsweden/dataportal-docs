@@ -25,7 +25,7 @@ Läs mer om:
 
 När du ska redigera metadata utan att ha egna system för det använder du [editera.dataportal.se](https://editera.dataportal.se/). Där kan du hantera:
 
-- en delad katalog med datamängder, dataserier och datatjänster,
+- en delad katalog med datamängder, datamängdsserier och datatjänster,
 - specifikationer,
 - begrepp.
 
