@@ -53,7 +53,7 @@ Här förklaras de begrepp som används i dokumentationen och på Sveriges datap
 **Metadata** – beskrivningar av data, till exempel titel, beskrivning, utgivare och licens. Det är metadata, inte själva datan, som samlas in till dataportalen.
 {: #metadata }
 
-**Organisation** – en myndighet eller annan aktör som publicerar information på dataportalen. Organisationer loggar in på [admin.dataportal.se](#admin) och [editera.dataportal.se](#editera) med ett användarkonto. Läs mer om användarkonton på [admin.dataportal.se](registry/konto.md) och på [editera.dataportal.se](editera/konto.md).
+**Organisation** – en myndighet eller annan aktör som publicerar information på dataportalen. Organisationer loggar in på [admin.dataportal.se](#admin) och [editera.dataportal.se](#editera) med ett användarkonto. Läs mer om användarkonton på [admin.dataportal.se](registry/konto.md) och på [editera.dataportal.se](editera/konto.md). Hur en organisation identifieras och anges som utgivare beskrivs under [Organisationer](orgs/index.md).
 {: #organisation }
 
 **Redigera metadata** – att beskriva en organisations [metadata](#metadata) direkt på [editera.dataportal.se](#editera) i stället för i egna system. Det som publiceras (görs synligt) där skördas automatiskt till dataportalen.

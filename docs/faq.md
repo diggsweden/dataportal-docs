@@ -41,19 +41,13 @@ För att säkerställa att den metadata som tillgängliggörs från din organisa
 
 ### Gör så här för att undvika dubbletter
 
-För att undvika dubbletter när ni publicerar metadata behöver ni konsekvent ange en och samma unika identifierare enligt följande format: http://dataportal.se/organisation/SE där organisationsnumret motsvarar det som finns i SCB:s och Bolagsverkets register. 
+Ange en och samma identifierare för er organisation som utgivare, byggd på ert organisationsnummer. För Myndigheten för digital förvaltning (Digg) är det `http://dataportal.se/organisation/SE2021006883`. Hur identifieraren byggs upp beskrivs under [Identifierare för organisationer](orgs/identifierare.md).
 
-Exempel: För Myndigheten för digital förvaltning (Digg) ser organisationsidentifieraren ut som följer: [https://dataportal.se/organisation/SE2021006883](https://dataportal.se/organisation/SE2021006883).
-
-Ange sedan er organisations unika organisationsidentifierare som utgivare, oavsett om ni delar med er av datamängder, datamängdsserier, specifikationer eller begreppsterminologier. Ta hjälp av er IT-avdelning om ni har en egen plattform eller er leverantör om ni upphandlat eller utvecklat en egen katalog. 
-
-Om ni konsekvent använder en och samma utgivare och det fortfarande finns dubbletter kan det vara så att en annan utgivare använder en felaktig identifierare för er organisation. Om så är fallet behöver ni kontakta aktuell aktör och be dem använda samma organisationsidentifierare. 
-
-Mer information om hur du anger identifierare för utgivare finns att läsa på [Skördningsspecifikation \- Dokumentation \- Utgivande organisation](https://docs.dataportal.se/dcat/docs/harvesting/#utgivande-organisation).
+Använd identifieraren oavsett om ni delar med er av datamängder, dataserier, specifikationer eller terminologier. Om ni redan gör det och det ändå finns dubbletter kan en annan aktör använda en felaktig identifierare för er organisation. Läs mer under [Ange utgivare](orgs/utgivare.md#om-organisationen-anda-visas-flera-ganger).
 
 ### När det finns behov av att använda flera utgivare för samma organisation
 
-Om du och din organisation har behov av att informera om att en specifik avdelning eller förvaltning delar med sig av datamängder finns det andra fält för att informera om det än fältet Utgivande organisation. Läs mer på [DCAT-AP-SE version 3.0.1 - Andra aktörsroller](https://docs.dataportal.se/dcat/sv/#dcat_Dataset-dcterms_creator).
+Om ni vill visa att en viss avdelning eller förvaltning står bakom en datamängd finns det andra fält för det än utgivaren. Läs mer under [Ange utgivare](orgs/utgivare.md#undvik-flera-utgivare-for-samma-organisation).
 
 Det här löstes i samband med nyheten på [dataportal.se](https://www.dataportal.se/nyheter/dataproducenter-kan-behova-se-over-sin-metadata-for-organisationssidorna).
 

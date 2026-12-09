@@ -77,7 +77,10 @@ nav:
           - 'Andra leveransformat': specs/format.md
           - 'Formell specifikation (INSPEC)': https://w3id.org/inspec/specification
   - 'Datastrukturer': structs/index.md
-  - 'Organisationer': orgs/index.md
+  - 'Organisationer':
+      - 'Översikt': orgs/index.md
+      - 'Identifierare för organisationer': orgs/identifierare.md
+      - 'Ange utgivare': orgs/utgivare.md
   - 'Lämna metadata':
       - 'Översikt': registry/index.md
       - 'Användarkonto': registry/konto.md
