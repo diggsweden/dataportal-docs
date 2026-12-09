@@ -15,5 +15,3 @@ För den nyfikne finns en fördjupande text att läsa om [att publicera metadata
 4. [Jobba med datatjänster](dataservices.md)
 5. [Redigera kontakter](contacts.md)
 6. [Länka och koppla entiteter till dokument](documents.md)
-
-<img src="img/eu.png" alt="Finansieras av EU" style="float:right;height:75px;">
