@@ -72,15 +72,10 @@ nav:
       - 'Identifierare och metadata': specs/metadata.md
       - 'Specifikationens delar': specs/delar.md
       - 'Specifikationens relationer': specs/relationer.md
+      - 'Interoperabla specifikationer': specs/inspec.md
+      - 'Skördning av specifikationer': specs/skordning.md
+      - 'Metadataspecifikationer': specs/metadataspecifikationer.md
       - 'Nyttan med specifikationer': specs/nytta.md
-      - 'Skördning': specs/skordning.md
-      - 'Nivå 1: Specifikationer':
-          - 'Metadataspecifikation - svenska': https://docs.dataportal.se/prof/sv
-          - 'Metadataspecifikation - engelska': https://docs.dataportal.se/prof/en
-      - 'Nivå 2: Interoperabla specifikationer':
-          - 'Introduktion till INSPEC': specs/inspec.md
-          - 'Andra leveransformat': specs/format.md
-          - 'Formell specifikation (INSPEC)': https://w3id.org/inspec/specification
   - 'Datastrukturer':
       - 'Översikt': structs/index.md
       - 'Datavokabulärer':

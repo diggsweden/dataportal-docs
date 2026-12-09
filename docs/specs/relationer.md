@@ -26,7 +26,7 @@ Hittills har specifikationens delar beskrivits som resurser av olika slag: dokum
 
 Därför är det möjligt att beskriva datavokabulärer och terminologier som egna specifikationer, så kallade [interoperabla basspecifikationer](../ordlista.md#interoperabel-basspecifikation). En basspecifikation är ett eget paket där datavokabulären eller terminologin kan kompletteras med beskrivande dokument, mappningar och andra resurser. Andra specifikationer kan sedan peka ut basspecifikationen som en av sina resurser, på samma sätt som de pekar ut ett schema eller ett dokument.
 
-Det är bara basspecifikationer som får användas som byggstenar på det sättet. En basspecifikation säger inte ensam hur klasser, egenskaper och begrepp ska kombineras för att beskriva ett visst slags data. Det gör i stället en [interoperabel profilspecifikation](../ordlista.md#interoperabel-profilspecifikation), som väljer ut delar från en eller flera basspecifikationer och anger hur de ska användas tillsammans. En datamängd anger därför oftast att den följer en profilspecifikation. Uppdelningen beskrivs närmare i [Introduktion till INSPEC](inspec.md).
+Det är bara basspecifikationer som får användas som byggstenar på det sättet. En basspecifikation säger inte ensam hur klasser, egenskaper och begrepp ska kombineras för att beskriva ett visst slags data. Det gör i stället en [interoperabel profilspecifikation](../ordlista.md#interoperabel-profilspecifikation), som väljer ut delar från en eller flera basspecifikationer och anger hur de ska användas tillsammans. En datamängd anger därför oftast att den följer en profilspecifikation. Uppdelningen beskrivs närmare i [Interoperabla specifikationer](inspec.md).
 
 ![En interoperabel profilspecifikation med fyra resurser: en informationsmodell i SHACL, ett diagram i SVG, en datavokabulär och en terminologi. Datavokabulären och terminologin pekar vidare till var sin interoperabel basspecifikation där de är introducerade, tillsammans med egna resurser som ett beskrivande dokument och mappningar.](img/profil-och-bas.svg)
 
@@ -40,11 +40,11 @@ Om flera specifikationer ändå introducerar samma datavokabulär eller terminol
 
 ### Var en datavokabulär eller terminologi introduceras
 
-Vilken sorts interoperabel specifikation som bör introducera en datavokabulär eller terminologi beror på hur självständig den är. Skillnaden mellan de två sorterna beskrivs kort i [Introduktion till INSPEC](inspec.md#tva-slag-av-specifikationer).
+Vilken sorts interoperabel specifikation som bör introducera en datavokabulär eller terminologi beror på hur självständig den är. Skillnaden mellan de två sorterna beskrivs kort i [Interoperabla specifikationer](inspec.md#tva-slag-av-specifikationer).
 
 * **En egen basspecifikation.** Om datavokabulären eller terminologin är lämplig att återanvända i olika sammanhang bör den introduceras i en egen [interoperabel basspecifikation](../ordlista.md#interoperabel-basspecifikation), med den som enda syfte. Basspecifikationen kan också innehålla andra resurser som handlar om den, till exempel vägledningar, bakgrund eller ett specifikationsdokument i form av en landningssida.
 * **En del av en profilspecifikation.** Ibland är datavokabulären eller terminologin inte framtagen lika självständigt, utan är en detalj i en större specifikation och behöver ingen egen specifikation. Då introduceras den i stället i en [interoperabel profilspecifikation](../ordlista.md#interoperabel-profilspecifikation), som en resurs bland andra.
 
-## Specifikationspaket
+## Samlingsspecifikationer
 
 *Text kommer.*

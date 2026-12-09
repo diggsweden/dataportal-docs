@@ -30,4 +30,4 @@ På den första nivån förstår dataportalen inte specifikationens resurser. De
 
 På den andra nivån består specifikationerna av delar som dataportalen känner igen och kan koppla samman: datavokabulärer, terminologier, informationsmodell och diagram. Syftet är att uppmuntra återanvändning, både av hela specifikationer och av enskilda delar som klasser, egenskaper och terminologier.
 
-Läs mer i [Introduktion till INSPEC](inspec.md). Interoperabla specifikationer kan också levereras i [andra format](format.md) än grundformatet.
+Läs mer i [Interoperabla specifikationer](inspec.md). Interoperabla specifikationer kan också levereras i [andra format](skordning.md#konvertering-fran-andra-format) än grundformatet.

@@ -21,7 +21,7 @@ En egen skördningskälla behöver uppfylla följande:
 
 För specifikationer på nivå 1 räcker det att metadatan skördas. När dataportalen skördar en [interoperabel specifikation](inspec.md) görs mer än så, i tre steg:
 
-1. **Konvertering** – resurser som levererats i [andra format](format.md) än grundformatet översätts till datavokabulärer och informationsmodeller i RDFS och SHACL.
+1. **Konvertering** – resurser som levererats i [andra format](#konvertering-fran-andra-format) än grundformatet översätts till datavokabulärer och informationsmodeller i RDFS och SHACL.
 2. **Inhämtning** – klasser, egenskaper, begrepp och informationsmodeller läses in från specifikationens resurser.
 3. **Berikning** – dataportalen tar reda på hur delarna hänger ihop, till exempel vilka specifikationer som introducerar vilka klasser, egenskaper och terminologier.
 
@@ -33,25 +33,25 @@ Oavsett hur en specifikation levereras hamnar den i samma gemensamma representat
 
 ## Konvertering från andra format
 
-Om en interoperabel specifikation levereras med resurser i andra format än INSPEC:s grundformat kan de konverteras till grundformatet vid skördning. Resultatet läggs till som nya resurser i specifikationen. Varje ny resurs pekar med `dcterms:source` tillbaka till den resurs den är konverterad från. På så sätt framgår det vad som är originalet och vad som är härlett. Originalet ligger kvar i specifikationen.
+INSPEC:s grundformat bygger på RDF: datavokabulärer uttrycks i RDFS, terminologier i SKOS, informationsmodellen i SHACL och diagram i SVG. Om en interoperabel specifikation levereras med resurser i andra format kan de konverteras till grundformatet vid skördning. Resultatet läggs till som nya resurser i specifikationen. Varje ny resurs pekar med `dcterms:source` tillbaka till den resurs den är konverterad från. På så sätt framgår det vad som är originalet och vad som är härlett. Originalet ligger kvar i specifikationen.
 
-Nedan följer exempel för de format som stöds eller planeras.
+Stödet för andra format är under uppbyggnad. Nedan följer exempel för de format som stöds eller planeras. Exakt hur respektive format översätts kommer att beskrivas i separat dokumentation.
 
 ### UML
 
-En UML-modell innehåller ofta både diagram och en ontologi i form av klasser, attribut och associationer. Ur ontologin tas en datavokabulär och en informationsmodell fram.
+UML (Unified Modeling Language) är ett vanligt sätt att rita och beskriva informationsmodeller, ofta som klassdiagram i ett modelleringsverktyg. En UML-modell innehåller ofta både diagram och en ontologi i form av klasser, attribut och associationer. Ur ontologin tas en datavokabulär och en informationsmodell fram.
 
 ![Till vänster specifikation A som den levereras, med en UML-modell som innehåller diagram och ontologi samt ett specifikationsdokument. Till höger samma specifikation efter konvertering vid skördning: en datavokabulär i RDFS och en informationsmodell i SHACL har lagts till. Båda pekar med dcterms:source tillbaka till UML-modellen.](img/konvertering-uml.svg)
 
 ### CSVW
 
-En tabellbeskrivning enligt CSVW (CSV on the Web) är en JSON-fil som beskriver kolumnerna i en tabell och vilka datatyper de har. Ur tabellbeskrivningen tas en datavokabulär och en informationsmodell fram.
+CSVW (CSV on the Web) är en standard från W3C för att beskriva innehållet i CSV-filer, och passar när informationen redan finns i tabellform. En tabellbeskrivning enligt CSVW är en JSON-fil som beskriver kolumnerna i en tabell och vilka datatyper de har. Ur tabellbeskrivningen tas en datavokabulär och en informationsmodell fram.
 
 ![Till vänster specifikation A som den levereras, med en tabellbeskrivning enligt CSVW som beskriver kolumner och datatyper samt ett specifikationsdokument. Till höger samma specifikation efter konvertering vid skördning: en datavokabulär i RDFS och en informationsmodell i SHACL har lagts till. Båda pekar med dcterms:source tillbaka till tabellbeskrivningen.](img/konvertering-csvw.svg)
 
 ### LinkML
 
-Ett LinkML-schema skrivs i YAML och beskriver klasser, deras egenskaper (slots) och uppräkningar av tillåtna värden (enums). Ur schemat tas en datavokabulär och en informationsmodell fram.
+LinkML (Linked Data Modeling Language) är ett språk för datamodeller, med verktyg för att generera bland annat scheman och dokumentation från modellen. Ett LinkML-schema skrivs i YAML och beskriver klasser, deras egenskaper (slots) och uppräkningar av tillåtna värden (enums). Ur schemat tas en datavokabulär och en informationsmodell fram.
 
 ![Till vänster specifikation A som den levereras, med ett LinkML-schema i YAML med klasser, slots och enums samt ett specifikationsdokument. Till höger samma specifikation efter konvertering vid skördning: en datavokabulär i RDFS och en informationsmodell i SHACL har lagts till. Båda pekar med dcterms:source tillbaka till LinkML-schemat.](img/konvertering-linkml.svg)
 
