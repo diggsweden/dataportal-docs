@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 362" width="760" height="362" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Profilspecifikation som bygger på basspecifikationer</title>
+  <desc id="d">Till vänster en interoperabel profilspecifikation med fyra resurser: en informationsmodell i SHACL, ett diagram i SVG, en datavokabulär och en terminologi. Datavokabulären och terminologin pekar med prof:isInheritedFrom vidare till var sin interoperabel basspecifikation till höger, där de är introducerade tillsammans med egna beskrivande resurser.</desc>
+
+  <defs>
+    <marker id="pil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#5f6368"/>
+    </marker>
+  </defs>
+
+  <!-- Profilspecifikation -->
+  <rect x="10" y="10" width="330" height="342" rx="8" fill="#ffffff" stroke="#1e6fb8" stroke-width="1.5"/>
+  <path d="M18 10 H332 A8 8 0 0 1 340 18 V50 H10 V18 A8 8 0 0 1 18 10 Z" fill="#dbe9f6"/>
+  <text x="175" y="36" text-anchor="middle" font-size="15" font-weight="bold" fill="#202124">Interoperabel profilspecifikation</text>
+
+  <rect x="26" y="62" width="38" height="20" rx="4" fill="#1e6fb8"/>
+  <text x="45" y="76" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">URI</text>
+  <text x="74" y="77" font-size="12" font-family="Roboto Mono, Consolas, monospace" fill="#202124">https://exempel.se/spec/p</text>
+
+  <rect x="26" y="96" width="298" height="240" rx="6" fill="none" stroke="#1e6fb8" stroke-dasharray="5 4"/>
+
+  <g fill="#202124">
+    <rect x="40" y="112" width="270" height="44" rx="5" fill="#fff3e0" stroke="#fb8c00"/>
+    <text x="54" y="130" font-size="13" font-weight="bold">Informationsmodell</text>
+    <text x="54" y="146" font-size="11" fill="#3c4043">hur delarna hänger ihop</text>
+
+    <rect x="40" y="166" width="270" height="44" rx="5" fill="#f3e5f5" stroke="#8e24aa"/>
+    <text x="54" y="184" font-size="13" font-weight="bold">Diagram</text>
+    <text x="54" y="200" font-size="11" fill="#3c4043">översiktlig bild av modellen</text>
+
+    <rect x="40" y="220" width="270" height="44" rx="5" fill="#e3f2fd" stroke="#1e88e5"/>
+    <text x="54" y="238" font-size="13" font-weight="bold">Datavokabulär</text>
+    <text x="54" y="254" font-size="11" fill="#3c4043">klasser och egenskaper</text>
+
+    <rect x="40" y="274" width="270" height="44" rx="5" fill="#e8f5e9" stroke="#43a047"/>
+    <text x="54" y="292" font-size="13" font-weight="bold">Terminologi</text>
+    <text x="54" y="308" font-size="11" fill="#3c4043">begrepp och samlingar av begrepp</text>
+  </g>
+  <g font-size="11" font-weight="bold" font-family="Roboto Mono, Consolas, monospace" fill="#3c4043" text-anchor="middle">
+    <rect x="250" y="123" width="50" height="22" rx="4" fill="#ffffff" stroke="#bdc1c6"/>
+    <text x="275" y="138">SHACL</text>
+    <rect x="250" y="177" width="50" height="22" rx="4" fill="#ffffff" stroke="#bdc1c6"/>
+    <text x="275" y="192">SVG</text>
+  </g>
+
+  <!-- Basspecifikation: datavokabulär -->
+  <rect x="490" y="10" width="260" height="150" rx="8" fill="#ffffff" stroke="#1e6fb8" stroke-width="1.5"/>
+  <path d="M498 10 H742 A8 8 0 0 1 750 18 V44 H490 V18 A8 8 0 0 1 498 10 Z" fill="#dbe9f6"/>
+  <text x="620" y="32" text-anchor="middle" font-size="13" font-weight="bold" fill="#202124">Interoperabel basspecifikation</text>
+  <rect x="504" y="54" width="34" height="18" rx="4" fill="#1e6fb8"/>
+  <text x="521" y="67" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">URI</text>
+  <text x="546" y="67" font-size="11" font-family="Roboto Mono, Consolas, monospace" fill="#202124">https://exempel.se/vok</text>
+  <g font-size="12" fill="#202124">
+    <rect x="504" y="82" width="232" height="30" rx="5" fill="#e3f2fd" stroke="#1e88e5"/>
+    <text x="516" y="101" font-weight="bold">Datavokabulär</text>
+    <rect x="504" y="118" width="232" height="30" rx="5" fill="#f1f3f4" stroke="#bdc1c6"/>
+    <text x="516" y="137">Beskrivande dokument</text>
+  </g>
+
+  <!-- Basspecifikation: terminologi -->
+  <rect x="490" y="202" width="260" height="150" rx="8" fill="#ffffff" stroke="#1e6fb8" stroke-width="1.5"/>
+  <path d="M498 202 H742 A8 8 0 0 1 750 210 V236 H490 V210 A8 8 0 0 1 498 202 Z" fill="#dbe9f6"/>
+  <text x="620" y="224" text-anchor="middle" font-size="13" font-weight="bold" fill="#202124">Interoperabel basspecifikation</text>
+  <rect x="504" y="246" width="34" height="18" rx="4" fill="#1e6fb8"/>
+  <text x="521" y="259" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">URI</text>
+  <text x="546" y="259" font-size="11" font-family="Roboto Mono, Consolas, monospace" fill="#202124">https://exempel.se/term</text>
+  <g font-size="12" fill="#202124">
+    <rect x="504" y="274" width="232" height="30" rx="5" fill="#e8f5e9" stroke="#43a047"/>
+    <text x="516" y="293" font-weight="bold">Terminologi</text>
+    <rect x="504" y="310" width="232" height="30" rx="5" fill="#f1f3f4" stroke="#bdc1c6"/>
+    <text x="516" y="329">Mappningar</text>
+  </g>
+
+  <!-- Relationer -->
+  <path d="M310 242 H356 V85 H486" fill="none" stroke="#5f6368" stroke-width="2" marker-end="url(#pil)"/>
+  <path d="M310 296 H356 V277 H486" fill="none" stroke="#5f6368" stroke-width="2" marker-end="url(#pil)"/>
+  <g font-size="10" font-family="Roboto Mono, Consolas, monospace" fill="#5f6368" text-anchor="middle">
+    <text x="421" y="78">prof:isInheritedFrom</text>
+    <text x="421" y="270">prof:isInheritedFrom</text>
+  </g>
+</svg>

@@ -1,4 +1,4 @@
-# Varför specifikationer?
+# Nyttan med specifikationer
 
 ## Varför dataportalen samlar specifikationer
 

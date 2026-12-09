@@ -43,8 +43,9 @@ extra:
 nav:
   - 'Hem':
       - 'Översikt': index.md
-      - 'Frågor och svar': faq.md
+      - 'Identifierare och uppslag': uppslag.md
       - 'Ordlista': ordlista.md
+      - 'Frågor och svar': faq.md
   - 'Data & API:er':
       - 'Översikt': dcat/index.md
       - 'Skördningsspecifikation': dcat/docs/harvesting.md
@@ -67,8 +68,12 @@ nav:
         - 'Rekommenderade fält': dcat/docs/geodata/recommended.md
   - 'Specifikationer':
       - 'Översikt': specs/index.md
-      - 'Vad är en specifikation?': specs/vad.md
-      - 'Varför specifikationer?': specs/varfor.md
+      - 'Specifikationens karaktär': specs/karaktar.md
+      - 'Identifierare och metadata': specs/metadata.md
+      - 'Specifikationens delar': specs/delar.md
+      - 'Specifikationens relationer': specs/relationer.md
+      - 'Nyttan med specifikationer': specs/nytta.md
+      - 'Skördning': specs/skordning.md
       - 'Nivå 1: Specifikationer':
           - 'Metadataspecifikation - svenska': https://docs.dataportal.se/prof/sv
           - 'Metadataspecifikation - engelska': https://docs.dataportal.se/prof/en
@@ -76,10 +81,21 @@ nav:
           - 'Introduktion till INSPEC': specs/inspec.md
           - 'Andra leveransformat': specs/format.md
           - 'Formell specifikation (INSPEC)': https://w3id.org/inspec/specification
-  - 'Datastrukturer': structs/index.md
+  - 'Datastrukturer':
+      - 'Översikt': structs/index.md
+      - 'Datavokabulärer':
+          - 'Översikt': vocabularies/index.md
+          - 'Uttrycka klasser och egenskaper i RDFS': vocabularies/rdfs.md
+          - 'Skörda datavokabulärer': vocabularies/harvest.md
+      - 'Terminologier':
+          - 'Översikt': concepts/background.md
+          - 'Uttrycka begrepp i SKOS': concepts/skos.md
+          - 'Begreppens livscykel': concepts/livscykel.md
+          - 'Skörda terminologier': concepts/harvest.md
+          - 'Använda begrepp': concepts/reuse.md
   - 'Organisationer':
       - 'Översikt': orgs/index.md
-      - 'Identifierare för organisationer': orgs/identifierare.md
+      - 'Identifierare': orgs/identifierare.md
       - 'Ange utgivare': orgs/utgivare.md
   - 'Lämna metadata':
       - 'Översikt': registry/index.md
@@ -114,7 +130,3 @@ nav:
           - 'Redigera begrepp': concepts/edit.md
           - 'Samarbeta med andra': concepts/collab.md
           - 'Publicera': concepts/publish.md
-          - 'Skörda terminologier': concepts/harvest.md
-          - 'Återanvända begrepp': concepts/reuse.md
-          - 'Sammanlänka begrepp': concepts/linking.md
-          - 'Bakgrund': concepts/background.md

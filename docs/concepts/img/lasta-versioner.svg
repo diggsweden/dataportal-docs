@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 346" width="760" height="346" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Låsta versioner av en terminologi</title>
+  <desc id="d">Två låsta versioner av terminologin Fordon, 2024 till vänster och 2027 till höger, med begrepp vars URI:er innehåller årtalet. Begreppen i 2027 års version pekar tillbaka på begreppen i 2024 års version med mappningsrelationer. Bil pekar på bil med skos:exactMatch. Moped klass I och moped klass II pekar båda på moped med skos:broadMatch, eftersom moped har delats upp. Lastbil pekar på både lätt lastbil och tung lastbil med skos:narrowMatch, eftersom de har slagits samman. Elsparkcykel är ett nytt begrepp utan motsvarighet i den gamla versionen. Den gamla versionen finns kvar.</desc>
+
+  <defs>
+    <marker id="pil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#5f6368"/>
+    </marker>
+    <g id="las" fill="none" stroke="#3c4043" stroke-width="1.6">
+      <path d="M-4 0 V-4 A4 4 0 0 1 4 -4 V0"/>
+      <rect x="-6" y="0" width="12" height="9" rx="1.5" fill="#3c4043"/>
+    </g>
+  </defs>
+
+  <!-- Version 2024 -->
+  <rect x="10" y="10" width="240" height="296" rx="8" fill="#e8f5e9" stroke="#43a047" stroke-width="1.5"/>
+  <text x="26" y="34" font-size="14" font-weight="bold" fill="#202124">Fordon 2024</text>
+  <use href="#las" x="228" y="24"/>
+  <text x="26" y="52" font-size="11" font-family="Roboto Mono, Consolas, monospace" fill="#3c4043">…/concepts/fordon/2024/</text>
+
+  <!-- Version 2027 -->
+  <rect x="510" y="10" width="240" height="296" rx="8" fill="#e8f5e9" stroke="#43a047" stroke-width="1.5"/>
+  <text x="526" y="34" font-size="14" font-weight="bold" fill="#202124">Fordon 2027</text>
+  <use href="#las" x="728" y="24"/>
+  <text x="526" y="52" font-size="11" font-family="Roboto Mono, Consolas, monospace" fill="#3c4043">…/concepts/fordon/2027/</text>
+
+  <!-- Begrepp -->
+  <g fill="#ffffff" stroke="#43a047">
+    <rect x="30" y="76" width="200" height="30" rx="15"/>
+    <rect x="30" y="145" width="200" height="30" rx="15"/>
+    <rect x="30" y="191" width="200" height="30" rx="15"/>
+    <rect x="30" y="237" width="200" height="30" rx="15"/>
+
+    <rect x="530" y="76" width="200" height="30" rx="15"/>
+    <rect x="530" y="122" width="200" height="30" rx="15"/>
+    <rect x="530" y="168" width="200" height="30" rx="15"/>
+    <rect x="530" y="214" width="200" height="30" rx="15"/>
+    <rect x="530" y="260" width="200" height="30" rx="15"/>
+  </g>
+  <g font-size="13" fill="#202124" text-anchor="middle">
+    <text x="130" y="96">bil</text>
+    <text x="130" y="165">moped</text>
+    <text x="130" y="211">lätt lastbil</text>
+    <text x="130" y="257">tung lastbil</text>
+
+    <text x="630" y="96">bil</text>
+    <text x="630" y="142">moped klass I</text>
+    <text x="630" y="188">moped klass II</text>
+    <text x="630" y="234">lastbil</text>
+    <text x="616" y="280">elsparkcykel</text>
+  </g>
+  <rect x="672" y="267" width="34" height="16" rx="8" fill="#2e7d32"/>
+  <text x="689" y="279" text-anchor="middle" font-size="10" font-weight="bold" fill="#ffffff">Ny</text>
+
+  <!-- Mappningar från ny till gammal version -->
+  <g stroke="#5f6368" stroke-width="2" marker-end="url(#pil)">
+    <line x1="530" y1="91" x2="234" y2="91"/>
+    <line x1="530" y1="137" x2="234" y2="155"/>
+    <line x1="530" y1="183" x2="234" y2="165"/>
+    <line x1="530" y1="229" x2="234" y2="206"/>
+    <line x1="530" y1="229" x2="234" y2="252"/>
+  </g>
+  <g font-size="11" font-family="Roboto Mono, Consolas, monospace" fill="#3c4043" text-anchor="middle">
+    <text x="382" y="84">skos:exactMatch</text>
+    <text x="452" y="164">skos:broadMatch</text>
+    <text x="440" y="215">skos:narrowMatch</text>
+    <text x="440" y="252">skos:narrowMatch</text>
+  </g>
+
+  <text x="380" y="334" text-anchor="middle" font-size="12" fill="#5f6368">Mappningarna pekar från den nya versionen till den gamla, som finns kvar.</text>
+</svg>

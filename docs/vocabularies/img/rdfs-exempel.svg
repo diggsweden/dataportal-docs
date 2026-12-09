@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" height="460" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Exemplet uttryckt som en RDFS-graf</title>
+  <desc id="d">Klasserna ex:Plats, ex:Laddstation och ex:Organisation samt egenskaperna ex:antalLaddpunkter och ex:operator ligger i datavokabulären https://exempel.se/vok/. Laddstation pekar på Plats med rdfs:subClassOf. Egenskapen antalLaddpunkter pekar på Laddstation med rdfs:domain och på datatypen xsd:integer med rdfs:range. Egenskapen operator pekar på Organisation med rdfs:range men har ingen rdfs:domain.</desc>
+
+  <defs>
+    <marker id="pil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#5f6368"/>
+    </marker>
+  </defs>
+
+  <!-- Datavokabulären -->
+  <rect x="20" y="16" width="525" height="384" rx="10" fill="none" stroke="#1e88e5" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="530" y="38" text-anchor="end" font-size="12" fill="#1e6fb8">Datavokabulär <tspan font-family="Roboto Mono, Consolas, monospace">https://exempel.se/vok/</tspan></text>
+
+  <!-- Klasser -->
+  <g fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5">
+    <rect x="50" y="50" width="164" height="40" rx="6"/>
+    <rect x="50" y="180" width="164" height="40" rx="6"/>
+    <rect x="50" y="310" width="164" height="40" rx="6"/>
+  </g>
+
+  <!-- Egenskaper -->
+  <g fill="#ffffff" stroke="#1e88e5" stroke-width="1.5">
+    <ellipse cx="420" cy="200" rx="105" ry="22"/>
+    <ellipse cx="420" cy="330" rx="72" ry="22"/>
+  </g>
+
+  <!-- Datatyp -->
+  <rect x="640" y="180" width="100" height="40" rx="6" fill="#f1f3f4" stroke="#5f6368" stroke-width="1.5"/>
+
+  <g font-size="13" font-family="Roboto Mono, Consolas, monospace" fill="#202124" text-anchor="middle">
+    <text x="132" y="75">ex:Plats</text>
+    <text x="132" y="205">ex:Laddstation</text>
+    <text x="132" y="335">ex:Organisation</text>
+    <text x="420" y="205">ex:antalLaddpunkter</text>
+    <text x="420" y="335">ex:operator</text>
+    <text x="690" y="205">xsd:integer</text>
+  </g>
+
+  <!-- Relationer -->
+  <g stroke="#5f6368" stroke-width="2" marker-end="url(#pil)">
+    <line x1="132" y1="180" x2="132" y2="94"/>
+    <line x1="315" y1="200" x2="218" y2="200"/>
+    <line x1="525" y1="200" x2="636" y2="200"/>
+    <line x1="348" y1="330" x2="218" y2="330"/>
+  </g>
+  <g font-size="11" font-family="Roboto Mono, Consolas, monospace" fill="#3c4043">
+    <text x="142" y="141">rdfs:subClassOf</text>
+    <text x="266" y="192" text-anchor="middle">rdfs:domain</text>
+    <text x="590" y="192" text-anchor="middle">rdfs:range</text>
+    <text x="283" y="322" text-anchor="middle">rdfs:range</text>
+  </g>
+  <text x="420" y="372" text-anchor="middle" font-size="12" font-style="italic" fill="#5f6368">ingen <tspan font-family="Roboto Mono, Consolas, monospace" font-style="normal">rdfs:domain</tspan></text>
+
+  <!-- Teckenförklaring -->
+  <g font-size="12" fill="#3c4043">
+    <rect x="20" y="424" width="28" height="18" rx="4" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5"/>
+    <text x="56" y="437">Klass (<tspan font-family="Roboto Mono, Consolas, monospace">rdfs:Class</tspan>)</text>
+    <ellipse cx="226" cy="433" rx="16" ry="9" fill="#ffffff" stroke="#1e88e5" stroke-width="1.5"/>
+    <text x="250" y="437">Egenskap (<tspan font-family="Roboto Mono, Consolas, monospace">rdf:Property</tspan>)</text>
+    <rect x="440" y="424" width="28" height="18" rx="4" fill="#f1f3f4" stroke="#5f6368" stroke-width="1.5"/>
+    <text x="476" y="437">Datatyp (XSD)</text>
+    <rect x="590" y="424" width="28" height="18" rx="4" fill="none" stroke="#1e88e5" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="622" y="437">Datavokabulär</text>
+  </g>
+</svg>

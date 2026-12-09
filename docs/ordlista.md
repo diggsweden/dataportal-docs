@@ -5,7 +5,7 @@ Här förklaras de begrepp som används i dokumentationen och på Sveriges datap
 **admin.dataportal.se** – tjänsten du använder när du ska [lämna metadata](#lamna-metadata). Här registreras [organisationer](#organisation) och deras [skördningskällor](#skordningskalla), och här följer man upp resultatet av skördningen, till exempel med statusrapporter och länkkontroll. Läs mer under [Lämna metadata](registry/index.md).
 {: #admin }
 
-**Begrepp** – en definierad term med en förklaring av vad den betyder. Begrepp ingår alltid i en [terminologi](#terminologi). Läs mer under [Begrepp](concepts/index.md).
+**Begrepp** – något som människor eller maskiner kommunicerar kring, med en definition av vad det betyder och en eller flera termer eller koder som används för att referera till det. Begrepp ingår alltid i en [terminologi](#terminologi). Läs mer i [Översikt begrepp och terminologier](concepts/background.md).
 {: #begrepp }
 
 **Datakatalog** – en organisations samling av beskrivningar av [datamängder](#datamangd), [dataserier](#dataserie) och [datatjänster](#datatjanst). En datakatalog kan hanteras i organisationens eget system eller som en [delad katalog](#delad-katalog) på editera.dataportal.se.
@@ -44,6 +44,12 @@ Här förklaras de begrepp som används i dokumentationen och på Sveriges datap
 **Egenskap** – en uppgift som kan anges för en [klass](#klass), till exempel *födelsedatum* för en person.
 {: #egenskap }
 
+**Interoperabel basspecifikation** – en [specifikation](#specifikation) som tillhandahåller byggstenar i form av [datavokabulärer](#datavokabular) eller [terminologier](#terminologi). Kallas ofta bara basspecifikation. En basspecifikation säger inte ensam hur ett visst slags data ska se ut, utan används av [interoperabla profilspecifikationer](#interoperabel-profilspecifikation). Läs mer under [Specifikationer som byggstenar](specs/relationer.md#specifikationer-som-byggstenar).
+{: #interoperabel-basspecifikation }
+
+**Interoperabel profilspecifikation** – en [specifikation](#specifikation) som väljer ut och kombinerar delar från en eller flera [interoperabla basspecifikationer](#interoperabel-basspecifikation) och anger hur de ska användas för att beskriva ett visst slags data. Kallas ofta bara profilspecifikation. Det är oftast en profilspecifikation som en [datamängd](#datamangd) anger att den följer. Läs mer under [Specifikationer som byggstenar](specs/relationer.md#specifikationer-som-byggstenar).
+{: #interoperabel-profilspecifikation }
+
 **Klass** – en typ av sak som data beskriver, till exempel *Person* eller *Fastighet*.
 {: #klass }
 
@@ -73,3 +79,6 @@ Här förklaras de begrepp som används i dokumentationen och på Sveriges datap
 
 **Terminologi** – en samling [begrepp](#begrepp) som hör ihop, från ett fåtal till tusentals, ibland ordnade i hierarkier. Begrepp återanvänds oftast genom att hela terminologin återanvänds. I datauttryck motsvarar en terminologi ofta en värdelista eller en klassificering.
 {: #terminologi }
+
+**URI** – en global identifierare i form av en webbadress, till exempel `https://exempel.se/vok/Laddstation`. URI:er används för att peka ut datamängder, specifikationer, begrepp, klasser och egenskaper. En URI bör vara beständig och gå att slå upp. Läs mer i [Identifierare och uppslag](uppslag.md) och i [Profil för beständiga identifierare](https://www.dataportal.se/profil-for-bestandiga-identifierare).
+{: #uri }

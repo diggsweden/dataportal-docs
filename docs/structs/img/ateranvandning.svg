@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480" font-family="Roboto, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Två specifikationer återanvänder datastrukturer</title>
+  <desc id="d">Överst en datavokabulär med klasserna Plats, Organisation, Kontakt och Adress samt egenskaperna namn, typ, ägarform och telefon. Egenskaperna visas som fristående pilar utan start eller mål. I mitten två specifikationer, A och B, som båda använder datavokabulären. Specifikation A använder klasserna Plats, Organisation och Adress samt egenskaperna namn, typ och ägarform. Specifikation B använder klasserna Plats och Kontakt samt egenskaperna namn, typ och telefon. Underst två terminologier: Ägarformer med begreppen Kommunal, Statlig och Privat, som används av specifikation A, och Platstyper med begreppet Byggnad och dess underbegrepp Skola och Sjukhus, som används av båda specifikationerna.</desc>
+
+  <defs>
+    <marker id="pil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#5f6368"/>
+    </marker>
+    <marker id="egenskap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#1e88e5"/>
+    </marker>
+  </defs>
+
+  <!-- Datavokabulär -->
+  <rect x="10" y="10" width="740" height="162" rx="8" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.5"/>
+  <text x="26" y="34" font-size="14" font-weight="bold" fill="#202124">Datavokabulär <tspan font-size="11" font-weight="normal" fill="#3c4043">– klasser och egenskaper</tspan></text>
+  <g font-size="11" fill="#5f6368">
+    <text x="26" y="62">Klasser</text>
+    <text x="400" y="62">Egenskaper</text>
+  </g>
+
+  <!-- Klasser -->
+  <g fill="#ffffff" stroke="#1e88e5">
+    <rect x="26" y="74" width="160" height="34" rx="5"/>
+    <rect x="202" y="74" width="160" height="34" rx="5"/>
+    <rect x="26" y="120" width="160" height="34" rx="5"/>
+    <rect x="202" y="120" width="160" height="34" rx="5"/>
+  </g>
+  <g font-size="13" font-weight="bold" fill="#202124">
+    <text x="38" y="96">Plats</text>
+    <text x="214" y="96">Organisation</text>
+    <text x="38" y="142">Kontakt</text>
+    <text x="214" y="142">Adress</text>
+  </g>
+
+  <!-- Egenskaper: fristående pilar utan start eller mål -->
+  <g stroke="#1e88e5" stroke-width="2" marker-end="url(#egenskap)">
+    <line x1="400" y1="96" x2="490" y2="96"/>
+    <line x1="572" y1="96" x2="662" y2="96"/>
+    <line x1="400" y1="142" x2="490" y2="142"/>
+    <line x1="572" y1="142" x2="662" y2="142"/>
+  </g>
+  <g font-size="12" font-family="Roboto Mono, Consolas, monospace" fill="#202124">
+    <text x="400" y="88">namn</text>
+    <text x="572" y="88">typ</text>
+    <text x="400" y="134">ägarform</text>
+    <text x="572" y="134">telefon</text>
+  </g>
+
+  <!-- Markeringar för vilken specifikation som använder vad -->
+  <g font-size="10" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    <!-- Plats: A, B -->
+    <circle cx="156" cy="91" r="8" fill="#3949ab"/><text x="156" y="95">A</text>
+    <circle cx="174" cy="91" r="8" fill="#c2185b"/><text x="174" y="95">B</text>
+    <!-- Organisation: A -->
+    <circle cx="332" cy="91" r="8" fill="#3949ab"/><text x="332" y="95">A</text>
+    <!-- Kontakt: B -->
+    <circle cx="174" cy="137" r="8" fill="#c2185b"/><text x="174" y="141">B</text>
+    <!-- Adress: A -->
+    <circle cx="332" cy="137" r="8" fill="#3949ab"/><text x="332" y="141">A</text>
+    <!-- namn: A, B -->
+    <circle cx="506" cy="96" r="8" fill="#3949ab"/><text x="506" y="100">A</text>
+    <circle cx="524" cy="96" r="8" fill="#c2185b"/><text x="524" y="100">B</text>
+    <!-- typ: A, B -->
+    <circle cx="678" cy="96" r="8" fill="#3949ab"/><text x="678" y="100">A</text>
+    <circle cx="696" cy="96" r="8" fill="#c2185b"/><text x="696" y="100">B</text>
+    <!-- ägarform: A -->
+    <circle cx="506" cy="142" r="8" fill="#3949ab"/><text x="506" y="146">A</text>
+    <!-- telefon: B -->
+    <circle cx="696" cy="142" r="8" fill="#c2185b"/><text x="696" y="146">B</text>
+  </g>
+
+  <!-- Specifikationer -->
+  <rect x="60" y="222" width="240" height="44" rx="8" fill="#dbe9f6" stroke="#1e6fb8" stroke-width="1.5"/>
+  <circle cx="92" cy="244" r="11" fill="#3949ab"/>
+  <text x="92" y="248" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">A</text>
+  <text x="112" y="249" font-size="14" font-weight="bold" fill="#202124">Specifikation A</text>
+
+  <rect x="460" y="222" width="240" height="44" rx="8" fill="#dbe9f6" stroke="#1e6fb8" stroke-width="1.5"/>
+  <circle cx="492" cy="244" r="11" fill="#c2185b"/>
+  <text x="492" y="248" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">B</text>
+  <text x="512" y="249" font-size="14" font-weight="bold" fill="#202124">Specifikation B</text>
+
+  <!-- Användning -->
+  <g fill="none" stroke="#5f6368" stroke-width="2" marker-end="url(#pil)">
+    <line x1="180" y1="222" x2="180" y2="175"/>
+    <line x1="580" y1="222" x2="580" y2="175"/>
+    <line x1="140" y1="266" x2="140" y2="327"/>
+    <path d="M280 266 V296 H470 V327"/>
+    <line x1="580" y1="266" x2="580" y2="327"/>
+  </g>
+  <g font-size="11" fill="#5f6368">
+    <text x="188" y="202">återanvänder</text>
+    <text x="588" y="202">återanvänder</text>
+    <text x="148" y="304">återanvänder</text>
+    <text x="375" y="290" text-anchor="middle">återanvänder</text>
+    <text x="588" y="304">återanvänder</text>
+  </g>
+
+  <!-- Terminologi: Ägarformer (platt) -->
+  <rect x="10" y="330" width="360" height="140" rx="8" fill="#e8f5e9" stroke="#43a047" stroke-width="1.5"/>
+  <text x="26" y="354" font-size="14" font-weight="bold" fill="#202124">Terminologi: Ägarformer</text>
+  <g fill="#ffffff" stroke="#43a047">
+    <rect x="26" y="370" width="100" height="24" rx="12"/>
+    <rect x="26" y="402" width="100" height="24" rx="12"/>
+    <rect x="26" y="434" width="100" height="24" rx="12"/>
+  </g>
+  <g font-size="12" fill="#202124" text-anchor="middle">
+    <text x="76" y="386">Kommunal</text>
+    <text x="76" y="418">Statlig</text>
+    <text x="76" y="450">Privat</text>
+  </g>
+
+  <!-- Terminologi: Platstyper (hierarki) -->
+  <rect x="390" y="330" width="360" height="140" rx="8" fill="#e8f5e9" stroke="#43a047" stroke-width="1.5"/>
+  <text x="406" y="354" font-size="14" font-weight="bold" fill="#202124">Terminologi: Platstyper</text>
+  <path d="M420 394 V446 H446 M420 414 H446" fill="none" stroke="#43a047" stroke-width="1.5"/>
+  <g fill="#ffffff" stroke="#43a047">
+    <rect x="406" y="370" width="100" height="24" rx="12"/>
+    <rect x="446" y="402" width="100" height="24" rx="12"/>
+    <rect x="446" y="434" width="100" height="24" rx="12"/>
+  </g>
+  <g font-size="12" fill="#202124" text-anchor="middle">
+    <text x="456" y="386">Byggnad</text>
+    <text x="496" y="418">Skola</text>
+    <text x="496" y="450">Sjukhus</text>
+  </g>
+</svg>

@@ -27,9 +27,9 @@ För att vi ska ha samma tolkning av ett begrepp är det bra att tillhandahålla
 
 Begreppets relationer innefattar länkar till andra begrepp i samma terminologi, för länkar till begrepp i andra terminologier se sektionen med mappningar nedan.
  
-Det finns ett antal relationer som för ett visst begrepp möjliggör att peka ut överliggande och underliggande begrepp såväl som till terminologin som begreppet tillhör. Dessa relationer, `skos:narrower`, `sko:broader` och `skos:inScheme` redigerar man inte för hand, istället uppdateras de när du flyttar runt begrepp i hierarkin. Ett begrepp som är överliggande har en bredare definition och kan användas i alla situationer där det underliggande begreppet används men då med sämre precision. Relationen `skos:narrower` underhålls också automatiskt och är en invers till `skos:broader`. Relationen `skos:inScheme` pekar på det sammanhållande terminologi entiteten och ändras inte, denna relation används ofta för att söka fram alla begrepp som hör till en viss terminologi.
+Det finns ett antal relationer som för ett visst begrepp möjliggör att peka ut överliggande och underliggande begrepp såväl som till terminologin som begreppet tillhör. Dessa relationer, `skos:narrower`, `skos:broader` och `skos:inScheme` redigerar man inte för hand, istället uppdateras de när du flyttar runt begrepp i hierarkin. Ett begrepp som är överliggande har en bredare definition och kan användas i alla situationer där det underliggande begreppet används men då med sämre precision. Relationen `skos:narrower` är en invers till `skos:broader`, och båda underhålls automatiskt. Relationen `skos:inScheme` pekar på det sammanhållande terminologi entiteten och ändras inte, denna relation används ofta för att söka fram alla begrepp som hör till en viss terminologi.
 
-Det finns bara en relation, `skos:relation`, som man kan redigera direkt i formuläret (under sektionen relationer). Med hjälp av denna relation kan man förbinda begrepp som ligger på olika ställen i hierarkin men som ändå är snarlika. För att fortsätta på exemplet med fordon, `elbil` ligger under begreppet `bil` och `elmoped` passar att lägga till under `moped`. De har helt klart relaterade egenskaper i egenskap av att vara elfordon men de ligger på olika ställen i hierarkin. För att uttrycka att de har relaterade egenskaper lägger vi därför till en `skos:relation` mellan dem.
+Det finns bara en relation, `skos:related`, som man kan redigera direkt i formuläret (under sektionen relationer). Med hjälp av denna relation kan man förbinda begrepp som ligger på olika ställen i hierarkin men som ändå är snarlika. För att fortsätta på exemplet med fordon, `elbil` ligger under begreppet `bil` och `elmoped` passar att lägga till under `moped`. De har helt klart relaterade egenskaper i egenskap av att vara elfordon men de ligger på olika ställen i hierarkin. För att uttrycka att de har relaterade egenskaper lägger vi därför till en `skos:related` mellan dem.
 
 ![Skärmdump av begreppets relationer](img/begreppets_relationer.png)
 
@@ -41,6 +41,9 @@ För att länka samman ett begrepp som befinner sig i olika terminologier kan ma
 * snarlikt `(skos:closeMatch)` - ett begrepp som i stora drag motsvarar samma defintion och avgränsningar.
 * relaterat `(skos:relatedMatch)` - samma användningsområde som `skos:related`, fast till begrepp i en annan terminologi.
 * överordnat `(skos:broadMatch)` - samma användningsområde som `skos:broader`, fast till begrepp i en annan terminologi.
-* underordnat `(skos:narrowMatch` - samma användningsområde som `skos:narrower`, fast till begrepp i en annan terminologi.
+* underordnat `(skos:narrowMatch)` - samma användningsområde som `skos:narrower`, fast till begrepp i en annan terminologi.
 
 ![Skärmdump av begreppets mappningar](img/begreppets_mappningar.png)
+
+!!! note "Observera"
+    I dagsläget går det på editera.dataportal.se bara att skapa mappningar till begrepp som finns där. Det är en begränsning i användargränssnittet som kommer att ändras i framtiden.
