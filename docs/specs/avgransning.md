@@ -1,4 +1,4 @@
-# Specifikationens karaktär
+# Vad som räknas som en specifikation
 
 Exakt var gränsen går för vad som är en specifikation kan diskuteras. Gemensamt är att en specifikation i tekniska termer bidrar till att data uttrycks och förstås på ett enhetligt sätt. Det kan den göra på två sätt: genom att beskriva hur ett visst slags data ska se ut, eller genom att tillhandahålla byggstenar, som klasser, egenskaper och begrepp, som andra specifikationer kan bygga vidare på. Det finns många sätt att ta fram en specifikation, men själva processen ligger utanför den här dokumentationen.
 

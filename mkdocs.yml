@@ -68,7 +68,7 @@ nav:
         - 'Rekommenderade fält': dcat/docs/geodata/recommended.md
   - 'Specifikationer':
       - 'Översikt': specs/index.md
-      - 'Specifikationens karaktär': specs/karaktar.md
+      - 'Avgränsningar': specs/avgransning.md
       - 'Identifierare och metadata': specs/metadata.md
       - 'Specifikationens delar': specs/delar.md
       - 'Specifikationens relationer': specs/relationer.md

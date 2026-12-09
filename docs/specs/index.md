@@ -4,7 +4,7 @@
 
 ![En datamängd, Laddstationer i Exempelstad, med distributioner i CSV och JSON. En pil märkt följer pekar från datamängden till en specifikation som identifieras med en URI och består av ett paket av resurser.](img/datamangd-foljer.svg)
 
-En specifikation är sällan bara ett dokument. Dataportalen förutsätter att man samlat ihop allt som hör till specifikationen och beskrivit den som ett paket. Beskrivningen gör specifikationen sökbar och möjlig att visa upp vid sidan av andra specifikationer på ett enhetligt sätt. Läs mer om [specifikationens karaktär](karaktar.md) och [nyttan med specifikationer](nytta.md).
+En specifikation är sällan bara ett dokument. Dataportalen förutsätter att man samlat ihop allt som hör till specifikationen och beskrivit den som ett paket. Beskrivningen gör specifikationen sökbar och möjlig att visa upp vid sidan av andra specifikationer på ett enhetligt sätt. Läs mer om [vad som räknas som en specifikation](avgransning.md) och [nyttan med specifikationer](nytta.md).
 
 ![Till vänster det man ofta tänker: ett omfattande dokument med webbsida, schema, bakgrund, mappningar och exempel utspridda runt omkring. Till höger det dataportalen ser: samma resurser samlade i ett paket med en URI, som ersätter en tidigare version med en egen URI.](img/dokument-till-paket.svg)
 
