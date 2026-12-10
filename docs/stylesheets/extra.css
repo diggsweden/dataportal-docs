@@ -8,3 +8,74 @@
   background-color: currentColor;
   opacity: 0.3;
 }
+
+/* Banner överst på sidan, som kan stängas och tas fram igen.
+   Blå från Digitaliseringsmyndighetens grafiska profil. */
+:root {
+  --dp-banner-bg: #2b5ce5;
+  --dp-banner-bg-hover: #1f48bd;
+  --dp-banner-fg: #ffffff;
+}
+.md-banner {
+  color: var(--dp-banner-fg);
+  background-color: var(--dp-banner-bg);
+}
+.md-banner__inner {
+  position: relative;
+  padding-right: 2.6rem;
+}
+.dp-banner__text {
+  margin: 0;
+  font-weight: 700;
+}
+.dp-banner__close,
+.dp-banner__open {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  color: var(--dp-banner-fg);
+  background-color: var(--dp-banner-bg);
+  cursor: pointer;
+}
+.dp-banner__close svg,
+.dp-banner__open svg {
+  width: 0.85rem;
+  height: 0.85rem;
+  fill: currentColor;
+}
+.dp-banner__close:hover,
+.dp-banner__close:focus-visible,
+.dp-banner__open:hover,
+.dp-banner__open:focus-visible {
+  background-color: var(--dp-banner-bg-hover);
+}
+.dp-banner__close {
+  position: absolute;
+  top: 50%;
+  right: 0.4rem;
+  transform: translateY(-50%);
+  box-shadow: inset 0 0 0 1.5px var(--dp-banner-fg);
+}
+.dp-banner__open {
+  display: none;
+  flex-shrink: 0;
+  align-self: center;
+  margin: 0 0.2rem 0 0.4rem;
+  box-shadow: 0 0.1rem 0.3rem rgba(0, 0, 0, 0.25);
+}
+.dp-banner-hidden .md-banner {
+  display: none;
+}
+.dp-banner-hidden .dp-banner__open {
+  display: flex;
+}
+/* Före startdatumet (se material/main.html) visas varken bannern eller knappen */
+.dp-banner-pending .md-banner,
+.dp-banner-pending .dp-banner__open {
+  display: none !important;
+}
