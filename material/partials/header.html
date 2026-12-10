@@ -73,6 +73,9 @@
       </label>
       {% include "partials/search.html" %}
     {% endif %}
+    <button type="button" class="dp-banner__open" aria-label="Visa meddelandet" title="Visa meddelandet">
+      {% include ".icons/material/information-variant.svg" %}
+    </button>
     {% if config.repo_url %}
       <div class="md-header__source">
         {% include "partials/source.html" %}

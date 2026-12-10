@@ -2,3 +2,51 @@
   This file was automatically generated - do not edit
 -#}
 {% extends "base.html" %}
+
+{#- Banner överst på alla sidor. Den kan stängas med krysset och tas fram
+    igen med knappen till höger om sökfältet (partials/header.html). Valet sparas i webbläsaren.
+    Bannern och knappen visas först från och med den 15 december 2026, svensk tid. -#}
+
+{% block extrahead %}
+  <script>
+    if (Date.now() < Date.parse("2026-12-15T00:00:00+01:00")) {
+      document.documentElement.classList.add("dp-banner-pending");
+    }
+    try {
+      if (localStorage.getItem("dp-banner-hidden") === "1") {
+        document.documentElement.classList.add("dp-banner-hidden");
+      }
+    } catch (e) {}
+  </script>
+{% endblock %}
+
+{% block announce %}
+  <button type="button" class="dp-banner__close" aria-label="Stäng meddelandet" title="Stäng meddelandet">
+    {% include ".icons/material/close.svg" %}
+  </button>
+  <p class="dp-banner__text">
+    Från den 1 januari 2027 är Post- och telestyrelsen (PTS) och Myndigheten för digital förvaltning (Digg) en gemensam myndighet: Digitaliseringsmyndigheten. Information och tjänster, inklusive denna webbplats, uppdateras löpande. All information på den här webbplatsen är fortfarande korrekt.
+  </p>
+{% endblock %}
+
+{% block scripts %}
+  {{ super() }}
+  <script>
+    (function () {
+      function setHidden(hidden) {
+        document.documentElement.classList.toggle("dp-banner-hidden", hidden);
+        try {
+          if (hidden) {
+            localStorage.setItem("dp-banner-hidden", "1");
+          } else {
+            localStorage.removeItem("dp-banner-hidden");
+          }
+        } catch (e) {}
+      }
+      var close = document.querySelector(".dp-banner__close");
+      var open = document.querySelector(".dp-banner__open");
+      if (close) close.addEventListener("click", function () { setHidden(true); });
+      if (open) open.addEventListener("click", function () { setHidden(false); });
+    })();
+  </script>
+{% endblock %}
