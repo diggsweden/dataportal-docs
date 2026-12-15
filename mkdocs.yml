@@ -66,6 +66,7 @@ nav:
         - 'Vanliga konstruktioner': dcat/docs/geodata/common.md
         - 'Obligatoriska fält': dcat/docs/geodata/mandatory.md
         - 'Rekommenderade fält': dcat/docs/geodata/recommended.md
+      - 'Värdefulla datamängder': hvd.md
   - 'Specifikationer':
       - 'Översikt': specs/index.md
       - 'Avgränsningar': specs/avgransning.md
